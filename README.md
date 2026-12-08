@@ -90,6 +90,7 @@ Konfigurasi build sudah disiapkan di `netlify.toml` (`NODE_VERSION = "22"` dan `
    - `DATABASE_URL` *(wajib gunakan Transaction Pooler port `6543` dengan `?pgbouncer=true&connection_limit=1`)*
    - `DIRECT_URL` *(port `5432`)*
    - `NUXT_SESSION_PASSWORD` *(minimal 32 karakter acak)*
+   - `NUXT_APP_SECRET` *(minimal 32 karakter acak, wajib untuk Nuxt 4 / `nuxt-auth-utils` di production)*
    - `SUPABASE_URL`
    - `SUPABASE_SERVICE_KEY`
    - `SUPABASE_BUCKET` (`kost-images`)

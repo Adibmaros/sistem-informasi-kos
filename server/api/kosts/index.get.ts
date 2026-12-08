@@ -15,7 +15,6 @@ function haversineKm(lat1: number, lon1: number, lat2: number, lon2: number): nu
 
 export default defineEventHandler(async (event) => {
   const query = getQuery(event)
-  const session = await getUserSession(event)
 
   const q = typeof query.q === 'string' ? query.q.trim() : ''
   const tipe = typeof query.tipe === 'string' && ['PUTRA', 'PUTRI', 'CAMPUR'].includes(query.tipe)
@@ -70,9 +69,7 @@ export default defineEventHandler(async (event) => {
   }
 
   if (mine) {
-    if (!session.user) {
-      throw createError({ statusCode: 401, statusMessage: 'Silakan login terlebih dahulu' })
-    }
+    const session = await requireUserSession(event)
     where.userId = session.user.id
     if (statusParam) where.status = statusParam
   } else {
