@@ -1,0 +1,168 @@
+generator client {
+  provider      = "prisma-client-js"
+  binaryTargets = ["native", "rhel-openssl-3.0.x"]
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+enum Role {
+  ADMIN
+  OWNER
+  USER
+}
+
+enum KostType {
+  PUTRA
+  PUTRI
+  CAMPUR
+}
+
+enum KostStatus {
+  APPROVED
+  PENDING
+  REJECTED
+}
+
+enum PricePeriod {
+  BULANAN
+  TAHUNAN
+}
+
+enum ReportStatus {
+  OPEN
+  RESOLVED
+  DISMISSED
+}
+
+model User {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  passwordHash String
+  name         String
+  nim          String?
+  phone        String?
+  role         Role     @default(USER)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  kosts     Kost[]
+  reviews   Review[]
+  bookmarks Bookmark[]
+  reports   KostReport[]
+}
+
+model Kost {
+  id              String      @id @default(cuid())
+  slug            String      @unique
+  nama            String
+  deskripsi       String?
+  tipe            KostType    @default(CAMPUR)
+  alamat          String
+  provinsi        String      @default("Sumatera Selatan")
+  kabupatenKota   String      @default("Kota Palembang")
+  kecamatan       String?
+  kelurahan       String?
+  latitude        Float
+  longitude       Float
+  totalKamar      Int         @default(1)
+  kamarTersedia   Int         @default(1)
+  hargaMin        Int?
+  hargaMax        Int?
+  periodeHarga    PricePeriod @default(BULANAN)
+  hargaCatatan    String?
+  kontakWa        String?
+  status          KostStatus  @default(PENDING)
+  isVerified      Boolean     @default(false)
+  submittedByNim  String?
+  submittedByName String?
+  userId          String?
+  createdAt       DateTime    @default(now())
+  updatedAt       DateTime    @updatedAt
+
+  user       User?          @relation(fields: [userId], references: [id], onDelete: SetNull)
+  images     KostImage[]
+  facilities KostFacility[]
+  reviews    Review[]
+  bookmarks  Bookmark[]
+  reports    KostReport[]
+
+  @@index([status])
+  @@index([tipe])
+  @@index([provinsi, kabupatenKota, kecamatan])
+  @@index([latitude, longitude])
+}
+
+model KostImage {
+  id        String   @id @default(cuid())
+  kostId    String
+  url       String
+  isPrimary Boolean  @default(false)
+  order     Int      @default(0)
+  createdAt DateTime @default(now())
+
+  kost Kost @relation(fields: [kostId], references: [id], onDelete: Cascade)
+
+  @@index([kostId])
+}
+
+model Facility {
+  id    String         @id @default(cuid())
+  name  String         @unique
+  slug  String         @unique
+  icon  String         @default("check")
+  kosts KostFacility[]
+}
+
+model KostFacility {
+  kostId     String
+  facilityId String
+
+  kost     Kost     @relation(fields: [kostId], references: [id], onDelete: Cascade)
+  facility Facility @relation(fields: [facilityId], references: [id], onDelete: Cascade)
+
+  @@id([kostId, facilityId])
+}
+
+model Review {
+  id        String   @id @default(cuid())
+  kostId    String
+  userId    String
+  rating    Int
+  komentar  String
+  createdAt DateTime @default(now())
+
+  kost Kost @relation(fields: [kostId], references: [id], onDelete: Cascade)
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([kostId])
+}
+
+model Bookmark {
+  userId    String
+  kostId    String
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  kost Kost @relation(fields: [kostId], references: [id], onDelete: Cascade)
+
+  @@id([userId, kostId])
+}
+
+model KostReport {
+  id        String       @id @default(cuid())
+  kostId    String
+  userId    String?
+  alasan    String
+  detail    String?
+  status    ReportStatus @default(OPEN)
+  createdAt DateTime     @default(now())
+
+  kost Kost  @relation(fields: [kostId], references: [id], onDelete: Cascade)
+  user User? @relation(fields: [userId], references: [id], onDelete: SetNull)
+
+  @@index([kostId, status])
+}

@@ -1,0 +1,9 @@
+[build]
+  command = "npx prisma generate && npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[functions]
+  included_files = ["node_modules/.prisma/client/**"]

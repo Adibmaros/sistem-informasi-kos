@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#ECFDF5"/>
+  <circle cx="520" cy="80" r="90" fill="#D1FAE5"/>
+  <circle cx="110" cy="340" r="110" fill="#D1FAE5"/>
+  <path d="M180 265V180L320 95L460 180V265H180Z" fill="#FFFFFF" stroke="#059669" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M155 190L320 88L485 190" stroke="#047857" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="285" y="195" width="70" height="70" rx="6" fill="#A7F3D0" stroke="#059669" stroke-width="6"/>
+  <text x="320" y="330" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#065F46">KOST CAMPUR</text>
+</svg>
