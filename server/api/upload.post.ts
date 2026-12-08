@@ -7,7 +7,11 @@ export default defineEventHandler(async (event) => {
   await requireUserSession(event)
 
   const config = useRuntimeConfig()
-  if (!config.supabaseUrl || !config.supabaseServiceKey) {
+  const supabaseUrl = config.supabaseUrl || process.env.SUPABASE_URL || ''
+  const supabaseServiceKey = config.supabaseServiceKey || process.env.SUPABASE_SERVICE_KEY || ''
+  const supabaseBucket = config.supabaseBucket || process.env.SUPABASE_BUCKET || 'kost-images'
+
+  if (!supabaseUrl || !supabaseServiceKey) {
     throw createError({
       statusCode: 500,
       statusMessage: 'Konfigurasi Supabase Storage (SUPABASE_URL / SUPABASE_SERVICE_KEY) belum diatur'
@@ -32,9 +36,9 @@ export default defineEventHandler(async (event) => {
   const ext = file.type === 'image/png' ? 'png' : file.type === 'image/webp' ? 'webp' : 'jpg'
   const fileName = `kost/${Date.now()}-${Math.random().toString(36).slice(2, 8)}.${ext}`
 
-  const supabase = createClient(config.supabaseUrl, config.supabaseServiceKey)
+  const supabase = createClient(supabaseUrl, supabaseServiceKey)
   const { error } = await supabase.storage
-    .from(config.supabaseBucket || 'kost-images')
+    .from(supabaseBucket)
     .upload(fileName, file.data, {
       contentType: file.type,
       upsert: false
@@ -48,7 +52,7 @@ export default defineEventHandler(async (event) => {
   }
 
   const { data: urlData } = supabase.storage
-    .from(config.supabaseBucket || 'kost-images')
+    .from(supabaseBucket)
     .getPublicUrl(fileName)
 
   return { url: urlData.publicUrl }
