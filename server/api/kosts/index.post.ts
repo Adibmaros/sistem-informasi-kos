@@ -19,6 +19,8 @@ const createKostSchema = z.object({
   periodeHarga: z.enum(['BULANAN', 'TAHUNAN']).default('BULANAN'),
   hargaCatatan: z.string().max(150).optional().nullable(),
   kontakWa: z.string().max(30).optional().nullable(),
+  bebasBanjir: z.boolean().optional().default(true),
+  aksesJalan: z.enum(['MOBIL', 'MOTOR']).optional().default('MOTOR'),
   facilityIds: z.array(z.string()).optional().default([]),
   imageUrls: z.array(z.string().url()).optional().default([])
 })
@@ -62,6 +64,8 @@ export default defineEventHandler(async (event) => {
       periodeHarga: d.periodeHarga as PricePeriod,
       hargaCatatan: d.hargaCatatan?.trim() || null,
       kontakWa: d.kontakWa?.trim() || session.user.phone || null,
+      bebasBanjir: d.bebasBanjir,
+      aksesJalan: d.aksesJalan,
       status: isAdmin ? KostStatus.APPROVED : KostStatus.PENDING,
       isVerified: isAdmin,
       submittedByNim: session.user.nim || null,

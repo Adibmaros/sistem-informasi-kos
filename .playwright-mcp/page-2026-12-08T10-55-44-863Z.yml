@@ -1,0 +1,32 @@
+- generic [active]:
+  - generic [ref=f6e1]:
+    - complementary [ref=f6e2]:
+      - link "Admin Panel" [ref=f6e4] [cursor=pointer]:
+        - /url: /admin
+      - generic [ref=f6e10]:
+        - paragraph [ref=f6e11]: Moderasi & Data
+        - link "Manajemen Kos" [ref=f6e12] [cursor=pointer]:
+          - /url: /admin
+        - link "Laporan Pengguna" [ref=f6e17] [cursor=pointer]:
+          - /url: /admin?tab=reports
+        - link "Tambah Kos Baru" [ref=f6e20] [cursor=pointer]:
+          - /url: /admin/tambah
+        - link "Lihat Peta Publik" [ref=f6e24] [cursor=pointer]:
+          - /url: /
+    - main [ref=f6e28]:
+      - generic [ref=f6e30]:
+        - heading "Akses Ditolak" [level=1] [ref=f6e31]
+        - paragraph [ref=f6e32]: Halaman ini khusus untuk Admin / Moderator.
+  - generic [ref=f6e33]:
+    - button "Nuxt DevTools" [ref=f6e34] [cursor=pointer]
+    - dialog:
+      - generic: Nuxt DevTools
+      - paragraph: "Nuxt DevTools enables development features in your project. Install it with:"
+      - generic:
+        - code: npm i -D @nuxt/devtools@^4.3.0
+        - button "Copy command"
+      - generic:
+        - generic:
+          - button "Hide in this session"
+          - button "Disable entirely"
+        - button "Install Nuxt DevTools"

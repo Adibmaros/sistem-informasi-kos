@@ -1,7 +1,14 @@
+<script setup lang="ts">
+const { initTheme } = useAppTheme()
+
+onMounted(() => {
+  initTheme()
+})
+</script>
+
 <template>
-  <div class="min-h-screen flex flex-col bg-slate-50 text-slate-900">
-    <NuxtLayout>
-      <NuxtPage />
-    </NuxtLayout>
-  </div>
+  <NuxtLayout>
+    <NuxtPage />
+  </NuxtLayout>
+  <AppToast />
 </template>

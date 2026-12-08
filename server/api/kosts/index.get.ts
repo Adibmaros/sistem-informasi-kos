@@ -1,5 +1,18 @@
 import { KostStatus, KostType, Prisma } from '@prisma/client'
 
+function haversineKm(lat1: number, lon1: number, lat2: number, lon2: number): number {
+  const R = 6371
+  const dLat = ((lat2 - lat1) * Math.PI) / 180
+  const dLon = ((lon2 - lon1) * Math.PI) / 180
+  const a =
+    Math.sin(dLat / 2) * Math.sin(dLat / 2) +
+    Math.cos((lat1 * Math.PI) / 180) *
+      Math.cos((lat2 * Math.PI) / 180) *
+      Math.sin(dLon / 2) *
+      Math.sin(dLon / 2)
+  return R * (2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a)))
+}
+
 export default defineEventHandler(async (event) => {
   const query = getQuery(event)
   const session = await getUserSession(event)
@@ -20,6 +33,19 @@ export default defineEventHandler(async (event) => {
   const page = Math.max(1, Number(query.page) || 1)
   const limit = Math.min(250, Math.max(1, Number(query.limit) || 250))
   const skip = (page - 1) * limit
+  const sort = typeof query.sort === 'string' ? query.sort : 'recommended'
+  const bebasBanjir = query.bebasBanjir === 'true'
+  const aksesJalan = typeof query.aksesJalan === 'string' && ['MOBIL', 'MOTOR'].includes(query.aksesJalan)
+    ? query.aksesJalan
+    : undefined
+  const nearLat = query.nearLat !== undefined ? Number(query.nearLat) : undefined
+  const nearLng = query.nearLng !== undefined ? Number(query.nearLng) : undefined
+  const radiusKm = query.radiusKm !== undefined ? Number(query.radiusKm) : undefined
+  const hasGeoPoint =
+    nearLat !== undefined &&
+    nearLng !== undefined &&
+    !Number.isNaN(nearLat) &&
+    !Number.isNaN(nearLng)
 
   const fasilitasRaw = typeof query.fasilitas === 'string' ? query.fasilitas : ''
   const fasilitasSlugs = fasilitasRaw
@@ -66,6 +92,8 @@ export default defineEventHandler(async (event) => {
   if (kabupatenKota) where.kabupatenKota = kabupatenKota
   if (kecamatan) where.kecamatan = kecamatan
   if (tersediaOnly) where.kamarTersedia = { gt: 0 }
+  if (bebasBanjir) where.bebasBanjir = true
+  if (aksesJalan) where.aksesJalan = aksesJalan
 
   if (minHarga !== undefined && !Number.isNaN(minHarga)) {
     where.hargaMin = { gte: minHarga }
@@ -92,10 +120,26 @@ export default defineEventHandler(async (event) => {
     ]
   }
 
+  let orderBy: Prisma.KostOrderByWithRelationInput[] = [
+    { isVerified: 'desc' },
+    { hargaMin: { sort: 'asc', nulls: 'last' } },
+    { updatedAt: 'desc' }
+  ]
+
+  if (sort === 'cheapest') {
+    orderBy = [{ hargaMin: { sort: 'asc', nulls: 'last' } }, { updatedAt: 'desc' }]
+  } else if (sort === 'expensive') {
+    orderBy = [{ hargaMin: { sort: 'desc', nulls: 'last' } }, { updatedAt: 'desc' }]
+  } else if (sort === 'rooms') {
+    orderBy = [{ kamarTersedia: 'desc' }, { updatedAt: 'desc' }]
+  } else if (sort === 'newest') {
+    orderBy = [{ updatedAt: 'desc' }]
+  }
+
   const [kosts, totalCount] = await Promise.all([
     prisma.kost.findMany({
       where,
-      orderBy: [{ isVerified: 'desc' }, { updatedAt: 'desc' }],
+      orderBy,
       skip,
       take: limit,
       include: {
@@ -114,18 +158,34 @@ export default defineEventHandler(async (event) => {
     prisma.kost.count({ where })
   ])
 
+  let mapped = kosts.map((k) => {
+    const distanceKm = hasGeoPoint ? haversineKm(nearLat!, nearLng!, k.latitude, k.longitude) : null
+    return {
+      ...k,
+      distanceKm,
+      primaryImage: k.images[0]?.url || getPlaceholderImage(k.tipe),
+      facilities: k.facilities.map((f) => f.facility)
+    }
+  })
+
+  if (hasGeoPoint && radiusKm && !Number.isNaN(radiusKm) && radiusKm > 0) {
+    mapped = mapped.filter((k) => k.distanceKm !== null && k.distanceKm <= radiusKm)
+  }
+
+  if (hasGeoPoint && sort === 'nearest') {
+    mapped.sort((a, b) => (a.distanceKm ?? Infinity) - (b.distanceKm ?? Infinity))
+  }
+
+  const finalTotal = hasGeoPoint && radiusKm ? mapped.length : totalCount
+
   return {
-    total: totalCount,
+    total: finalTotal,
     pagination: {
       page,
       limit,
-      total: totalCount,
-      totalPages: Math.max(1, Math.ceil(totalCount / limit))
+      total: finalTotal,
+      totalPages: Math.max(1, Math.ceil(finalTotal / limit))
     },
-    data: kosts.map((k) => ({
-      ...k,
-      primaryImage: k.images[0]?.url || getPlaceholderImage(k.tipe),
-      facilities: k.facilities.map((f) => f.facility)
-    }))
+    data: mapped
   }
 })

@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import { LocateFixed } from 'lucide-vue-next'
+
 const props = defineProps<{
   latitude: number
   longitude: number
@@ -10,8 +12,32 @@ const emit = defineEmits<{
 }>()
 
 const mapEl = ref<HTMLDivElement | null>(null)
+const locating = ref(false)
 let map: any = null
 let marker: any = null
+let isUnmounted = false
+
+function locateMe() {
+  if (!navigator.geolocation || !map || !marker || isUnmounted) return
+  locating.value = true
+  navigator.geolocation.getCurrentPosition(
+    (pos) => {
+      if (isUnmounted || !map || !marker) return
+      const lat = Number(pos.coords.latitude.toFixed(6))
+      const lng = Number(pos.coords.longitude.toFixed(6))
+      map.stop()
+      map.flyTo([lat, lng], 16, { duration: 0.6 })
+      marker.setLatLng([lat, lng])
+      emit('update:latitude', lat)
+      emit('update:longitude', lng)
+      locating.value = false
+    },
+    () => {
+      locating.value = false
+    },
+    { enableHighAccuracy: true, timeout: 8000 }
+  )
+}
 
 onMounted(async () => {
   if (!mapEl.value) return
@@ -60,7 +86,10 @@ watch(
 )
 
 onBeforeUnmount(() => {
+  isUnmounted = true
   if (map) {
+    map.stop()
+    map.off()
     map.remove()
     map = null
   }
@@ -68,5 +97,18 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <div ref="mapEl" class="w-full h-72 rounded-xl overflow-hidden border border-slate-300 z-10" />
+  <div class="relative w-full h-72 rounded-xl overflow-hidden border border-slate-300">
+    <div ref="mapEl" class="w-full h-full z-10" />
+    <button
+      type="button"
+      aria-label="Gunakan lokasi saya"
+      title="Gunakan Lokasi Saya"
+      :disabled="locating"
+      class="absolute bottom-3 right-3 z-20 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white text-slate-700 text-xs font-semibold shadow-md border border-slate-200 hover:bg-emerald-50 hover:text-emerald-700 transition cursor-pointer"
+      @click="locateMe"
+    >
+      <LocateFixed class="w-3.5 h-3.5" :class="locating ? 'animate-pulse text-emerald-600' : ''" />
+      <span>{{ locating ? 'Mencari...' : 'Lokasi Saya' }}</span>
+    </button>
+  </div>
 </template>

@@ -1,0 +1,1549 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - generic [ref=e5]:
+        - link "PalembangKost" [ref=e6] [cursor=pointer]:
+          - /url: /
+        - navigation [ref=e12]:
+          - link "Peta Kos" [ref=e13] [cursor=pointer]:
+            - /url: /
+          - link "Ajukan Kos" [ref=e14] [cursor=pointer]:
+            - /url: /ajukan
+        - generic [ref=e17]:
+          - link "Masuk" [ref=e18] [cursor=pointer]:
+            - /url: /login
+          - link "Daftar" [ref=e19] [cursor=pointer]:
+            - /url: /register
+    - main [ref=e20]:
+      - generic [ref=e21]:
+        - generic [ref=e23]:
+          - textbox "Cari nama kos, jalan, area (mis. Bukit, Jakabaring)..." [ref=e28]
+          - combobox [ref=e29]:
+            - option "Semua Tipe" [selected]
+            - option "Khusus Putra"
+            - option "Khusus Putri"
+            - option "Campur"
+          - combobox [ref=e30]:
+            - option "Semua Harga" [selected]
+            - option "Maks Rp 750rb"
+            - option "Maks Rp 1 Juta"
+            - option "Maks Rp 1,5 Juta"
+            - option "Maks Rp 2 Juta"
+          - combobox [ref=e31]:
+            - option "Semua Kecamatan" [selected]
+            - option "Ilir Barat I"
+            - option "Jakabaring"
+            - option "Pemulutan"
+            - option "Rambutan"
+            - option "Seberang Ulu I"
+            - option "Seberang Ulu II"
+            - option "Sukarami"
+          - button "Filter" [ref=e32] [cursor=pointer]
+        - generic [ref=e35]:
+          - complementary [ref=e36]:
+            - generic [ref=e38]:
+              - text: Menampilkan
+              - strong [ref=e39]: "78"
+              - text: kos
+            - generic [ref=e40]:
+              - article [ref=e41] [cursor=pointer]:
+                - generic [ref=e42]:
+                  - generic [ref=e43]:
+                    - img "Kots Panglima Kumbang" [ref=e44]
+                    - generic [ref=e45]: Putra
+                  - generic [ref=e46]:
+                    - generic [ref=e47]:
+                      - generic [ref=e48]:
+                        - heading "Kots Panglima Kumbang" [level=3] [ref=e49]
+                        - img "Terverifikasi" [ref=e50]
+                      - paragraph [ref=e53]:
+                        - generic [ref=e57]: Ilir Barat I, Kota Palembang
+                      - paragraph [ref=e58]: Jl. Panglima Kumbang, Kelurahan Bukit Lama, Kecamatan Ilir Barat I, Kota Palembang
+                    - generic [ref=e59]:
+                      - generic [ref=e60]:
+                        - paragraph [ref=e61]: Hubungi Pemilik
+                        - paragraph [ref=e62]:
+                          - generic [ref=e66]: 3 dari 6 kamar
+                      - button "Detail" [ref=e67]
+              - article [ref=e68] [cursor=pointer]:
+                - generic [ref=e69]:
+                  - generic [ref=e70]:
+                    - img "Kost Elis" [ref=e71]
+                    - generic [ref=e72]: Campur
+                  - generic [ref=e73]:
+                    - generic [ref=e74]:
+                      - generic [ref=e75]:
+                        - heading "Kost Elis" [level=3] [ref=e76]
+                        - img "Terverifikasi" [ref=e77]
+                      - paragraph [ref=e80]:
+                        - generic [ref=e84]: Ilir Barat I, Kota Palembang
+                      - paragraph [ref=e85]: Jl. PDAM Lr. Hibah II, Kelurahan Bukit Lama, Kecamatan Ilir Barat I, Kota Palembang
+                    - generic [ref=e86]:
+                      - generic [ref=e87]:
+                        - paragraph [ref=e88]: Rp 1.200.000 /bln
+                        - paragraph [ref=e89]:
+                          - generic [ref=e93]: 5 dari 10 kamar
+                      - button "Detail" [ref=e94]
+              - article [ref=e95] [cursor=pointer]:
+                - generic [ref=e96]:
+                  - generic [ref=e97]:
+                    - img "Kost Pelangi" [ref=e98]
+                    - generic [ref=e99]: Campur
+                  - generic [ref=e100]:
+                    - generic [ref=e101]:
+                      - generic [ref=e102]:
+                        - heading "Kost Pelangi" [level=3] [ref=e103]
+                        - img "Terverifikasi" [ref=e104]
+                      - paragraph [ref=e107]:
+                        - generic [ref=e111]: Ilir Barat I, Kota Palembang
+                      - paragraph [ref=e112]: Jl. Panglima Kumbang, Kelurahan Bukit Lama, Kecamatan Ilir Barat I, Kota Palembang
+                    - generic [ref=e113]:
+                      - generic [ref=e114]:
+                        - paragraph [ref=e115]: Hubungi Pemilik
+                        - paragraph [ref=e116]:
+                          - generic [ref=e120]: 5 dari 10 kamar
+                      - button "Detail" [ref=e121]
+              - article [ref=e122] [cursor=pointer]:
+                - generic [ref=e123]:
+                  - generic [ref=e124]:
+                    - img "Kost Aditya" [ref=e125]
+                    - generic [ref=e126]: Putri
+                  - generic [ref=e127]:
+                    - generic [ref=e128]:
+                      - generic [ref=e129]:
+                        - heading "Kost Aditya" [level=3] [ref=e130]
+                        - img "Terverifikasi" [ref=e131]
+                      - paragraph [ref=e134]:
+                        - generic [ref=e138]: Seberang Ulu I, Kota Palembang
+                      - paragraph [ref=e139]: Dekat Palembang, 5 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30267
+                    - generic [ref=e140]:
+                      - generic [ref=e141]:
+                        - paragraph [ref=e142]: Rp 600.000 /bln
+                        - paragraph [ref=e143]:
+                          - generic [ref=e147]: 3 dari 7 kamar
+                      - button "Detail" [ref=e148]
+              - article [ref=e149] [cursor=pointer]:
+                - generic [ref=e150]:
+                  - generic [ref=e151]:
+                    - img "Kost Rizki" [ref=e152]
+                    - generic [ref=e153]: Putri
+                  - generic [ref=e154]:
+                    - generic [ref=e155]:
+                      - generic [ref=e156]:
+                        - heading "Kost Rizki" [level=3] [ref=e157]
+                        - img "Terverifikasi" [ref=e158]
+                      - paragraph [ref=e161]:
+                        - generic [ref=e165]: Seberang Ulu I, Kota Palembang
+                      - paragraph [ref=e166]: Dekat Goso'an Cakep (Laundry), Jl. Panca Usaha No. 2142 RT.59/10 Kel. 5 Ulu Kec. Seberang Ulu 1 (Sebelum SMPN 44/dekat RSUD Palembang Bari, 5 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30254
+                    - generic [ref=e167]:
+                      - generic [ref=e168]:
+                        - paragraph [ref=e169]: Rp 750.000 /bln
+                        - paragraph [ref=e170]:
+                          - generic [ref=e174]: 2 dari 5 kamar
+                      - button "Detail" [ref=e175]
+              - article [ref=e176] [cursor=pointer]:
+                - generic [ref=e177]:
+                  - generic [ref=e178]:
+                    - img "Indah Kost" [ref=e179]
+                    - generic [ref=e180]: Putri
+                  - generic [ref=e181]:
+                    - generic [ref=e182]:
+                      - generic [ref=e183]:
+                        - heading "Indah Kost" [level=3] [ref=e184]
+                        - img "Terverifikasi" [ref=e185]
+                      - paragraph [ref=e188]:
+                        - generic [ref=e192]: Seberang Ulu I, Kota Palembang
+                      - paragraph [ref=e193]: XQQ9+2HQ, Lr. Sila 1, 5 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30267
+                    - generic [ref=e194]:
+                      - generic [ref=e195]:
+                        - paragraph [ref=e196]: Rp 10.000.000 /bln
+                        - paragraph [ref=e197]:
+                          - generic [ref=e201]: 2 dari 5 kamar
+                      - button "Detail" [ref=e202]
+              - article [ref=e203] [cursor=pointer]:
+                - generic [ref=e204]:
+                  - generic [ref=e205]:
+                    - img "Kost wangi" [ref=e206]
+                    - generic [ref=e207]: Campur
+                  - generic [ref=e208]:
+                    - generic [ref=e209]:
+                      - generic [ref=e210]:
+                        - heading "Kost wangi" [level=3] [ref=e211]
+                        - img "Terverifikasi" [ref=e212]
+                      - paragraph [ref=e215]:
+                        - generic [ref=e219]: Sukarami, Kota Palembang
+                      - paragraph [ref=e220]: 3PG9+WG8, Kebun Bunga, Kec. Sukarami, Kota Palembang, Sumatera Selatan 30961
+                    - generic [ref=e221]:
+                      - generic [ref=e222]:
+                        - paragraph [ref=e223]: Rp 1.000.000 /bln
+                        - paragraph [ref=e224]:
+                          - generic [ref=e228]: 3 dari 7 kamar
+                      - button "Detail" [ref=e229]
+              - article [ref=e230] [cursor=pointer]:
+                - generic [ref=e231]:
+                  - generic [ref=e232]:
+                    - img "Kos Mama Husna" [ref=e233]
+                    - generic [ref=e234]: Campur
+                  - generic [ref=e235]:
+                    - generic [ref=e236]:
+                      - generic [ref=e237]:
+                        - heading "Kos Mama Husna" [level=3] [ref=e238]
+                        - img "Terverifikasi" [ref=e239]
+                      - paragraph [ref=e242]:
+                        - generic [ref=e246]: Sukarami, Kota Palembang
+                      - paragraph [ref=e247]: Jl. Lorong Asoka, Kebun Bunga, Kec. Sukarami, Kota Palembang, Sumatera Selatan 30153
+                    - generic [ref=e248]:
+                      - generic [ref=e249]:
+                        - paragraph [ref=e250]: Rp 700.000 /bln
+                        - paragraph [ref=e251]:
+                          - generic [ref=e255]: 5 dari 10 kamar
+                      - button "Detail" [ref=e256]
+              - article [ref=e257] [cursor=pointer]:
+                - generic [ref=e258]:
+                  - generic [ref=e259]:
+                    - img "kost adzka" [ref=e260]
+                    - generic [ref=e261]: Campur
+                  - generic [ref=e262]:
+                    - generic [ref=e263]:
+                      - generic [ref=e264]:
+                        - heading "kost adzka" [level=3] [ref=e265]
+                        - img "Terverifikasi" [ref=e266]
+                      - paragraph [ref=e269]:
+                        - generic [ref=e273]: Sukarami, Kota Palembang
+                      - paragraph [ref=e274]: Jln perindustrian 2 komp villa sukarami permai, Blk. E No.2, RT.59/RW.01, Kebun Bunga, Kec. Sukarami, Kota Palembang, 30961
+                    - generic [ref=e275]:
+                      - generic [ref=e276]:
+                        - paragraph [ref=e277]: Rp 750.000 /bln
+                        - paragraph [ref=e278]:
+                          - generic [ref=e282]: 7 dari 15 kamar
+                      - button "Detail" [ref=e283]
+              - article [ref=e284] [cursor=pointer]:
+                - generic [ref=e285]:
+                  - generic [ref=e286]:
+                    - img "Pelita Kost" [ref=e287]
+                    - generic [ref=e288]: Putri
+                  - generic [ref=e289]:
+                    - generic [ref=e290]:
+                      - generic [ref=e291]:
+                        - heading "Pelita Kost" [level=3] [ref=e292]
+                        - img "Terverifikasi" [ref=e293]
+                      - paragraph [ref=e296]:
+                        - generic [ref=e300]: Ilir Barat I, Kota Palembang
+                      - paragraph [ref=e301]: Jl. Parameswara, Bukit Baru, Kec. Ilir Barat. I, Kota Palembang, Sumatera Selatan 30138
+                    - generic [ref=e302]:
+                      - generic [ref=e303]:
+                        - paragraph [ref=e304]: Rp 1.500.000 /bln
+                        - paragraph [ref=e305]:
+                          - generic [ref=e309]: 7 dari 15 kamar
+                      - button "Detail" [ref=e310]
+              - article [ref=e311] [cursor=pointer]:
+                - generic [ref=e312]:
+                  - generic [ref=e313]:
+                    - img "Alfiya Kost Exclusive" [ref=e314]
+                    - generic [ref=e315]: Campur
+                  - generic [ref=e316]:
+                    - generic [ref=e317]:
+                      - generic [ref=e318]:
+                        - heading "Alfiya Kost Exclusive" [level=3] [ref=e319]
+                        - img "Terverifikasi" [ref=e320]
+                      - paragraph [ref=e323]:
+                        - generic [ref=e327]: Ilir Barat I, Kota Palembang
+                      - paragraph [ref=e328]: Lorong Masjid Jl. Parameswara, No. 21, Bukit Baru, Kec. Ilir Barat. I, Kota Palembang, Sumatera Selatan 30131
+                    - generic [ref=e329]:
+                      - generic [ref=e330]:
+                        - paragraph [ref=e331]: Rp 1.100.000 /bln
+                        - paragraph [ref=e332]:
+                          - generic [ref=e336]: 12 dari 25 kamar
+                      - button "Detail" [ref=e337]
+              - article [ref=e338] [cursor=pointer]:
+                - generic [ref=e339]:
+                  - generic [ref=e340]:
+                    - img "Inara Kost" [ref=e341]
+                    - generic [ref=e342]: Campur
+                  - generic [ref=e343]:
+                    - generic [ref=e344]:
+                      - generic [ref=e345]:
+                        - heading "Inara Kost" [level=3] [ref=e346]
+                        - img "Terverifikasi" [ref=e347]
+                      - paragraph [ref=e350]:
+                        - generic [ref=e354]: Ilir Barat I, Kota Palembang
+                      - paragraph [ref=e355]: Jl. Masjid Jl. Parameswara No. 3, Bukit Baru, Kec. Ilir Barat. I, Kota Palembang, Sumatera Selatan 30138
+                    - generic [ref=e356]:
+                      - generic [ref=e357]:
+                        - paragraph [ref=e358]: Rp 850.000 /bln
+                        - paragraph [ref=e359]:
+                          - generic [ref=e363]: 5 dari 10 kamar
+                      - button "Detail" [ref=e364]
+              - article [ref=e365] [cursor=pointer]:
+                - generic [ref=e366]:
+                  - generic [ref=e367]:
+                    - img "Kost Hijau" [ref=e368]
+                    - generic [ref=e369]: Campur
+                  - generic [ref=e370]:
+                    - generic [ref=e371]:
+                      - generic [ref=e372]:
+                        - heading "Kost Hijau" [level=3] [ref=e373]
+                        - img "Terverifikasi" [ref=e374]
+                      - paragraph [ref=e377]:
+                        - generic [ref=e381]: Kota Palembang
+                      - paragraph [ref=e382]: Silaberanti, Kota Palembang, Sumatera Selatan
+                    - generic [ref=e383]:
+                      - generic [ref=e384]:
+                        - paragraph [ref=e385]: Rp 800.000 /bln
+                        - paragraph [ref=e386]:
+                          - generic [ref=e390]: 3 dari 7 kamar
+                      - button "Detail" [ref=e391]
+              - article [ref=e392] [cursor=pointer]:
+                - generic [ref=e393]:
+                  - generic [ref=e394]:
+                    - img "Kost PSE" [ref=e395]
+                    - generic [ref=e396]: Campur
+                  - generic [ref=e397]:
+                    - generic [ref=e398]:
+                      - generic [ref=e399]:
+                        - heading "Kost PSE" [level=3] [ref=e400]
+                        - img "Terverifikasi" [ref=e401]
+                      - paragraph [ref=e404]:
+                        - generic [ref=e408]: Seberang Ulu I, Kota Palembang
+                      - paragraph [ref=e409]: Jl. Harapan 8 ulu, Silaberanti, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan
+                    - generic [ref=e410]:
+                      - generic [ref=e411]:
+                        - paragraph [ref=e412]: Rp 900.000 /bln
+                        - paragraph [ref=e413]:
+                          - generic [ref=e417]: 4 dari 8 kamar
+                      - button "Detail" [ref=e418]
+              - article [ref=e419] [cursor=pointer]:
+                - generic [ref=e420]:
+                  - generic [ref=e421]:
+                    - img "Kost Ilyas" [ref=e422]
+                    - generic [ref=e423]: Campur
+                  - generic [ref=e424]:
+                    - generic [ref=e425]:
+                      - generic [ref=e426]:
+                        - heading "Kost Ilyas" [level=3] [ref=e427]
+                        - img "Terverifikasi" [ref=e428]
+                      - paragraph [ref=e431]:
+                        - generic [ref=e435]: Seberang Ulu I, Kota Palembang
+                      - paragraph [ref=e436]: Jl. Bungaran V, 5 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30267
+                    - generic [ref=e437]:
+                      - generic [ref=e438]:
+                        - paragraph [ref=e439]: Rp 600.000 /bln
+                        - paragraph [ref=e440]:
+                          - generic [ref=e444]: 4 dari 8 kamar
+                      - button "Detail" [ref=e445]
+              - article [ref=e446] [cursor=pointer]:
+                - generic [ref=e447]:
+                  - generic [ref=e448]:
+                    - img "Lala Kost" [ref=e449]
+                    - generic [ref=e450]: Campur
+                  - generic [ref=e451]:
+                    - generic [ref=e452]:
+                      - generic [ref=e453]:
+                        - heading "Lala Kost" [level=3] [ref=e454]
+                        - img "Terverifikasi" [ref=e455]
+                      - paragraph [ref=e458]:
+                        - generic [ref=e462]: Seberang Ulu I, Kota Palembang
+                      - paragraph [ref=e463]: Komplek jaka permai, Jl. Gub H Bastari Jl. Jakabaring Blok J 2, 8 Ulu, Kecamatan Seberang Ulu I
+                    - generic [ref=e464]:
+                      - generic [ref=e465]:
+                        - paragraph [ref=e466]: Rp 1.000.000 /bln
+                        - paragraph [ref=e467]:
+                          - generic [ref=e471]: 5 dari 10 kamar
+                      - button "Detail" [ref=e472]
+              - article [ref=e473] [cursor=pointer]:
+                - generic [ref=e474]:
+                  - generic [ref=e475]:
+                    - img "Sinar Kost" [ref=e476]
+                    - generic [ref=e477]: Putri
+                  - generic [ref=e478]:
+                    - generic [ref=e479]:
+                      - generic [ref=e480]:
+                        - heading "Sinar Kost" [level=3] [ref=e481]
+                        - img "Terverifikasi" [ref=e482]
+                      - paragraph [ref=e485]:
+                        - generic [ref=e489]: Kota Palembang
+                      - paragraph [ref=e490]: Komplek Jaka Permai Blok H2
+                    - generic [ref=e491]:
+                      - generic [ref=e492]:
+                        - paragraph [ref=e493]: Rp 1.000.000 /bln
+                        - paragraph [ref=e494]:
+                          - generic [ref=e498]: 5 dari 10 kamar
+                      - button "Detail" [ref=e499]
+              - article [ref=e500] [cursor=pointer]:
+                - generic [ref=e501]:
+                  - generic [ref=e502]:
+                    - img "Kost Barokah 3" [ref=e503]
+                    - generic [ref=e504]: Putri
+                  - generic [ref=e505]:
+                    - generic [ref=e506]:
+                      - generic [ref=e507]:
+                        - heading "Kost Barokah 3" [level=3] [ref=e508]
+                        - img "Terverifikasi" [ref=e509]
+                      - paragraph [ref=e512]:
+                        - generic [ref=e516]: Seberang Ulu I, Kota Palembang
+                      - paragraph [ref=e517]: Perum Jaka Permai, Jl. Gub H Bastari No.mor 10 Blok C, 8 Ulu, Kecamatan Seberang Ulu I
+                    - generic [ref=e518]:
+                      - generic [ref=e519]:
+                        - paragraph [ref=e520]: Rp 850.000 /bln
+                        - paragraph [ref=e521]:
+                          - generic [ref=e525]: 12 dari 25 kamar
+                      - button "Detail" [ref=e526]
+              - article [ref=e527] [cursor=pointer]:
+                - generic [ref=e528]:
+                  - generic [ref=e529]:
+                    - img "Kost Mami Peny" [ref=e530]
+                    - generic [ref=e531]: Campur
+                  - generic [ref=e532]:
+                    - generic [ref=e533]:
+                      - generic [ref=e534]:
+                        - heading "Kost Mami Peny" [level=3] [ref=e535]
+                        - img "Terverifikasi" [ref=e536]
+                      - paragraph [ref=e539]:
+                        - generic [ref=e543]: Sukarami, Kota Palembang
+                      - paragraph [ref=e544]: Jl. Sukabangun I Lorong keluarga, Suka Bangun, Kec. Sukarami, Kota Palembang, Sumatera Selatan 30151
+                    - generic [ref=e545]:
+                      - generic [ref=e546]:
+                        - paragraph [ref=e547]: Rp 800.000 /bln
+                        - paragraph [ref=e548]:
+                          - generic [ref=e552]: 2 dari 5 kamar
+                      - button "Detail" [ref=e553]
+              - article [ref=e554] [cursor=pointer]:
+                - generic [ref=e555]:
+                  - generic [ref=e556]:
+                    - img "D'CIA KOST" [ref=e557]
+                    - generic [ref=e558]: Campur
+                  - generic [ref=e559]:
+                    - generic [ref=e560]:
+                      - generic [ref=e561]:
+                        - heading "D'CIA KOST" [level=3] [ref=e562]
+                        - img "Terverifikasi" [ref=e563]
+                      - paragraph [ref=e566]:
+                        - generic [ref=e570]: Sukarami, Kota Palembang
+                      - paragraph [ref=e571]: Jl. R.A. Abusamah No.20, Suka Bangun, Kec. Sukarami, Kota Palembang, Sumatera Selatan 30961
+                    - generic [ref=e572]:
+                      - generic [ref=e573]:
+                        - paragraph [ref=e574]: Rp 2.000.000 - Rp 3.000.000 /bln
+                        - paragraph [ref=e575]:
+                          - generic [ref=e579]: 2 dari 5 kamar
+                      - button "Detail" [ref=e580]
+              - article [ref=e581] [cursor=pointer]:
+                - generic [ref=e582]:
+                  - generic [ref=e583]:
+                    - img "AP KOST" [ref=e584]
+                    - generic [ref=e585]: Campur
+                  - generic [ref=e586]:
+                    - generic [ref=e587]:
+                      - generic [ref=e588]:
+                        - heading "AP KOST" [level=3] [ref=e589]
+                        - img "Terverifikasi" [ref=e590]
+                      - paragraph [ref=e593]:
+                        - generic [ref=e597]: Sukarami, Kota Palembang
+                      - paragraph [ref=e598]: Jl. Sukamulya Raya No.3429A, RT.40/RW.06, Suka Bangun, Kec. Sukarami, Kota Palembang, Sumatera Selatan 30961
+                    - generic [ref=e599]:
+                      - generic [ref=e600]:
+                        - paragraph [ref=e601]: Rp 1.000.000 - Rp 2.000.000 /bln
+                        - paragraph [ref=e602]:
+                          - generic [ref=e606]: 10 dari 20 kamar
+                      - button "Detail" [ref=e607]
+              - article [ref=e608] [cursor=pointer]:
+                - generic [ref=e609]:
+                  - generic [ref=e610]:
+                    - img "Kontrakan Bu Junai" [ref=e611]
+                    - generic [ref=e612]: Campur
+                  - generic [ref=e613]:
+                    - generic [ref=e614]:
+                      - generic [ref=e615]:
+                        - heading "Kontrakan Bu Junai" [level=3] [ref=e616]
+                        - img "Terverifikasi" [ref=e617]
+                      - paragraph [ref=e620]:
+                        - generic [ref=e624]: Kota Palembang
+                      - paragraph [ref=e625]: Lorong Tangga Panjang 2
+                    - generic [ref=e626]:
+                      - generic [ref=e627]:
+                        - paragraph [ref=e628]: Rp 1.500.000 /bln
+                        - paragraph [ref=e629]:
+                          - generic [ref=e633]: 4 dari 8 kamar
+                      - button "Detail" [ref=e634]
+              - article [ref=e635] [cursor=pointer]:
+                - generic [ref=e636]:
+                  - generic [ref=e637]:
+                    - img "Kos Bu Hajah" [ref=e638]
+                    - generic [ref=e639]: Putri
+                  - generic [ref=e640]:
+                    - generic [ref=e641]:
+                      - generic [ref=e642]:
+                        - heading "Kos Bu Hajah" [level=3] [ref=e643]
+                        - img "Terverifikasi" [ref=e644]
+                      - paragraph [ref=e647]:
+                        - generic [ref=e651]: Kota Palembang
+                      - paragraph [ref=e652]: Jl KHA Azhari Lorong Sei Aur
+                    - generic [ref=e653]:
+                      - generic [ref=e654]:
+                        - paragraph [ref=e655]: Rp 750.000 /bln
+                        - paragraph [ref=e656]:
+                          - generic [ref=e660]: 3 dari 6 kamar
+                      - button "Detail" [ref=e661]
+              - article [ref=e662] [cursor=pointer]:
+                - generic [ref=e663]:
+                  - generic [ref=e664]:
+                    - img "ARNI Kost" [ref=e665]
+                    - generic [ref=e666]: Putri
+                  - generic [ref=e667]:
+                    - generic [ref=e668]:
+                      - generic [ref=e669]:
+                        - heading "ARNI Kost" [level=3] [ref=e670]
+                        - img "Terverifikasi" [ref=e671]
+                      - paragraph [ref=e674]:
+                        - generic [ref=e678]: Kota Palembang
+                      - paragraph [ref=e679]: Lorong Tangga Panjang 2 No 15
+                    - generic [ref=e680]:
+                      - generic [ref=e681]:
+                        - paragraph [ref=e682]: Rp 500.000 /bln
+                        - paragraph [ref=e683]:
+                          - generic [ref=e687]: 2 dari 4 kamar
+                      - button "Detail" [ref=e688]
+              - article [ref=e689] [cursor=pointer]:
+                - generic [ref=e690]:
+                  - generic [ref=e691]:
+                    - img "Khiar Kost" [ref=e692]
+                    - generic [ref=e693]: Putri
+                  - generic [ref=e694]:
+                    - generic [ref=e695]:
+                      - generic [ref=e696]:
+                        - heading "Khiar Kost" [level=3] [ref=e697]
+                        - img "Terverifikasi" [ref=e698]
+                      - paragraph [ref=e701]:
+                        - generic [ref=e705]: Seberang Ulu I, Kota Palembang
+                      - paragraph [ref=e706]: Komplek Jakapermai, Blok E Jl G.H Abastar,i No.7, 8 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30961
+                    - generic [ref=e707]:
+                      - generic [ref=e708]:
+                        - paragraph [ref=e709]: Rp 1.500.000 /bln
+                        - paragraph [ref=e710]:
+                          - generic [ref=e714]: 7 dari 15 kamar
+                      - button "Detail" [ref=e715]
+              - article [ref=e716] [cursor=pointer]:
+                - generic [ref=e717]:
+                  - generic [ref=e718]:
+                    - img "RR Kost" [ref=e719]
+                    - generic [ref=e720]: Campur
+                  - generic [ref=e721]:
+                    - generic [ref=e722]:
+                      - generic [ref=e723]:
+                        - heading "RR Kost" [level=3] [ref=e724]
+                        - img "Terverifikasi" [ref=e725]
+                      - paragraph [ref=e728]:
+                        - generic [ref=e732]: Seberang Ulu I, Kota Palembang
+                      - paragraph [ref=e733]: Jl. Gub H Bastari Jl. Jakabaring No.blok Komplek jaka permai, 8 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30255
+                    - generic [ref=e734]:
+                      - generic [ref=e735]:
+                        - paragraph [ref=e736]: Rp 2.000.000 /bln
+                        - paragraph [ref=e737]:
+                          - generic [ref=e741]: 10 dari 20 kamar
+                      - button "Detail" [ref=e742]
+              - article [ref=e743] [cursor=pointer]:
+                - generic [ref=e744]:
+                  - generic [ref=e745]:
+                    - img "Nabila kost" [ref=e746]
+                    - generic [ref=e747]: Putri
+                  - generic [ref=e748]:
+                    - generic [ref=e749]:
+                      - generic [ref=e750]:
+                        - heading "Nabila kost" [level=3] [ref=e751]
+                        - img "Terverifikasi" [ref=e752]
+                      - paragraph [ref=e755]:
+                        - generic [ref=e759]: Kota Palembang
+                      - paragraph [ref=e760]: Komplek Jaka Permai Blok H2
+                    - generic [ref=e761]:
+                      - generic [ref=e762]:
+                        - paragraph [ref=e763]: Rp 1.000.000 /bln
+                        - paragraph [ref=e764]:
+                          - generic [ref=e768]: 5 dari 10 kamar
+                      - button "Detail" [ref=e769]
+              - article [ref=e770] [cursor=pointer]:
+                - generic [ref=e771]:
+                  - generic [ref=e772]:
+                    - img "Fatira Kost" [ref=e773]
+                    - generic [ref=e774]: Campur
+                  - generic [ref=e775]:
+                    - generic [ref=e776]:
+                      - generic [ref=e777]:
+                        - heading "Fatira Kost" [level=3] [ref=e778]
+                        - img "Terverifikasi" [ref=e779]
+                      - paragraph [ref=e782]:
+                        - generic [ref=e786]: Kota Palembang
+                      - paragraph [ref=e787]: Komplek Jaka Permai Blok F3
+                    - generic [ref=e788]:
+                      - generic [ref=e789]:
+                        - paragraph [ref=e790]: Rp 1.500.000 /bln
+                        - paragraph [ref=e791]:
+                          - generic [ref=e795]: 6 dari 13 kamar
+                      - button "Detail" [ref=e796]
+              - article [ref=e797] [cursor=pointer]:
+                - generic [ref=e798]:
+                  - generic [ref=e799]:
+                    - img "Gumeg Kost" [ref=e800]
+                    - generic [ref=e801]: Putri
+                  - generic [ref=e802]:
+                    - generic [ref=e803]:
+                      - generic [ref=e804]:
+                        - heading "Gumeg Kost" [level=3] [ref=e805]
+                        - img "Terverifikasi" [ref=e806]
+                      - paragraph [ref=e809]:
+                        - generic [ref=e813]: Kota Palembang
+                      - paragraph [ref=e814]: Komplek Jaka Permai Blok H8
+                    - generic [ref=e815]:
+                      - generic [ref=e816]:
+                        - paragraph [ref=e817]: Rp 1.000.000 /bln
+                        - paragraph [ref=e818]:
+                          - generic [ref=e822]: 7 dari 15 kamar
+                      - button "Detail" [ref=e823]
+              - article [ref=e824] [cursor=pointer]:
+                - generic [ref=e825]:
+                  - generic [ref=e826]:
+                    - img "Sinar Kost 2" [ref=e827]
+                    - generic [ref=e828]: Putri
+                  - generic [ref=e829]:
+                    - generic [ref=e830]:
+                      - generic [ref=e831]:
+                        - heading "Sinar Kost 2" [level=3] [ref=e832]
+                        - img "Terverifikasi" [ref=e833]
+                      - paragraph [ref=e836]:
+                        - generic [ref=e840]: Kota Palembang
+                      - paragraph [ref=e841]: Komplek Jaka Permai Blok K7
+                    - generic [ref=e842]:
+                      - generic [ref=e843]:
+                        - paragraph [ref=e844]: Rp 1.000.000 /bln
+                        - paragraph [ref=e845]:
+                          - generic [ref=e849]: 7 dari 15 kamar
+                      - button "Detail" [ref=e850]
+              - article [ref=e851] [cursor=pointer]:
+                - generic [ref=e852]:
+                  - generic [ref=e853]:
+                    - img "Anggrek Kost" [ref=e854]
+                    - generic [ref=e855]: Campur
+                  - generic [ref=e856]:
+                    - generic [ref=e857]:
+                      - generic [ref=e858]:
+                        - heading "Anggrek Kost" [level=3] [ref=e859]
+                        - img "Terverifikasi" [ref=e860]
+                      - paragraph [ref=e863]:
+                        - generic [ref=e867]: Seberang Ulu I, Kota Palembang
+                      - paragraph [ref=e868]: 5 Ulu, Seberang Ulu I, Palembang City, South Sumatra 30267
+                    - generic [ref=e869]:
+                      - generic [ref=e870]:
+                        - paragraph [ref=e871]: Rp 875.000 /bln
+                        - paragraph [ref=e872]:
+                          - generic [ref=e876]: 7 dari 15 kamar
+                      - button "Detail" [ref=e877]
+              - article [ref=e878] [cursor=pointer]:
+                - generic [ref=e879]:
+                  - generic [ref=e880]:
+                    - img "Kostanisa 2.0" [ref=e881]
+                    - generic [ref=e882]: Putri
+                  - generic [ref=e883]:
+                    - generic [ref=e884]:
+                      - generic [ref=e885]:
+                        - heading "Kostanisa 2.0" [level=3] [ref=e886]
+                        - img "Terverifikasi" [ref=e887]
+                      - paragraph [ref=e890]:
+                        - generic [ref=e894]: Seberang Ulu I, Kota Palembang
+                      - paragraph [ref=e895]: Jl. Panca Usaha No.2334, 5 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30254
+                    - generic [ref=e896]:
+                      - generic [ref=e897]:
+                        - paragraph [ref=e898]: Rp 1.300.000 /bln
+                        - paragraph [ref=e899]:
+                          - generic [ref=e903]: 11 dari 23 kamar
+                      - button "Detail" [ref=e904]
+              - article [ref=e905] [cursor=pointer]:
+                - generic [ref=e906]:
+                  - generic [ref=e907]:
+                    - img "Kost Sukau" [ref=e908]
+                    - generic [ref=e909]: Campur
+                  - generic [ref=e910]:
+                    - generic [ref=e911]:
+                      - generic [ref=e912]:
+                        - heading "Kost Sukau" [level=3] [ref=e913]
+                        - img "Terverifikasi" [ref=e914]
+                      - paragraph [ref=e917]:
+                        - generic [ref=e921]: Seberang Ulu I, Kota Palembang
+                      - paragraph [ref=e922]: Jl. Panca Usaha, 5 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30251
+                    - generic [ref=e923]:
+                      - generic [ref=e924]:
+                        - paragraph [ref=e925]: Rp 830.000 /bln
+                        - paragraph [ref=e926]:
+                          - generic [ref=e930]: 3 dari 7 kamar
+                      - button "Detail" [ref=e931]
+              - article [ref=e932] [cursor=pointer]:
+                - generic [ref=e933]:
+                  - generic [ref=e934]:
+                    - img "Kost Tige Behadeng" [ref=e935]
+                    - generic [ref=e936]: Campur
+                  - generic [ref=e937]:
+                    - generic [ref=e938]:
+                      - generic [ref=e939]:
+                        - heading "Kost Tige Behadeng" [level=3] [ref=e940]
+                        - img "Terverifikasi" [ref=e941]
+                      - paragraph [ref=e944]:
+                        - generic [ref=e948]: Seberang Ulu I, Kota Palembang
+                      - paragraph [ref=e949]: Lrg. Usaha I, 5 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30267
+                    - generic [ref=e950]:
+                      - generic [ref=e951]:
+                        - paragraph [ref=e952]: Rp 1.000.000 /bln
+                        - paragraph [ref=e953]:
+                          - generic [ref=e957]: 5 dari 10 kamar
+                      - button "Detail" [ref=e958]
+              - article [ref=e959] [cursor=pointer]:
+                - generic [ref=e960]:
+                  - generic [ref=e961]:
+                    - img "Irena Kost" [ref=e962]
+                    - generic [ref=e963]: Putri
+                  - generic [ref=e964]:
+                    - generic [ref=e965]:
+                      - generic [ref=e966]:
+                        - heading "Irena Kost" [level=3] [ref=e967]
+                        - img "Terverifikasi" [ref=e968]
+                      - paragraph [ref=e971]:
+                        - generic [ref=e975]: Seberang Ulu I, Kota Palembang
+                      - paragraph [ref=e976]: Jl. Panca Usaha, 5 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan
+                    - generic [ref=e977]:
+                      - generic [ref=e978]:
+                        - paragraph [ref=e979]: Rp 950.000 /bln
+                        - paragraph [ref=e980]:
+                          - generic [ref=e984]: 3 dari 6 kamar
+                      - button "Detail" [ref=e985]
+              - article [ref=e986] [cursor=pointer]:
+                - generic [ref=e987]:
+                  - generic [ref=e988]:
+                    - img "Ziezie Sultan Kost" [ref=e989]
+                    - generic [ref=e990]: Putri
+                  - generic [ref=e991]:
+                    - generic [ref=e992]:
+                      - generic [ref=e993]:
+                        - heading "Ziezie Sultan Kost" [level=3] [ref=e994]
+                        - img "Terverifikasi" [ref=e995]
+                      - paragraph [ref=e998]:
+                        - generic [ref=e1002]: Seberang Ulu I, Kota Palembang
+                      - paragraph [ref=e1003]: 8 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan
+                    - generic [ref=e1004]:
+                      - generic [ref=e1005]:
+                        - paragraph [ref=e1006]: Rp 840.000 /bln
+                        - paragraph [ref=e1007]:
+                          - generic [ref=e1011]: 6 dari 12 kamar
+                      - button "Detail" [ref=e1012]
+              - article [ref=e1013] [cursor=pointer]:
+                - generic [ref=e1014]:
+                  - generic [ref=e1015]:
+                    - img "Kost Dwikora" [ref=e1016]
+                    - generic [ref=e1017]: Campur
+                  - generic [ref=e1018]:
+                    - generic [ref=e1019]:
+                      - generic [ref=e1020]:
+                        - heading "Kost Dwikora" [level=3] [ref=e1021]
+                        - img "Terverifikasi" [ref=e1022]
+                      - paragraph [ref=e1025]:
+                        - generic [ref=e1029]: Ilir Barat I, Kota Palembang
+                      - paragraph [ref=e1030]: Jl. Sriwijaya, Demang Lebar Daun, Ilir Barat I, Palembang
+                    - generic [ref=e1031]:
+                      - generic [ref=e1032]:
+                        - paragraph [ref=e1033]: Rp 1.600.000 /bln
+                        - paragraph [ref=e1034]:
+                          - generic [ref=e1038]: 10 dari 20 kamar
+                      - button "Detail" [ref=e1039]
+              - article [ref=e1040] [cursor=pointer]:
+                - generic [ref=e1041]:
+                  - generic [ref=e1042]:
+                    - img "Hasanah Kost" [ref=e1043]
+                    - generic [ref=e1044]: Campur
+                  - generic [ref=e1045]:
+                    - generic [ref=e1046]:
+                      - generic [ref=e1047]:
+                        - heading "Hasanah Kost" [level=3] [ref=e1048]
+                        - img "Terverifikasi" [ref=e1049]
+                      - paragraph [ref=e1052]:
+                        - generic [ref=e1056]: Ilir Barat I, Kota Palembang
+                      - paragraph [ref=e1057]: Jl. Macan Kumbang I No.34, Demang Lebar Daun, Kec. Ilir Bar. I, Palembang
+                    - generic [ref=e1058]:
+                      - generic [ref=e1059]:
+                        - paragraph [ref=e1060]: Rp 750.000 /bln
+                        - paragraph [ref=e1061]:
+                          - generic [ref=e1065]: 5 dari 10 kamar
+                      - button "Detail" [ref=e1066]
+              - article [ref=e1067] [cursor=pointer]:
+                - generic [ref=e1068]:
+                  - generic [ref=e1069]:
+                    - img "Kost Sheva" [ref=e1070]
+                    - generic [ref=e1071]: Campur
+                  - generic [ref=e1072]:
+                    - generic [ref=e1073]:
+                      - generic [ref=e1074]:
+                        - heading "Kost Sheva" [level=3] [ref=e1075]
+                        - img "Terverifikasi" [ref=e1076]
+                      - paragraph [ref=e1079]:
+                        - generic [ref=e1083]: Ilir Barat I, Kota Palembang
+                      - paragraph [ref=e1084]: Bukit Baru, Ilir Barat I, Palembang
+                    - generic [ref=e1085]:
+                      - generic [ref=e1086]:
+                        - paragraph [ref=e1087]: Rp 500.000 /bln
+                        - paragraph [ref=e1088]:
+                          - generic [ref=e1092]: 4 dari 8 kamar
+                      - button "Detail" [ref=e1093]
+              - article [ref=e1094] [cursor=pointer]:
+                - generic [ref=e1095]:
+                  - generic [ref=e1096]:
+                    - img "Kost Almawati" [ref=e1097]
+                    - generic [ref=e1098]: Campur
+                  - generic [ref=e1099]:
+                    - generic [ref=e1100]:
+                      - generic [ref=e1101]:
+                        - heading "Kost Almawati" [level=3] [ref=e1102]
+                        - img "Terverifikasi" [ref=e1103]
+                      - paragraph [ref=e1106]:
+                        - generic [ref=e1110]: Jakabaring, Kota Palembang
+                      - paragraph [ref=e1111]: Jl. Bungaran V, RT.17/RW.03, 8 Ulu, Jakabaring, Palembang
+                    - generic [ref=e1112]:
+                      - generic [ref=e1113]:
+                        - paragraph [ref=e1114]: Rp 650.000 /bln
+                        - paragraph [ref=e1115]:
+                          - generic [ref=e1119]: 2 dari 4 kamar
+                      - button "Detail" [ref=e1120]
+              - article [ref=e1121] [cursor=pointer]:
+                - generic [ref=e1122]:
+                  - generic [ref=e1123]:
+                    - img "Kost Putri Bu Lastari" [ref=e1124]
+                    - generic [ref=e1125]: Putri
+                  - generic [ref=e1126]:
+                    - generic [ref=e1127]:
+                      - generic [ref=e1128]:
+                        - heading "Kost Putri Bu Lastari" [level=3] [ref=e1129]
+                        - img "Terverifikasi" [ref=e1130]
+                      - paragraph [ref=e1133]:
+                        - generic [ref=e1137]: Jakabaring, Kota Palembang
+                      - paragraph [ref=e1138]: Jalan Bungaran 5A, 8 Ulu, Jakabaring, Palembang
+                    - generic [ref=e1139]:
+                      - generic [ref=e1140]:
+                        - paragraph [ref=e1141]: Rp 750.000 /bln
+                        - paragraph [ref=e1142]:
+                          - generic [ref=e1146]: 2 dari 4 kamar
+                      - button "Detail" [ref=e1147]
+              - article [ref=e1148] [cursor=pointer]:
+                - generic [ref=e1149]:
+                  - generic [ref=e1150]:
+                    - img "Kost Oni" [ref=e1151]
+                    - generic [ref=e1152]: Campur
+                  - generic [ref=e1153]:
+                    - generic [ref=e1154]:
+                      - generic [ref=e1155]:
+                        - heading "Kost Oni" [level=3] [ref=e1156]
+                        - img "Terverifikasi" [ref=e1157]
+                      - paragraph [ref=e1160]:
+                        - generic [ref=e1164]: Jakabaring, Kota Palembang
+                      - paragraph [ref=e1165]: Jalan Bungaran V, 8 Ulu, Jakabaring, Palembang
+                    - generic [ref=e1166]:
+                      - generic [ref=e1167]:
+                        - paragraph [ref=e1168]: Rp 800.000 /bln
+                        - paragraph [ref=e1169]:
+                          - generic [ref=e1173]: 13 dari 26 kamar
+                      - button "Detail" [ref=e1174]
+              - article [ref=e1175] [cursor=pointer]:
+                - generic [ref=e1176]:
+                  - generic [ref=e1177]:
+                    - img "Kost Pak naz" [ref=e1178]
+                    - generic [ref=e1179]: Campur
+                  - generic [ref=e1180]:
+                    - generic [ref=e1181]:
+                      - generic [ref=e1182]:
+                        - heading "Kost Pak naz" [level=3] [ref=e1183]
+                        - img "Terverifikasi" [ref=e1184]
+                      - paragraph [ref=e1187]:
+                        - generic [ref=e1191]: Kota Palembang
+                      - paragraph [ref=e1192]: Lrg.jaya.Bukit Lama, Kota Palembang, Sumatera Selatan
+                    - generic [ref=e1193]:
+                      - generic [ref=e1194]:
+                        - paragraph [ref=e1195]: Rp 900.000 /bln
+                        - paragraph [ref=e1196]:
+                          - generic [ref=e1200]: 5 dari 10 kamar
+                      - button "Detail" [ref=e1201]
+              - article [ref=e1202] [cursor=pointer]:
+                - generic [ref=e1203]:
+                  - generic [ref=e1204]:
+                    - img "Kost Assalam" [ref=e1205]
+                    - generic [ref=e1206]: Campur
+                  - generic [ref=e1207]:
+                    - generic [ref=e1208]:
+                      - generic [ref=e1209]:
+                        - heading "Kost Assalam" [level=3] [ref=e1210]
+                        - img "Terverifikasi" [ref=e1211]
+                      - paragraph [ref=e1214]:
+                        - generic [ref=e1218]: Ilir Barat I, Kota Palembang
+                      - paragraph [ref=e1219]: Jl As salam Perumahan Villa As salam II, Bukit Lama, Kec. Ilir Bar. I,
+                    - generic [ref=e1220]:
+                      - generic [ref=e1221]:
+                        - paragraph [ref=e1222]: Rp 1.300.000 /bln
+                        - paragraph [ref=e1223]:
+                          - generic [ref=e1227]: 3 dari 6 kamar
+                      - button "Detail" [ref=e1228]
+              - article [ref=e1229] [cursor=pointer]:
+                - generic [ref=e1230]:
+                  - generic [ref=e1231]:
+                    - img "Kost nazili" [ref=e1232]
+                    - generic [ref=e1233]: Putri
+                  - generic [ref=e1234]:
+                    - generic [ref=e1235]:
+                      - generic [ref=e1236]:
+                        - heading "Kost nazili" [level=3] [ref=e1237]
+                        - img "Terverifikasi" [ref=e1238]
+                      - paragraph [ref=e1241]:
+                        - generic [ref=e1245]: Ilir Barat I, Kota Palembang
+                      - paragraph [ref=e1246]: Lrg. Lb. Keranji, Bukit Lama, Kec. Ilir Bar. I, Kota Palembang, Sumatera Selatan 30136
+                    - generic [ref=e1247]:
+                      - generic [ref=e1248]:
+                        - paragraph [ref=e1249]: Rp 1.200.000 /bln
+                        - paragraph [ref=e1250]:
+                          - generic [ref=e1254]: 9 dari 18 kamar
+                      - button "Detail" [ref=e1255]
+              - article [ref=e1256] [cursor=pointer]:
+                - generic [ref=e1257]:
+                  - generic [ref=e1258]:
+                    - img "Nakawali Kost" [ref=e1259]
+                    - generic [ref=e1260]: Putri
+                  - generic [ref=e1261]:
+                    - generic [ref=e1262]:
+                      - generic [ref=e1263]:
+                        - heading "Nakawali Kost" [level=3] [ref=e1264]
+                        - img "Terverifikasi" [ref=e1265]
+                      - paragraph [ref=e1268]:
+                        - generic [ref=e1272]: Seberang Ulu I, Kota Palembang
+                      - paragraph [ref=e1273]: 8 Ulu, Kecamatan Seberang Ulu I, Kota Palembang
+                    - generic [ref=e1274]:
+                      - generic [ref=e1275]:
+                        - paragraph [ref=e1276]: Rp 1.200.000 /bln
+                        - paragraph [ref=e1277]:
+                          - generic [ref=e1281]: 12 dari 24 kamar
+                      - button "Detail" [ref=e1282]
+              - article [ref=e1283] [cursor=pointer]:
+                - generic [ref=e1284]:
+                  - generic [ref=e1285]:
+                    - img "Sister Kost" [ref=e1286]
+                    - generic [ref=e1287]: Putri
+                  - generic [ref=e1288]:
+                    - generic [ref=e1289]:
+                      - generic [ref=e1290]:
+                        - heading "Sister Kost" [level=3] [ref=e1291]
+                        - img "Terverifikasi" [ref=e1292]
+                      - paragraph [ref=e1295]:
+                        - generic [ref=e1299]: Seberang Ulu I, Kota Palembang
+                      - paragraph [ref=e1300]: 8 Ulu, Kecamatan Seberang Ulu I, Kota Palembang
+                    - generic [ref=e1301]:
+                      - generic [ref=e1302]:
+                        - paragraph [ref=e1303]: Rp 1.000.000 /bln
+                        - paragraph [ref=e1304]:
+                          - generic [ref=e1308]: 16 dari 32 kamar
+                      - button "Detail" [ref=e1309]
+              - article [ref=e1310] [cursor=pointer]:
+                - generic [ref=e1311]:
+                  - generic [ref=e1312]:
+                    - img "Kost Bu Mala" [ref=e1313]
+                    - generic [ref=e1314]: Putri
+                  - generic [ref=e1315]:
+                    - generic [ref=e1316]:
+                      - generic [ref=e1317]:
+                        - heading "Kost Bu Mala" [level=3] [ref=e1318]
+                        - img "Terverifikasi" [ref=e1319]
+                      - paragraph [ref=e1322]:
+                        - generic [ref=e1326]: Seberang Ulu I, Kota Palembang
+                      - paragraph [ref=e1327]: 8 Ulu, Kecamatan Seberang Ulu I, Kota Palembang
+                    - generic [ref=e1328]:
+                      - generic [ref=e1329]:
+                        - paragraph [ref=e1330]: Rp 1.000.000 /bln
+                        - paragraph [ref=e1331]:
+                          - generic [ref=e1335]: 4 dari 8 kamar
+                      - button "Detail" [ref=e1336]
+              - article [ref=e1337] [cursor=pointer]:
+                - generic [ref=e1338]:
+                  - generic [ref=e1339]:
+                    - img "Kost Reni 2" [ref=e1340]
+                    - generic [ref=e1341]: Campur
+                  - generic [ref=e1342]:
+                    - generic [ref=e1343]:
+                      - generic [ref=e1344]:
+                        - heading "Kost Reni 2" [level=3] [ref=e1345]
+                        - img "Terverifikasi" [ref=e1346]
+                      - paragraph [ref=e1349]:
+                        - generic [ref=e1353]: Pemulutan, Kab. Ogan Ilir
+                      - paragraph [ref=e1354]: XQ6H+WRQ, Jl. Pangeran Ratu, 15 Ulu, Kec. Pemulutan, Kota Palembang, Sumatera Selatan 30967
+                    - generic [ref=e1355]:
+                      - generic [ref=e1356]:
+                        - paragraph [ref=e1357]: Rp 1.000.000 /bln
+                        - paragraph [ref=e1358]:
+                          - generic [ref=e1362]: 3 dari 6 kamar
+                      - button "Detail" [ref=e1363]
+              - article [ref=e1364] [cursor=pointer]:
+                - generic [ref=e1365]:
+                  - generic [ref=e1366]:
+                    - img "Kost Fikri" [ref=e1367]
+                    - generic [ref=e1368]: Campur
+                  - generic [ref=e1369]:
+                    - generic [ref=e1370]:
+                      - generic [ref=e1371]:
+                        - heading "Kost Fikri" [level=3] [ref=e1372]
+                        - img "Terverifikasi" [ref=e1373]
+                      - paragraph [ref=e1376]:
+                        - generic [ref=e1380]: Pemulutan, Kab. Ogan Ilir
+                      - paragraph [ref=e1381]: XQ6H+WRQ, Jl. Pangeran Ratu, 15 Ulu, Kec. Pemulutan, Kota Palembang, Sumatera Selatan 30967
+                    - generic [ref=e1382]:
+                      - generic [ref=e1383]:
+                        - paragraph [ref=e1384]: Rp 1.200.000 /bln
+                        - paragraph [ref=e1385]:
+                          - generic [ref=e1389]: 3 dari 6 kamar
+                      - button "Detail" [ref=e1390]
+              - article [ref=e1391] [cursor=pointer]:
+                - generic [ref=e1392]:
+                  - generic [ref=e1393]:
+                    - img "Kost Reni" [ref=e1394]
+                    - generic [ref=e1395]: Campur
+                  - generic [ref=e1396]:
+                    - generic [ref=e1397]:
+                      - generic [ref=e1398]:
+                        - heading "Kost Reni" [level=3] [ref=e1399]
+                        - img "Terverifikasi" [ref=e1400]
+                      - paragraph [ref=e1403]:
+                        - generic [ref=e1407]: Pemulutan, Kab. Ogan Ilir
+                      - paragraph [ref=e1408]: XQ6H+WRQ, Jl. Pangeran Ratu, 15 Ulu, Kec. Pemulutan, Kota Palembang, Sumatera Selatan 30967
+                    - generic [ref=e1409]:
+                      - generic [ref=e1410]:
+                        - paragraph [ref=e1411]: Rp 1.000.000 /bln
+                        - paragraph [ref=e1412]:
+                          - generic [ref=e1416]: 4 dari 8 kamar
+                      - button "Detail" [ref=e1417]
+              - article [ref=e1418] [cursor=pointer]:
+                - generic [ref=e1419]:
+                  - generic [ref=e1420]:
+                    - img "FredyDewi A" [ref=e1421]
+                    - generic [ref=e1422]: Campur
+                  - generic [ref=e1423]:
+                    - generic [ref=e1424]:
+                      - generic [ref=e1425]:
+                        - heading "FredyDewi A" [level=3] [ref=e1426]
+                        - img "Terverifikasi" [ref=e1427]
+                      - paragraph [ref=e1430]:
+                        - generic [ref=e1434]: Seberang Ulu I, Kota Palembang
+                      - paragraph [ref=e1435]: Jalan Panca Usaha Lorong Halim 1 Rt 49 Rw 10 Kel. 5 Ulu Kec Seberang Ulu 1
+                    - generic [ref=e1436]:
+                      - generic [ref=e1437]:
+                        - paragraph [ref=e1438]: Rp 1.000.000 /bln
+                        - paragraph [ref=e1439]:
+                          - generic [ref=e1443]: 7 dari 14 kamar
+                      - button "Detail" [ref=e1444]
+              - article [ref=e1445] [cursor=pointer]:
+                - generic [ref=e1446]:
+                  - generic [ref=e1447]:
+                    - img "Kost Adit" [ref=e1448]
+                    - generic [ref=e1449]: Putri
+                  - generic [ref=e1450]:
+                    - generic [ref=e1451]:
+                      - generic [ref=e1452]:
+                        - heading "Kost Adit" [level=3] [ref=e1453]
+                        - img "Terverifikasi" [ref=e1454]
+                      - paragraph [ref=e1457]:
+                        - generic [ref=e1461]: Kota Palembang
+                      - paragraph [ref=e1462]: jl. panca usaha, lorong usaha 2 no 2172
+                    - generic [ref=e1463]:
+                      - generic [ref=e1464]:
+                        - paragraph [ref=e1465]: Rp 916.000 /bln
+                        - paragraph [ref=e1466]:
+                          - generic [ref=e1470]: 2 dari 5 kamar
+                      - button "Detail" [ref=e1471]
+              - article [ref=e1472] [cursor=pointer]:
+                - generic [ref=e1473]:
+                  - generic [ref=e1474]:
+                    - img "Kost Ida Ansyori" [ref=e1475]
+                    - generic [ref=e1476]: Putri
+                  - generic [ref=e1477]:
+                    - generic [ref=e1478]:
+                      - generic [ref=e1479]:
+                        - heading "Kost Ida Ansyori" [level=3] [ref=e1480]
+                        - img "Terverifikasi" [ref=e1481]
+                      - paragraph [ref=e1484]:
+                        - generic [ref=e1488]: Seberang Ulu I, Kota Palembang
+                      - paragraph [ref=e1489]: Jl. Panca Usaha No.5, 5 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30267
+                    - generic [ref=e1490]:
+                      - generic [ref=e1491]:
+                        - paragraph [ref=e1492]: Rp 1.000.000 /bln
+                        - paragraph [ref=e1493]:
+                          - generic [ref=e1497]: 3 dari 6 kamar
+                      - button "Detail" [ref=e1498]
+              - article [ref=e1499] [cursor=pointer]:
+                - generic [ref=e1500]:
+                  - generic [ref=e1501]:
+                    - img "Kost Rere" [ref=e1502]
+                    - generic [ref=e1503]: Campur
+                  - generic [ref=e1504]:
+                    - generic [ref=e1505]:
+                      - generic [ref=e1506]:
+                        - heading "Kost Rere" [level=3] [ref=e1507]
+                        - img "Terverifikasi" [ref=e1508]
+                      - paragraph [ref=e1511]:
+                        - generic [ref=e1515]: Kota Palembang
+                      - paragraph [ref=e1516]: Jalan Banten 4
+                    - generic [ref=e1517]:
+                      - generic [ref=e1518]:
+                        - paragraph [ref=e1519]: Rp 900.000 /bln
+                        - paragraph [ref=e1520]:
+                          - generic [ref=e1524]: 14 dari 28 kamar
+                      - button "Detail" [ref=e1525]
+              - article [ref=e1526] [cursor=pointer]:
+                - generic [ref=e1527]:
+                  - generic [ref=e1528]:
+                    - img "Kost Jeumpa 1&2" [ref=e1529]
+                    - generic [ref=e1530]: Putri
+                  - generic [ref=e1531]:
+                    - generic [ref=e1532]:
+                      - generic [ref=e1533]:
+                        - heading "Kost Jeumpa 1&2" [level=3] [ref=e1534]
+                        - img "Terverifikasi" [ref=e1535]
+                      - paragraph [ref=e1538]:
+                        - generic [ref=e1542]: Kota Palembang
+                      - paragraph [ref=e1543]: Jalan Banten 3
+                    - generic [ref=e1544]:
+                      - generic [ref=e1545]:
+                        - paragraph [ref=e1546]: Rp 1.200.000 /bln
+                        - paragraph [ref=e1547]:
+                          - generic [ref=e1551]: 22 dari 45 kamar
+                      - button "Detail" [ref=e1552]
+              - article [ref=e1553] [cursor=pointer]:
+                - generic [ref=e1554]:
+                  - generic [ref=e1555]:
+                    - img "Kost Rara" [ref=e1556]
+                    - generic [ref=e1557]: Campur
+                  - generic [ref=e1558]:
+                    - generic [ref=e1559]:
+                      - generic [ref=e1560]:
+                        - heading "Kost Rara" [level=3] [ref=e1561]
+                        - img "Terverifikasi" [ref=e1562]
+                      - paragraph [ref=e1565]:
+                        - generic [ref=e1569]: Kota Palembang
+                      - paragraph [ref=e1570]: Jalan Banten 4
+                    - generic [ref=e1571]:
+                      - generic [ref=e1572]:
+                        - paragraph [ref=e1573]: Rp 900.000 /bln
+                        - paragraph [ref=e1574]:
+                          - generic [ref=e1578]: 16 dari 32 kamar
+                      - button "Detail" [ref=e1579]
+              - article [ref=e1580] [cursor=pointer]:
+                - generic [ref=e1581]:
+                  - generic [ref=e1582]:
+                    - img "Kost Dipa" [ref=e1583]
+                    - generic [ref=e1584]: Putri
+                  - generic [ref=e1585]:
+                    - generic [ref=e1586]:
+                      - generic [ref=e1587]:
+                        - heading "Kost Dipa" [level=3] [ref=e1588]
+                        - img "Terverifikasi" [ref=e1589]
+                      - paragraph [ref=e1592]:
+                        - generic [ref=e1596]: Kota Palembang
+                      - paragraph [ref=e1597]: Silaberanti Lrg Flamboyant
+                    - generic [ref=e1598]:
+                      - generic [ref=e1599]:
+                        - paragraph [ref=e1600]: Rp 1.000.000 /bln
+                        - paragraph [ref=e1601]:
+                          - generic [ref=e1605]: 3 dari 7 kamar
+                      - button "Detail" [ref=e1606]
+              - article [ref=e1607] [cursor=pointer]:
+                - generic [ref=e1608]:
+                  - generic [ref=e1609]:
+                    - img "Kost Nilhawati" [ref=e1610]
+                    - generic [ref=e1611]: Putri
+                  - generic [ref=e1612]:
+                    - generic [ref=e1613]:
+                      - generic [ref=e1614]:
+                        - heading "Kost Nilhawati" [level=3] [ref=e1615]
+                        - img "Terverifikasi" [ref=e1616]
+                      - paragraph [ref=e1619]:
+                        - generic [ref=e1623]: Kota Palembang
+                      - paragraph [ref=e1624]: Silaberanti Lrg Flamboyant
+                    - generic [ref=e1625]:
+                      - generic [ref=e1626]:
+                        - paragraph [ref=e1627]: Rp 900.000 /bln
+                        - paragraph [ref=e1628]:
+                          - generic [ref=e1632]: 3 dari 7 kamar
+                      - button "Detail" [ref=e1633]
+              - article [ref=e1634] [cursor=pointer]:
+                - generic [ref=e1635]:
+                  - generic [ref=e1636]:
+                    - img "Kost Anindya" [ref=e1637]
+                    - generic [ref=e1638]: Putri
+                  - generic [ref=e1639]:
+                    - generic [ref=e1640]:
+                      - generic [ref=e1641]:
+                        - heading "Kost Anindya" [level=3] [ref=e1642]
+                        - img "Terverifikasi" [ref=e1643]
+                      - paragraph [ref=e1646]:
+                        - generic [ref=e1650]: Kota Palembang
+                      - paragraph [ref=e1651]: Silaberanti Lrg Flamboyant
+                    - generic [ref=e1652]:
+                      - generic [ref=e1653]:
+                        - paragraph [ref=e1654]: Rp 1.100.000 /bln
+                        - paragraph [ref=e1655]:
+                          - generic [ref=e1659]: 3 dari 6 kamar
+                      - button "Detail" [ref=e1660]
+              - article [ref=e1661] [cursor=pointer]:
+                - generic [ref=e1662]:
+                  - generic [ref=e1663]:
+                    - img "Kost H. Zufri Sibarani" [ref=e1664]
+                    - generic [ref=e1665]: Campur
+                  - generic [ref=e1666]:
+                    - generic [ref=e1667]:
+                      - generic [ref=e1668]:
+                        - heading "Kost H. Zufri Sibarani" [level=3] [ref=e1669]
+                        - img "Terverifikasi" [ref=e1670]
+                      - paragraph [ref=e1673]:
+                        - generic [ref=e1677]: Seberang Ulu I, Kota Palembang
+                      - paragraph [ref=e1678]: Jl. Panca Usaha Lorong Halim I, 5 Ulu, Kecamatan Seberang Ulu I, Kota Palembang
+                    - generic [ref=e1679]:
+                      - generic [ref=e1680]:
+                        - paragraph [ref=e1681]: Rp 800.000 /bln
+                        - paragraph [ref=e1682]:
+                          - generic [ref=e1686]: 2 dari 4 kamar
+                      - button "Detail" [ref=e1687]
+              - article [ref=e1688] [cursor=pointer]:
+                - generic [ref=e1689]:
+                  - generic [ref=e1690]:
+                    - img "Kost FredyDewi A" [ref=e1691]
+                    - generic [ref=e1692]: Putri
+                  - generic [ref=e1693]:
+                    - generic [ref=e1694]:
+                      - generic [ref=e1695]:
+                        - heading "Kost FredyDewi A" [level=3] [ref=e1696]
+                        - img "Terverifikasi" [ref=e1697]
+                      - paragraph [ref=e1700]:
+                        - generic [ref=e1704]: Seberang Ulu I, Kota Palembang
+                      - paragraph [ref=e1705]: Jl. Panca Usaha Lorong Halim I, 5 Ulu, Kecamatan Seberang Ulu I, Kota Palembang
+                    - generic [ref=e1706]:
+                      - generic [ref=e1707]:
+                        - paragraph [ref=e1708]: Rp 1.000.000 /bln
+                        - paragraph [ref=e1709]:
+                          - generic [ref=e1713]: 7 dari 14 kamar
+                      - button "Detail" [ref=e1714]
+              - article [ref=e1715] [cursor=pointer]:
+                - generic [ref=e1716]:
+                  - generic [ref=e1717]:
+                    - img "AR Kost" [ref=e1718]
+                    - generic [ref=e1719]: Putri
+                  - generic [ref=e1720]:
+                    - generic [ref=e1721]:
+                      - generic [ref=e1722]:
+                        - heading "AR Kost" [level=3] [ref=e1723]
+                        - img "Terverifikasi" [ref=e1724]
+                      - paragraph [ref=e1727]:
+                        - generic [ref=e1731]: Seberang Ulu I, Kota Palembang
+                      - paragraph [ref=e1732]: Jl. Panca Usaha 5, 5 Ulu, Kecamatan Seberang Ulu I, Kota Palembang
+                    - generic [ref=e1733]:
+                      - generic [ref=e1734]:
+                        - paragraph [ref=e1735]: Rp 1.100.000 /bln
+                        - paragraph [ref=e1736]:
+                          - generic [ref=e1740]: 9 dari 18 kamar
+                      - button "Detail" [ref=e1741]
+              - article [ref=e1742] [cursor=pointer]:
+                - generic [ref=e1743]:
+                  - generic [ref=e1744]:
+                    - img "Kost Dika" [ref=e1745]
+                    - generic [ref=e1746]: Campur
+                  - generic [ref=e1747]:
+                    - generic [ref=e1748]:
+                      - generic [ref=e1749]:
+                        - heading "Kost Dika" [level=3] [ref=e1750]
+                        - img "Terverifikasi" [ref=e1751]
+                      - paragraph [ref=e1754]:
+                        - generic [ref=e1758]: Seberang Ulu I, Kota Palembang
+                      - paragraph [ref=e1759]: Jl. Harapan No.32, RT.22/RW.05, Silaberanti, Lecamatan Seberang Ulu I, Kota Palembang
+                    - generic [ref=e1760]:
+                      - generic [ref=e1761]:
+                        - paragraph [ref=e1762]: Rp 800.000 /bln
+                        - paragraph [ref=e1763]:
+                          - generic [ref=e1767]: 4 dari 8 kamar
+                      - button "Detail" [ref=e1768]
+              - article [ref=e1769] [cursor=pointer]:
+                - generic [ref=e1770]:
+                  - generic [ref=e1771]:
+                    - img "Kontrakan Pratiwi" [ref=e1772]
+                    - generic [ref=e1773]: Campur
+                  - generic [ref=e1774]:
+                    - generic [ref=e1775]:
+                      - generic [ref=e1776]:
+                        - heading "Kontrakan Pratiwi" [level=3] [ref=e1777]
+                        - img "Terverifikasi" [ref=e1778]
+                      - paragraph [ref=e1781]:
+                        - generic [ref=e1785]: Seberang Ulu I, Kota Palembang
+                      - paragraph [ref=e1786]: Samping Poltabes, Jl. Harapan Jl. Jakabaring, Silaberanti, Kecamatan Seberang Ulu I, Kota Palembang
+                    - generic [ref=e1787]:
+                      - generic [ref=e1788]:
+                        - paragraph [ref=e1789]: Rp 900.000 /bln
+                        - paragraph [ref=e1790]:
+                          - generic [ref=e1794]: 10 dari 20 kamar
+                      - button "Detail" [ref=e1795]
+              - article [ref=e1796] [cursor=pointer]:
+                - generic [ref=e1797]:
+                  - generic [ref=e1798]:
+                    - img "Kontrakan Wijaya" [ref=e1799]
+                    - generic [ref=e1800]: Campur
+                  - generic [ref=e1801]:
+                    - generic [ref=e1802]:
+                      - generic [ref=e1803]:
+                        - heading "Kontrakan Wijaya" [level=3] [ref=e1804]
+                        - img "Terverifikasi" [ref=e1805]
+                      - paragraph [ref=e1808]:
+                        - generic [ref=e1812]: Seberang Ulu I, Kota Palembang
+                      - paragraph [ref=e1813]: Jl. Harapan No.32, RT.22/RW.05, Silaberanti, Lecamatan Seberang Ulu I, Kota Palembang
+                    - generic [ref=e1814]:
+                      - generic [ref=e1815]:
+                        - paragraph [ref=e1816]: Rp 700.000 /bln
+                        - paragraph [ref=e1817]:
+                          - generic [ref=e1821]: 12 dari 25 kamar
+                      - button "Detail" [ref=e1822]
+              - article [ref=e1823] [cursor=pointer]:
+                - generic [ref=e1824]:
+                  - generic [ref=e1825]:
+                    - img "Kos Anisa" [ref=e1826]
+                    - generic [ref=e1827]: Putri
+                  - generic [ref=e1828]:
+                    - generic [ref=e1829]:
+                      - generic [ref=e1830]:
+                        - heading "Kos Anisa" [level=3] [ref=e1831]
+                        - img "Terverifikasi" [ref=e1832]
+                      - paragraph [ref=e1835]:
+                        - generic [ref=e1839]: Kota Palembang
+                      - paragraph [ref=e1840]: Jalan Panca Usaha
+                    - generic [ref=e1841]:
+                      - generic [ref=e1842]:
+                        - paragraph [ref=e1843]: Rp 1.500.000 /bln
+                        - paragraph [ref=e1844]:
+                          - generic [ref=e1848]: 1 dari 2 kamar
+                      - button "Detail" [ref=e1849]
+              - article [ref=e1850] [cursor=pointer]:
+                - generic [ref=e1851]:
+                  - generic [ref=e1852]:
+                    - img "Kos Jeni" [ref=e1853]
+                    - generic [ref=e1854]: Putri
+                  - generic [ref=e1855]:
+                    - generic [ref=e1856]:
+                      - generic [ref=e1857]:
+                        - heading "Kos Jeni" [level=3] [ref=e1858]
+                        - img "Terverifikasi" [ref=e1859]
+                      - paragraph [ref=e1862]:
+                        - generic [ref=e1866]: Kota Palembang
+                      - paragraph [ref=e1867]: Jalan Panca Usaha
+                    - generic [ref=e1868]:
+                      - generic [ref=e1869]:
+                        - paragraph [ref=e1870]: Rp 1.500.000 /bln
+                        - paragraph [ref=e1871]:
+                          - generic [ref=e1875]: 1 dari 3 kamar
+                      - button "Detail" [ref=e1876]
+              - article [ref=e1877] [cursor=pointer]:
+                - generic [ref=e1878]:
+                  - generic [ref=e1879]:
+                    - img "Kos biru panca" [ref=e1880]
+                    - generic [ref=e1881]: Campur
+                  - generic [ref=e1882]:
+                    - generic [ref=e1883]:
+                      - generic [ref=e1884]:
+                        - heading "Kos biru panca" [level=3] [ref=e1885]
+                        - img "Terverifikasi" [ref=e1886]
+                      - paragraph [ref=e1889]:
+                        - generic [ref=e1893]: Kota Palembang
+                      - paragraph [ref=e1894]: Jalan Panca Usaha
+                    - generic [ref=e1895]:
+                      - generic [ref=e1896]:
+                        - paragraph [ref=e1897]: Rp 1.200.000 /bln
+                        - paragraph [ref=e1898]:
+                          - generic [ref=e1902]: 1 dari 2 kamar
+                      - button "Detail" [ref=e1903]
+              - article [ref=e1904] [cursor=pointer]:
+                - generic [ref=e1905]:
+                  - generic [ref=e1906]:
+                    - img "Kos Pangeran Ratu" [ref=e1907]
+                    - generic [ref=e1908]: Campur
+                  - generic [ref=e1909]:
+                    - generic [ref=e1910]:
+                      - generic [ref=e1911]:
+                        - heading "Kos Pangeran Ratu" [level=3] [ref=e1912]
+                        - img "Terverifikasi" [ref=e1913]
+                      - paragraph [ref=e1916]:
+                        - generic [ref=e1920]: Seberang Ulu I, Kota Palembang
+                      - paragraph [ref=e1921]: arif Jakabaring, Jl. Pangeran Ratu Lorong Datuk Arip, 15 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30251
+                    - generic [ref=e1922]:
+                      - generic [ref=e1923]:
+                        - paragraph [ref=e1924]: Rp 1.200.000 /bln
+                        - paragraph [ref=e1925]:
+                          - generic [ref=e1929]: 8 dari 16 kamar
+                      - button "Detail" [ref=e1930]
+              - article [ref=e1931] [cursor=pointer]:
+                - generic [ref=e1932]:
+                  - generic [ref=e1933]:
+                    - img "Kos Santai" [ref=e1934]
+                    - generic [ref=e1935]: Putri
+                  - generic [ref=e1936]:
+                    - generic [ref=e1937]:
+                      - generic [ref=e1938]:
+                        - heading "Kos Santai" [level=3] [ref=e1939]
+                        - img "Terverifikasi" [ref=e1940]
+                      - paragraph [ref=e1943]:
+                        - generic [ref=e1947]: Seberang Ulu I, Kota Palembang
+                      - paragraph [ref=e1948]: arif Jakabaring, Jl. Pangeran Ratu Lorong Datuk Arip, 15 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30251
+                    - generic [ref=e1949]:
+                      - generic [ref=e1950]:
+                        - paragraph [ref=e1951]: Rp 1.000.000 /bln
+                        - paragraph [ref=e1952]:
+                          - generic [ref=e1956]: 3 dari 7 kamar
+                      - button "Detail" [ref=e1957]
+              - article [ref=e1958] [cursor=pointer]:
+                - generic [ref=e1959]:
+                  - generic [ref=e1960]:
+                    - img "Fatimah Kos" [ref=e1961]
+                    - generic [ref=e1962]: Putri
+                  - generic [ref=e1963]:
+                    - generic [ref=e1964]:
+                      - generic [ref=e1965]:
+                        - heading "Fatimah Kos" [level=3] [ref=e1966]
+                        - img "Terverifikasi" [ref=e1967]
+                      - paragraph [ref=e1970]:
+                        - generic [ref=e1974]: Seberang Ulu I, Kota Palembang
+                      - paragraph [ref=e1975]: arif Jakabaring, Jl. Pangeran Ratu Lorong Datuk Arip, 15 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30251
+                    - generic [ref=e1976]:
+                      - generic [ref=e1977]:
+                        - paragraph [ref=e1978]: Rp 1.000.000 /bln
+                        - paragraph [ref=e1979]:
+                          - generic [ref=e1983]: 5 dari 10 kamar
+                      - button "Detail" [ref=e1984]
+              - article [ref=e1985] [cursor=pointer]:
+                - generic [ref=e1986]:
+                  - generic [ref=e1987]:
+                    - img "Kost Om Bakar" [ref=e1988]
+                    - generic [ref=e1989]: Campur
+                  - generic [ref=e1990]:
+                    - generic [ref=e1991]:
+                      - generic [ref=e1992]:
+                        - heading "Kost Om Bakar" [level=3] [ref=e1993]
+                        - img "Terverifikasi" [ref=e1994]
+                      - paragraph [ref=e1997]:
+                        - generic [ref=e2001]: Seberang Ulu II, Kota Palembang
+                      - paragraph [ref=e2002]: 2Q5G+C2G, Jl. Batu Dua, 13 Ulu, Kec. Seberang Ulu II, Kota Palembang, Sumatera Selatan 30118
+                    - generic [ref=e2003]:
+                      - generic [ref=e2004]:
+                        - paragraph [ref=e2005]: Rp 1.000.000 /bln
+                        - paragraph [ref=e2006]:
+                          - generic [ref=e2010]: 4 dari 8 kamar
+                      - button "Detail" [ref=e2011]
+              - article [ref=e2012] [cursor=pointer]:
+                - generic [ref=e2013]:
+                  - generic [ref=e2014]:
+                    - img "Kost Lexus" [ref=e2015]
+                    - generic [ref=e2016]: Campur
+                  - generic [ref=e2017]:
+                    - generic [ref=e2018]:
+                      - generic [ref=e2019]:
+                        - heading "Kost Lexus" [level=3] [ref=e2020]
+                        - img "Terverifikasi" [ref=e2021]
+                      - paragraph [ref=e2024]:
+                        - generic [ref=e2028]: Seberang Ulu II, Kota Palembang
+                      - paragraph [ref=e2029]: 2Q5G+CF3, Lrg. Pulo, 13 Ulu, Kec. Seberang Ulu II, Kota Palembang, Sumatera Selatan 30111
+                    - generic [ref=e2030]:
+                      - generic [ref=e2031]:
+                        - paragraph [ref=e2032]: Rp 1.000.000 /bln
+                        - paragraph [ref=e2033]:
+                          - generic [ref=e2037]: 4 dari 9 kamar
+                      - button "Detail" [ref=e2038]
+              - article [ref=e2039] [cursor=pointer]:
+                - generic [ref=e2040]:
+                  - generic [ref=e2041]:
+                    - img "Yunani Kost" [ref=e2042]
+                    - generic [ref=e2043]: Putri
+                  - generic [ref=e2044]:
+                    - generic [ref=e2045]:
+                      - generic [ref=e2046]:
+                        - heading "Yunani Kost" [level=3] [ref=e2047]
+                        - img "Terverifikasi" [ref=e2048]
+                      - paragraph [ref=e2051]:
+                        - generic [ref=e2055]: Seberang Ulu II, Kota Palembang
+                      - paragraph [ref=e2056]: 2Q4F+XM6, Lorong Kebun, 13 Ulu, Kec. Seberang Ulu II, Kota Palembang, Sumatera Selatan 30116
+                    - generic [ref=e2057]:
+                      - generic [ref=e2058]:
+                        - paragraph [ref=e2059]: Rp 900.000 /bln
+                        - paragraph [ref=e2060]:
+                          - generic [ref=e2064]: 4 dari 8 kamar
+                      - button "Detail" [ref=e2065]
+              - article [ref=e2066] [cursor=pointer]:
+                - generic [ref=e2067]:
+                  - generic [ref=e2068]:
+                    - img "Kost Damai" [ref=e2069]
+                    - generic [ref=e2070]: Campur
+                  - generic [ref=e2071]:
+                    - generic [ref=e2072]:
+                      - generic [ref=e2073]:
+                        - heading "Kost Damai" [level=3] [ref=e2074]
+                        - img "Terverifikasi" [ref=e2075]
+                      - paragraph [ref=e2078]:
+                        - generic [ref=e2082]: Rambutan, Kab. Banyuasin
+                      - paragraph [ref=e2083]: Perumahan taman Ogan permai( genteng hijau, Jl. Perjuangan II No.07, Sungai Kedukan, Kec. Rambutan, Kab. Banyuasin, Sumatera Selatan 30267
+                    - generic [ref=e2084]:
+                      - generic [ref=e2085]:
+                        - paragraph [ref=e2086]: Rp 1.300.000 /bln
+                        - paragraph [ref=e2087]:
+                          - generic [ref=e2091]: 3 dari 7 kamar
+                      - button "Detail" [ref=e2092]
+              - article [ref=e2093] [cursor=pointer]:
+                - generic [ref=e2094]:
+                  - generic [ref=e2095]:
+                    - img "Athiera Kost" [ref=e2096]
+                    - generic [ref=e2097]: Campur
+                  - generic [ref=e2098]:
+                    - generic [ref=e2099]:
+                      - generic [ref=e2100]:
+                        - heading "Athiera Kost" [level=3] [ref=e2101]
+                        - img "Terverifikasi" [ref=e2102]
+                      - paragraph [ref=e2105]:
+                        - generic [ref=e2109]: Rambutan, Kab. Banyuasin
+                      - paragraph [ref=e2110]: Perum, Jakabaring, Jl. Perumahan Taman Ogan Permai Jl. Gubernur H. A Bastari No.4, 15 Ulu, Kec. Rambutan, Kab. Banyuasin, Sumatera Selatan 30257
+                    - generic [ref=e2111]:
+                      - generic [ref=e2112]:
+                        - paragraph [ref=e2113]: Rp 1.000.000 /bln
+                        - paragraph [ref=e2114]:
+                          - generic [ref=e2118]: 3 dari 7 kamar
+                      - button "Detail" [ref=e2119]
+              - article [ref=e2120] [cursor=pointer]:
+                - generic [ref=e2121]:
+                  - generic [ref=e2122]:
+                    - img "Kost Agung Jakabaring Palembang" [ref=e2123]
+                    - generic [ref=e2124]: Campur
+                  - generic [ref=e2125]:
+                    - generic [ref=e2126]:
+                      - generic [ref=e2127]:
+                        - heading "Kost Agung Jakabaring Palembang" [level=3] [ref=e2128]
+                        - img "Terverifikasi" [ref=e2129]
+                      - paragraph [ref=e2132]:
+                        - generic [ref=e2136]: Rambutan, Kota Palembang
+                      - paragraph [ref=e2137]: Perumahan GSS Blok E No. 2, Sungai Kedukan, Kec. Rambutan, Kota Palembang, Sumatera Selatan 30257
+                    - generic [ref=e2138]:
+                      - generic [ref=e2139]:
+                        - paragraph [ref=e2140]: Rp 850.000 /bln
+                        - paragraph [ref=e2141]:
+                          - generic [ref=e2145]: 6 dari 12 kamar
+                      - button "Detail" [ref=e2146]
+          - generic [ref=e2147]:
+            - generic [ref=e2148]: Memuat peta interaktif Palembang...
+            - generic [ref=e2149]:
+              - generic [ref=e2150]: Putra
+              - generic [ref=e2152]: Putri
+              - generic [ref=e2154]: Campur
+  - generic [ref=e2156]:
+    - button "Nuxt DevTools" [ref=e2157] [cursor=pointer]
+    - dialog:
+      - generic: Nuxt DevTools
+      - paragraph: "Nuxt DevTools enables development features in your project. Install it with:"
+      - generic:
+        - code: npm i -D @nuxt/devtools@^4.3.0
+        - button "Copy command"
+      - generic:
+        - generic:
+          - button "Hide in this session"
+          - button "Disable entirely"
+        - button "Install Nuxt DevTools"

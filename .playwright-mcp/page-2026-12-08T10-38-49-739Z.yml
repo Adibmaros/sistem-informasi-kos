@@ -1,0 +1,1695 @@
+- generic [active]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - complementary [ref=e4]:
+        - generic [ref=e5]:
+          - generic [ref=e12]:
+            - heading "PalembangKost" [level=1] [ref=e13]
+            - paragraph [ref=e14]: Peta Kos Palembang & Sumsel
+          - textbox "Mau ngekos dekat mana? Unsri, UMP, LRT..." [ref=e19]
+          - generic [ref=e20]:
+            - button "≤ 1 Juta" [ref=e21] [cursor=pointer]
+            - button "Bebas Banjir" [ref=e22] [cursor=pointer]
+            - button "Dekat Unsri" [ref=e26] [cursor=pointer]
+            - button "Dekat UMP" [ref=e27] [cursor=pointer]
+            - button "Dekat LRT" [ref=e28] [cursor=pointer]
+            - button "Putri" [ref=e29] [cursor=pointer]
+            - button "Putra" [ref=e30] [cursor=pointer]
+          - generic [ref=e31]:
+            - button "Filter" [ref=e33] [cursor=pointer]
+            - generic [ref=e35]:
+              - generic [ref=e36]:
+                - strong [ref=e37]: "78"
+                - text: kos
+              - combobox "Urutkan daftar kos" [ref=e38]:
+                - option "Rekomendasi" [selected]
+                - option "Termurah"
+                - option "Termahal"
+                - option "Kamar Terbanyak"
+                - option "Terbaru"
+        - generic [ref=e39]:
+          - article [ref=e40] [cursor=pointer]:
+            - generic [ref=e41]:
+              - generic [ref=e42]:
+                - img "ARNI Kost" [ref=e43]
+                - generic [ref=e44]: Putri
+              - generic [ref=e45]:
+                - generic [ref=e46]:
+                  - generic [ref=e47]:
+                    - heading "ARNI Kost" [level=3] [ref=e48]
+                    - img "Terverifikasi" [ref=e49]
+                  - paragraph [ref=e52]:
+                    - generic [ref=e56]: Kota Palembang
+                  - generic [ref=e57]: Bebas Banjir
+                - generic [ref=e62]:
+                  - generic [ref=e63]:
+                    - paragraph [ref=e64]: Rp 500.000 /bln
+                    - paragraph [ref=e65]:
+                      - generic [ref=e69]: 2 dari 4 kamar
+                  - generic [ref=e70]:
+                    - button "Bandingkan kos" [ref=e71]
+                    - button "Detail" [ref=e79]
+          - article [ref=e80] [cursor=pointer]:
+            - generic [ref=e81]:
+              - generic [ref=e82]:
+                - img "Kost Sheva" [ref=e83]
+                - generic [ref=e84]: Campur
+              - generic [ref=e85]:
+                - generic [ref=e86]:
+                  - generic [ref=e87]:
+                    - heading "Kost Sheva" [level=3] [ref=e88]
+                    - img "Terverifikasi" [ref=e89]
+                  - paragraph [ref=e92]:
+                    - generic [ref=e96]: Ilir Barat I, Kota Palembang
+                  - generic [ref=e97]: Bebas Banjir
+                - generic [ref=e102]:
+                  - generic [ref=e103]:
+                    - paragraph [ref=e104]: Rp 500.000 /bln
+                    - paragraph [ref=e105]:
+                      - generic [ref=e109]: 4 dari 8 kamar
+                  - generic [ref=e110]:
+                    - button "Bandingkan kos" [ref=e111]
+                    - button "Detail" [ref=e119]
+          - article [ref=e120] [cursor=pointer]:
+            - generic [ref=e121]:
+              - generic [ref=e122]:
+                - img "Kost Aditya" [ref=e123]
+                - generic [ref=e124]: Putri
+              - generic [ref=e125]:
+                - generic [ref=e126]:
+                  - generic [ref=e127]:
+                    - heading "Kost Aditya" [level=3] [ref=e128]
+                    - img "Terverifikasi" [ref=e129]
+                  - paragraph [ref=e132]:
+                    - generic [ref=e136]: Seberang Ulu I, Kota Palembang
+                  - generic [ref=e137]: Bebas Banjir
+                - generic [ref=e142]:
+                  - generic [ref=e143]:
+                    - paragraph [ref=e144]: Rp 600.000 /bln
+                    - paragraph [ref=e145]:
+                      - generic [ref=e149]: 3 dari 7 kamar
+                  - generic [ref=e150]:
+                    - button "Bandingkan kos" [ref=e151]
+                    - button "Detail" [ref=e159]
+          - article [ref=e160] [cursor=pointer]:
+            - generic [ref=e161]:
+              - generic [ref=e162]:
+                - img "Kost Ilyas" [ref=e163]
+                - generic [ref=e164]: Campur
+              - generic [ref=e165]:
+                - generic [ref=e166]:
+                  - generic [ref=e167]:
+                    - heading "Kost Ilyas" [level=3] [ref=e168]
+                    - img "Terverifikasi" [ref=e169]
+                  - paragraph [ref=e172]:
+                    - generic [ref=e176]: Seberang Ulu I, Kota Palembang
+                  - generic [ref=e177]: Bebas Banjir
+                - generic [ref=e182]:
+                  - generic [ref=e183]:
+                    - paragraph [ref=e184]: Rp 600.000 /bln
+                    - paragraph [ref=e185]:
+                      - generic [ref=e189]: 4 dari 8 kamar
+                  - generic [ref=e190]:
+                    - button "Bandingkan kos" [ref=e191]
+                    - button "Detail" [ref=e199]
+          - article [ref=e200] [cursor=pointer]:
+            - generic [ref=e201]:
+              - generic [ref=e202]:
+                - img "Kost Almawati" [ref=e203]
+                - generic [ref=e204]: Campur
+              - generic [ref=e205]:
+                - generic [ref=e206]:
+                  - generic [ref=e207]:
+                    - heading "Kost Almawati" [level=3] [ref=e208]
+                    - img "Terverifikasi" [ref=e209]
+                  - paragraph [ref=e212]:
+                    - generic [ref=e216]: Jakabaring, Kota Palembang
+                  - generic [ref=e217]: Bebas Banjir
+                - generic [ref=e222]:
+                  - generic [ref=e223]:
+                    - paragraph [ref=e224]: Rp 650.000 /bln
+                    - paragraph [ref=e225]:
+                      - generic [ref=e229]: 2 dari 4 kamar
+                  - generic [ref=e230]:
+                    - button "Bandingkan kos" [ref=e231]
+                    - button "Detail" [ref=e239]
+          - article [ref=e240] [cursor=pointer]:
+            - generic [ref=e241]:
+              - generic [ref=e242]:
+                - img "Kos Mama Husna" [ref=e243]
+                - generic [ref=e244]: Campur
+              - generic [ref=e245]:
+                - generic [ref=e246]:
+                  - generic [ref=e247]:
+                    - heading "Kos Mama Husna" [level=3] [ref=e248]
+                    - img "Terverifikasi" [ref=e249]
+                  - paragraph [ref=e252]:
+                    - generic [ref=e256]: Sukarami, Kota Palembang
+                  - generic [ref=e257]: Bebas Banjir
+                - generic [ref=e262]:
+                  - generic [ref=e263]:
+                    - paragraph [ref=e264]: Rp 700.000 /bln
+                    - paragraph [ref=e265]:
+                      - generic [ref=e269]: 5 dari 10 kamar
+                  - generic [ref=e270]:
+                    - button "Bandingkan kos" [ref=e271]
+                    - button "Detail" [ref=e279]
+          - article [ref=e280] [cursor=pointer]:
+            - generic [ref=e281]:
+              - generic [ref=e282]:
+                - img "Kontrakan Wijaya" [ref=e283]
+                - generic [ref=e284]: Campur
+              - generic [ref=e285]:
+                - generic [ref=e286]:
+                  - generic [ref=e287]:
+                    - heading "Kontrakan Wijaya" [level=3] [ref=e288]
+                    - img "Terverifikasi" [ref=e289]
+                  - paragraph [ref=e292]:
+                    - generic [ref=e296]: Seberang Ulu I, Kota Palembang
+                  - generic [ref=e297]: Bebas Banjir
+                - generic [ref=e302]:
+                  - generic [ref=e303]:
+                    - paragraph [ref=e304]: Rp 700.000 /bln
+                    - paragraph [ref=e305]:
+                      - generic [ref=e309]: 12 dari 25 kamar
+                  - generic [ref=e310]:
+                    - button "Bandingkan kos" [ref=e311]
+                    - button "Detail" [ref=e319]
+          - article [ref=e320] [cursor=pointer]:
+            - generic [ref=e321]:
+              - generic [ref=e322]:
+                - img "Kost Rizki" [ref=e323]
+                - generic [ref=e324]: Putri
+              - generic [ref=e325]:
+                - generic [ref=e326]:
+                  - generic [ref=e327]:
+                    - heading "Kost Rizki" [level=3] [ref=e328]
+                    - img "Terverifikasi" [ref=e329]
+                  - paragraph [ref=e332]:
+                    - generic [ref=e336]: Seberang Ulu I, Kota Palembang
+                  - generic [ref=e337]: Bebas Banjir
+                - generic [ref=e342]:
+                  - generic [ref=e343]:
+                    - paragraph [ref=e344]: Rp 750.000 /bln
+                    - paragraph [ref=e345]:
+                      - generic [ref=e349]: 2 dari 5 kamar
+                  - generic [ref=e350]:
+                    - button "Bandingkan kos" [ref=e351]
+                    - button "Detail" [ref=e359]
+          - article [ref=e360] [cursor=pointer]:
+            - generic [ref=e361]:
+              - generic [ref=e362]:
+                - img "kost adzka" [ref=e363]
+                - generic [ref=e364]: Campur
+              - generic [ref=e365]:
+                - generic [ref=e366]:
+                  - generic [ref=e367]:
+                    - heading "kost adzka" [level=3] [ref=e368]
+                    - img "Terverifikasi" [ref=e369]
+                  - paragraph [ref=e372]:
+                    - generic [ref=e376]: Sukarami, Kota Palembang
+                  - generic [ref=e377]: Bebas Banjir
+                - generic [ref=e382]:
+                  - generic [ref=e383]:
+                    - paragraph [ref=e384]: Rp 750.000 /bln
+                    - paragraph [ref=e385]:
+                      - generic [ref=e389]: 7 dari 15 kamar
+                  - generic [ref=e390]:
+                    - button "Bandingkan kos" [ref=e391]
+                    - button "Detail" [ref=e399]
+          - article [ref=e400] [cursor=pointer]:
+            - generic [ref=e401]:
+              - generic [ref=e402]:
+                - img "Kos Bu Hajah" [ref=e403]
+                - generic [ref=e404]: Putri
+              - generic [ref=e405]:
+                - generic [ref=e406]:
+                  - generic [ref=e407]:
+                    - heading "Kos Bu Hajah" [level=3] [ref=e408]
+                    - img "Terverifikasi" [ref=e409]
+                  - paragraph [ref=e412]:
+                    - generic [ref=e416]: Kota Palembang
+                  - generic [ref=e417]: Bebas Banjir
+                - generic [ref=e422]:
+                  - generic [ref=e423]:
+                    - paragraph [ref=e424]: Rp 750.000 /bln
+                    - paragraph [ref=e425]:
+                      - generic [ref=e429]: 3 dari 6 kamar
+                  - generic [ref=e430]:
+                    - button "Bandingkan kos" [ref=e431]
+                    - button "Detail" [ref=e439]
+          - article [ref=e440] [cursor=pointer]:
+            - generic [ref=e441]:
+              - generic [ref=e442]:
+                - img "Hasanah Kost" [ref=e443]
+                - generic [ref=e444]: Campur
+              - generic [ref=e445]:
+                - generic [ref=e446]:
+                  - generic [ref=e447]:
+                    - heading "Hasanah Kost" [level=3] [ref=e448]
+                    - img "Terverifikasi" [ref=e449]
+                  - paragraph [ref=e452]:
+                    - generic [ref=e456]: Ilir Barat I, Kota Palembang
+                  - generic [ref=e457]: Bebas Banjir
+                - generic [ref=e462]:
+                  - generic [ref=e463]:
+                    - paragraph [ref=e464]: Rp 750.000 /bln
+                    - paragraph [ref=e465]:
+                      - generic [ref=e469]: 5 dari 10 kamar
+                  - generic [ref=e470]:
+                    - button "Bandingkan kos" [ref=e471]
+                    - button "Detail" [ref=e479]
+          - article [ref=e480] [cursor=pointer]:
+            - generic [ref=e481]:
+              - generic [ref=e482]:
+                - img "Kost Putri Bu Lastari" [ref=e483]
+                - generic [ref=e484]: Putri
+              - generic [ref=e485]:
+                - generic [ref=e486]:
+                  - generic [ref=e487]:
+                    - heading "Kost Putri Bu Lastari" [level=3] [ref=e488]
+                    - img "Terverifikasi" [ref=e489]
+                  - paragraph [ref=e492]:
+                    - generic [ref=e496]: Jakabaring, Kota Palembang
+                  - generic [ref=e497]: Bebas Banjir
+                - generic [ref=e502]:
+                  - generic [ref=e503]:
+                    - paragraph [ref=e504]: Rp 750.000 /bln
+                    - paragraph [ref=e505]:
+                      - generic [ref=e509]: 2 dari 4 kamar
+                  - generic [ref=e510]:
+                    - button "Bandingkan kos" [ref=e511]
+                    - button "Detail" [ref=e519]
+          - article [ref=e520] [cursor=pointer]:
+            - generic [ref=e521]:
+              - generic [ref=e522]:
+                - img "Kost Hijau" [ref=e523]
+                - generic [ref=e524]: Campur
+              - generic [ref=e525]:
+                - generic [ref=e526]:
+                  - generic [ref=e527]:
+                    - heading "Kost Hijau" [level=3] [ref=e528]
+                    - img "Terverifikasi" [ref=e529]
+                  - paragraph [ref=e532]:
+                    - generic [ref=e536]: Kota Palembang
+                  - generic [ref=e537]: Bebas Banjir
+                - generic [ref=e542]:
+                  - generic [ref=e543]:
+                    - paragraph [ref=e544]: Rp 800.000 /bln
+                    - paragraph [ref=e545]:
+                      - generic [ref=e549]: 3 dari 7 kamar
+                  - generic [ref=e550]:
+                    - button "Bandingkan kos" [ref=e551]
+                    - button "Detail" [ref=e559]
+          - article [ref=e560] [cursor=pointer]:
+            - generic [ref=e561]:
+              - generic [ref=e562]:
+                - img "Kost Mami Peny" [ref=e563]
+                - generic [ref=e564]: Campur
+              - generic [ref=e565]:
+                - generic [ref=e566]:
+                  - generic [ref=e567]:
+                    - heading "Kost Mami Peny" [level=3] [ref=e568]
+                    - img "Terverifikasi" [ref=e569]
+                  - paragraph [ref=e572]:
+                    - generic [ref=e576]: Sukarami, Kota Palembang
+                  - generic [ref=e577]: Bebas Banjir
+                - generic [ref=e582]:
+                  - generic [ref=e583]:
+                    - paragraph [ref=e584]: Rp 800.000 /bln
+                    - paragraph [ref=e585]:
+                      - generic [ref=e589]: 2 dari 5 kamar
+                  - generic [ref=e590]:
+                    - button "Bandingkan kos" [ref=e591]
+                    - button "Detail" [ref=e599]
+          - article [ref=e600] [cursor=pointer]:
+            - generic [ref=e601]:
+              - generic [ref=e602]:
+                - img "Kost Oni" [ref=e603]
+                - generic [ref=e604]: Campur
+              - generic [ref=e605]:
+                - generic [ref=e606]:
+                  - generic [ref=e607]:
+                    - heading "Kost Oni" [level=3] [ref=e608]
+                    - img "Terverifikasi" [ref=e609]
+                  - paragraph [ref=e612]:
+                    - generic [ref=e616]: Jakabaring, Kota Palembang
+                  - generic [ref=e617]: Bebas Banjir
+                - generic [ref=e622]:
+                  - generic [ref=e623]:
+                    - paragraph [ref=e624]: Rp 800.000 /bln
+                    - paragraph [ref=e625]:
+                      - generic [ref=e629]: 13 dari 26 kamar
+                  - generic [ref=e630]:
+                    - button "Bandingkan kos" [ref=e631]
+                    - button "Detail" [ref=e639]
+          - article [ref=e640] [cursor=pointer]:
+            - generic [ref=e641]:
+              - generic [ref=e642]:
+                - img "Kost H. Zufri Sibarani" [ref=e643]
+                - generic [ref=e644]: Campur
+              - generic [ref=e645]:
+                - generic [ref=e646]:
+                  - generic [ref=e647]:
+                    - heading "Kost H. Zufri Sibarani" [level=3] [ref=e648]
+                    - img "Terverifikasi" [ref=e649]
+                  - paragraph [ref=e652]:
+                    - generic [ref=e656]: Seberang Ulu I, Kota Palembang
+                  - generic [ref=e657]: Bebas Banjir
+                - generic [ref=e662]:
+                  - generic [ref=e663]:
+                    - paragraph [ref=e664]: Rp 800.000 /bln
+                    - paragraph [ref=e665]:
+                      - generic [ref=e669]: 2 dari 4 kamar
+                  - generic [ref=e670]:
+                    - button "Bandingkan kos" [ref=e671]
+                    - button "Detail" [ref=e679]
+          - article [ref=e680] [cursor=pointer]:
+            - generic [ref=e681]:
+              - generic [ref=e682]:
+                - img "Kost Dika" [ref=e683]
+                - generic [ref=e684]: Campur
+              - generic [ref=e685]:
+                - generic [ref=e686]:
+                  - generic [ref=e687]:
+                    - heading "Kost Dika" [level=3] [ref=e688]
+                    - img "Terverifikasi" [ref=e689]
+                  - paragraph [ref=e692]:
+                    - generic [ref=e696]: Seberang Ulu I, Kota Palembang
+                  - generic [ref=e697]: Bebas Banjir
+                - generic [ref=e702]:
+                  - generic [ref=e703]:
+                    - paragraph [ref=e704]: Rp 800.000 /bln
+                    - paragraph [ref=e705]:
+                      - generic [ref=e709]: 4 dari 8 kamar
+                  - generic [ref=e710]:
+                    - button "Bandingkan kos" [ref=e711]
+                    - button "Detail" [ref=e719]
+          - article [ref=e720] [cursor=pointer]:
+            - generic [ref=e721]:
+              - generic [ref=e722]:
+                - img "Kost Sukau" [ref=e723]
+                - generic [ref=e724]: Campur
+              - generic [ref=e725]:
+                - generic [ref=e726]:
+                  - generic [ref=e727]:
+                    - heading "Kost Sukau" [level=3] [ref=e728]
+                    - img "Terverifikasi" [ref=e729]
+                  - paragraph [ref=e732]:
+                    - generic [ref=e736]: Seberang Ulu I, Kota Palembang
+                  - generic [ref=e737]: Bebas Banjir
+                - generic [ref=e742]:
+                  - generic [ref=e743]:
+                    - paragraph [ref=e744]: Rp 830.000 /bln
+                    - paragraph [ref=e745]:
+                      - generic [ref=e749]: 3 dari 7 kamar
+                  - generic [ref=e750]:
+                    - button "Bandingkan kos" [ref=e751]
+                    - button "Detail" [ref=e759]
+          - article [ref=e760] [cursor=pointer]:
+            - generic [ref=e761]:
+              - generic [ref=e762]:
+                - img "Ziezie Sultan Kost" [ref=e763]
+                - generic [ref=e764]: Putri
+              - generic [ref=e765]:
+                - generic [ref=e766]:
+                  - generic [ref=e767]:
+                    - heading "Ziezie Sultan Kost" [level=3] [ref=e768]
+                    - img "Terverifikasi" [ref=e769]
+                  - paragraph [ref=e772]:
+                    - generic [ref=e776]: Seberang Ulu I, Kota Palembang
+                  - generic [ref=e777]: Bebas Banjir
+                - generic [ref=e782]:
+                  - generic [ref=e783]:
+                    - paragraph [ref=e784]: Rp 840.000 /bln
+                    - paragraph [ref=e785]:
+                      - generic [ref=e789]: 6 dari 12 kamar
+                  - generic [ref=e790]:
+                    - button "Bandingkan kos" [ref=e791]
+                    - button "Detail" [ref=e799]
+          - article [ref=e800] [cursor=pointer]:
+            - generic [ref=e801]:
+              - generic [ref=e802]:
+                - img "Inara Kost" [ref=e803]
+                - generic [ref=e804]: Campur
+              - generic [ref=e805]:
+                - generic [ref=e806]:
+                  - generic [ref=e807]:
+                    - heading "Inara Kost" [level=3] [ref=e808]
+                    - img "Terverifikasi" [ref=e809]
+                  - paragraph [ref=e812]:
+                    - generic [ref=e816]: Ilir Barat I, Kota Palembang
+                  - generic [ref=e817]: Bebas Banjir
+                - generic [ref=e822]:
+                  - generic [ref=e823]:
+                    - paragraph [ref=e824]: Rp 850.000 /bln
+                    - paragraph [ref=e825]:
+                      - generic [ref=e829]: 5 dari 10 kamar
+                  - generic [ref=e830]:
+                    - button "Bandingkan kos" [ref=e831]
+                    - button "Detail" [ref=e839]
+          - article [ref=e840] [cursor=pointer]:
+            - generic [ref=e841]:
+              - generic [ref=e842]:
+                - img "Kost Barokah 3" [ref=e843]
+                - generic [ref=e844]: Putri
+              - generic [ref=e845]:
+                - generic [ref=e846]:
+                  - generic [ref=e847]:
+                    - heading "Kost Barokah 3" [level=3] [ref=e848]
+                    - img "Terverifikasi" [ref=e849]
+                  - paragraph [ref=e852]:
+                    - generic [ref=e856]: Seberang Ulu I, Kota Palembang
+                  - generic [ref=e857]: Bebas Banjir
+                - generic [ref=e862]:
+                  - generic [ref=e863]:
+                    - paragraph [ref=e864]: Rp 850.000 /bln
+                    - paragraph [ref=e865]:
+                      - generic [ref=e869]: 12 dari 25 kamar
+                  - generic [ref=e870]:
+                    - button "Bandingkan kos" [ref=e871]
+                    - button "Detail" [ref=e879]
+          - article [ref=e880] [cursor=pointer]:
+            - generic [ref=e881]:
+              - generic [ref=e882]:
+                - img "Kost Agung Jakabaring Palembang" [ref=e883]
+                - generic [ref=e884]: Campur
+              - generic [ref=e885]:
+                - generic [ref=e886]:
+                  - generic [ref=e887]:
+                    - heading "Kost Agung Jakabaring Palembang" [level=3] [ref=e888]
+                    - img "Terverifikasi" [ref=e889]
+                  - paragraph [ref=e892]:
+                    - generic [ref=e896]: Rambutan, Kota Palembang
+                  - generic [ref=e897]: Bebas Banjir
+                - generic [ref=e902]:
+                  - generic [ref=e903]:
+                    - paragraph [ref=e904]: Rp 850.000 /bln
+                    - paragraph [ref=e905]:
+                      - generic [ref=e909]: 6 dari 12 kamar
+                  - generic [ref=e910]:
+                    - button "Bandingkan kos" [ref=e911]
+                    - button "Detail" [ref=e919]
+          - article [ref=e920] [cursor=pointer]:
+            - generic [ref=e921]:
+              - generic [ref=e922]:
+                - img "Anggrek Kost" [ref=e923]
+                - generic [ref=e924]: Campur
+              - generic [ref=e925]:
+                - generic [ref=e926]:
+                  - generic [ref=e927]:
+                    - heading "Anggrek Kost" [level=3] [ref=e928]
+                    - img "Terverifikasi" [ref=e929]
+                  - paragraph [ref=e932]:
+                    - generic [ref=e936]: Seberang Ulu I, Kota Palembang
+                  - generic [ref=e937]: Bebas Banjir
+                - generic [ref=e942]:
+                  - generic [ref=e943]:
+                    - paragraph [ref=e944]: Rp 875.000 /bln
+                    - paragraph [ref=e945]:
+                      - generic [ref=e949]: 7 dari 15 kamar
+                  - generic [ref=e950]:
+                    - button "Bandingkan kos" [ref=e951]
+                    - button "Detail" [ref=e959]
+          - article [ref=e960] [cursor=pointer]:
+            - generic [ref=e961]:
+              - generic [ref=e962]:
+                - img "Kost PSE" [ref=e963]
+                - generic [ref=e964]: Campur
+              - generic [ref=e965]:
+                - generic [ref=e966]:
+                  - generic [ref=e967]:
+                    - heading "Kost PSE" [level=3] [ref=e968]
+                    - img "Terverifikasi" [ref=e969]
+                  - paragraph [ref=e972]:
+                    - generic [ref=e976]: Seberang Ulu I, Kota Palembang
+                  - generic [ref=e977]: Bebas Banjir
+                - generic [ref=e982]:
+                  - generic [ref=e983]:
+                    - paragraph [ref=e984]: Rp 900.000 /bln
+                    - paragraph [ref=e985]:
+                      - generic [ref=e989]: 4 dari 8 kamar
+                  - generic [ref=e990]:
+                    - button "Bandingkan kos" [ref=e991]
+                    - button "Detail" [ref=e999]
+          - article [ref=e1000] [cursor=pointer]:
+            - generic [ref=e1001]:
+              - generic [ref=e1002]:
+                - img "Kost Pak naz" [ref=e1003]
+                - generic [ref=e1004]: Campur
+              - generic [ref=e1005]:
+                - generic [ref=e1006]:
+                  - generic [ref=e1007]:
+                    - heading "Kost Pak naz" [level=3] [ref=e1008]
+                    - img "Terverifikasi" [ref=e1009]
+                  - paragraph [ref=e1012]:
+                    - generic [ref=e1016]: Kota Palembang
+                  - generic [ref=e1017]: Bebas Banjir
+                - generic [ref=e1022]:
+                  - generic [ref=e1023]:
+                    - paragraph [ref=e1024]: Rp 900.000 /bln
+                    - paragraph [ref=e1025]:
+                      - generic [ref=e1029]: 5 dari 10 kamar
+                  - generic [ref=e1030]:
+                    - button "Bandingkan kos" [ref=e1031]
+                    - button "Detail" [ref=e1039]
+          - article [ref=e1040] [cursor=pointer]:
+            - generic [ref=e1041]:
+              - generic [ref=e1042]:
+                - img "Kost Rere" [ref=e1043]
+                - generic [ref=e1044]: Campur
+              - generic [ref=e1045]:
+                - generic [ref=e1046]:
+                  - generic [ref=e1047]:
+                    - heading "Kost Rere" [level=3] [ref=e1048]
+                    - img "Terverifikasi" [ref=e1049]
+                  - paragraph [ref=e1052]:
+                    - generic [ref=e1056]: Kota Palembang
+                  - generic [ref=e1057]: Bebas Banjir
+                - generic [ref=e1062]:
+                  - generic [ref=e1063]:
+                    - paragraph [ref=e1064]: Rp 900.000 /bln
+                    - paragraph [ref=e1065]:
+                      - generic [ref=e1069]: 14 dari 28 kamar
+                  - generic [ref=e1070]:
+                    - button "Bandingkan kos" [ref=e1071]
+                    - button "Detail" [ref=e1079]
+          - article [ref=e1080] [cursor=pointer]:
+            - generic [ref=e1081]:
+              - generic [ref=e1082]:
+                - img "Kost Rara" [ref=e1083]
+                - generic [ref=e1084]: Campur
+              - generic [ref=e1085]:
+                - generic [ref=e1086]:
+                  - generic [ref=e1087]:
+                    - heading "Kost Rara" [level=3] [ref=e1088]
+                    - img "Terverifikasi" [ref=e1089]
+                  - paragraph [ref=e1092]:
+                    - generic [ref=e1096]: Kota Palembang
+                  - generic [ref=e1097]: Bebas Banjir
+                - generic [ref=e1102]:
+                  - generic [ref=e1103]:
+                    - paragraph [ref=e1104]: Rp 900.000 /bln
+                    - paragraph [ref=e1105]:
+                      - generic [ref=e1109]: 16 dari 32 kamar
+                  - generic [ref=e1110]:
+                    - button "Bandingkan kos" [ref=e1111]
+                    - button "Detail" [ref=e1119]
+          - article [ref=e1120] [cursor=pointer]:
+            - generic [ref=e1121]:
+              - generic [ref=e1122]:
+                - img "Kost Nilhawati" [ref=e1123]
+                - generic [ref=e1124]: Putri
+              - generic [ref=e1125]:
+                - generic [ref=e1126]:
+                  - generic [ref=e1127]:
+                    - heading "Kost Nilhawati" [level=3] [ref=e1128]
+                    - img "Terverifikasi" [ref=e1129]
+                  - paragraph [ref=e1132]:
+                    - generic [ref=e1136]: Kota Palembang
+                  - generic [ref=e1137]: Bebas Banjir
+                - generic [ref=e1142]:
+                  - generic [ref=e1143]:
+                    - paragraph [ref=e1144]: Rp 900.000 /bln
+                    - paragraph [ref=e1145]:
+                      - generic [ref=e1149]: 3 dari 7 kamar
+                  - generic [ref=e1150]:
+                    - button "Bandingkan kos" [ref=e1151]
+                    - button "Detail" [ref=e1159]
+          - article [ref=e1160] [cursor=pointer]:
+            - generic [ref=e1161]:
+              - generic [ref=e1162]:
+                - img "Kontrakan Pratiwi" [ref=e1163]
+                - generic [ref=e1164]: Campur
+              - generic [ref=e1165]:
+                - generic [ref=e1166]:
+                  - generic [ref=e1167]:
+                    - heading "Kontrakan Pratiwi" [level=3] [ref=e1168]
+                    - img "Terverifikasi" [ref=e1169]
+                  - paragraph [ref=e1172]:
+                    - generic [ref=e1176]: Seberang Ulu I, Kota Palembang
+                  - generic [ref=e1177]: Bebas Banjir
+                - generic [ref=e1182]:
+                  - generic [ref=e1183]:
+                    - paragraph [ref=e1184]: Rp 900.000 /bln
+                    - paragraph [ref=e1185]:
+                      - generic [ref=e1189]: 10 dari 20 kamar
+                  - generic [ref=e1190]:
+                    - button "Bandingkan kos" [ref=e1191]
+                    - button "Detail" [ref=e1199]
+          - article [ref=e1200] [cursor=pointer]:
+            - generic [ref=e1201]:
+              - generic [ref=e1202]:
+                - img "Yunani Kost" [ref=e1203]
+                - generic [ref=e1204]: Putri
+              - generic [ref=e1205]:
+                - generic [ref=e1206]:
+                  - generic [ref=e1207]:
+                    - heading "Yunani Kost" [level=3] [ref=e1208]
+                    - img "Terverifikasi" [ref=e1209]
+                  - paragraph [ref=e1212]:
+                    - generic [ref=e1216]: Seberang Ulu II, Kota Palembang
+                  - generic [ref=e1217]: Bebas Banjir
+                - generic [ref=e1222]:
+                  - generic [ref=e1223]:
+                    - paragraph [ref=e1224]: Rp 900.000 /bln
+                    - paragraph [ref=e1225]:
+                      - generic [ref=e1229]: 4 dari 8 kamar
+                  - generic [ref=e1230]:
+                    - button "Bandingkan kos" [ref=e1231]
+                    - button "Detail" [ref=e1239]
+          - article [ref=e1240] [cursor=pointer]:
+            - generic [ref=e1241]:
+              - generic [ref=e1242]:
+                - img "Kost Adit" [ref=e1243]
+                - generic [ref=e1244]: Putri
+              - generic [ref=e1245]:
+                - generic [ref=e1246]:
+                  - generic [ref=e1247]:
+                    - heading "Kost Adit" [level=3] [ref=e1248]
+                    - img "Terverifikasi" [ref=e1249]
+                  - paragraph [ref=e1252]:
+                    - generic [ref=e1256]: Kota Palembang
+                  - generic [ref=e1257]: Bebas Banjir
+                - generic [ref=e1262]:
+                  - generic [ref=e1263]:
+                    - paragraph [ref=e1264]: Rp 916.000 /bln
+                    - paragraph [ref=e1265]:
+                      - generic [ref=e1269]: 2 dari 5 kamar
+                  - generic [ref=e1270]:
+                    - button "Bandingkan kos" [ref=e1271]
+                    - button "Detail" [ref=e1279]
+          - article [ref=e1280] [cursor=pointer]:
+            - generic [ref=e1281]:
+              - generic [ref=e1282]:
+                - img "Irena Kost" [ref=e1283]
+                - generic [ref=e1284]: Putri
+              - generic [ref=e1285]:
+                - generic [ref=e1286]:
+                  - generic [ref=e1287]:
+                    - heading "Irena Kost" [level=3] [ref=e1288]
+                    - img "Terverifikasi" [ref=e1289]
+                  - paragraph [ref=e1292]:
+                    - generic [ref=e1296]: Seberang Ulu I, Kota Palembang
+                  - generic [ref=e1297]: Bebas Banjir
+                - generic [ref=e1302]:
+                  - generic [ref=e1303]:
+                    - paragraph [ref=e1304]: Rp 950.000 /bln
+                    - paragraph [ref=e1305]:
+                      - generic [ref=e1309]: 3 dari 6 kamar
+                  - generic [ref=e1310]:
+                    - button "Bandingkan kos" [ref=e1311]
+                    - button "Detail" [ref=e1319]
+          - article [ref=e1320] [cursor=pointer]:
+            - generic [ref=e1321]:
+              - generic [ref=e1322]:
+                - img "Kost wangi" [ref=e1323]
+                - generic [ref=e1324]: Campur
+              - generic [ref=e1325]:
+                - generic [ref=e1326]:
+                  - generic [ref=e1327]:
+                    - heading "Kost wangi" [level=3] [ref=e1328]
+                    - img "Terverifikasi" [ref=e1329]
+                  - paragraph [ref=e1332]:
+                    - generic [ref=e1336]: Sukarami, Kota Palembang
+                  - generic [ref=e1337]: Bebas Banjir
+                - generic [ref=e1342]:
+                  - generic [ref=e1343]:
+                    - paragraph [ref=e1344]: Rp 1.000.000 /bln
+                    - paragraph [ref=e1345]:
+                      - generic [ref=e1349]: 3 dari 7 kamar
+                  - generic [ref=e1350]:
+                    - button "Bandingkan kos" [ref=e1351]
+                    - button "Detail" [ref=e1359]
+          - article [ref=e1360] [cursor=pointer]:
+            - generic [ref=e1361]:
+              - generic [ref=e1362]:
+                - img "Lala Kost" [ref=e1363]
+                - generic [ref=e1364]: Campur
+              - generic [ref=e1365]:
+                - generic [ref=e1366]:
+                  - generic [ref=e1367]:
+                    - heading "Lala Kost" [level=3] [ref=e1368]
+                    - img "Terverifikasi" [ref=e1369]
+                  - paragraph [ref=e1372]:
+                    - generic [ref=e1376]: Seberang Ulu I, Kota Palembang
+                  - generic [ref=e1377]: Bebas Banjir
+                - generic [ref=e1382]:
+                  - generic [ref=e1383]:
+                    - paragraph [ref=e1384]: Rp 1.000.000 /bln
+                    - paragraph [ref=e1385]:
+                      - generic [ref=e1389]: 5 dari 10 kamar
+                  - generic [ref=e1390]:
+                    - button "Bandingkan kos" [ref=e1391]
+                    - button "Detail" [ref=e1399]
+          - article [ref=e1400] [cursor=pointer]:
+            - generic [ref=e1401]:
+              - generic [ref=e1402]:
+                - img "Sinar Kost" [ref=e1403]
+                - generic [ref=e1404]: Putri
+              - generic [ref=e1405]:
+                - generic [ref=e1406]:
+                  - generic [ref=e1407]:
+                    - heading "Sinar Kost" [level=3] [ref=e1408]
+                    - img "Terverifikasi" [ref=e1409]
+                  - paragraph [ref=e1412]:
+                    - generic [ref=e1416]: Kota Palembang
+                  - generic [ref=e1417]: Bebas Banjir
+                - generic [ref=e1422]:
+                  - generic [ref=e1423]:
+                    - paragraph [ref=e1424]: Rp 1.000.000 /bln
+                    - paragraph [ref=e1425]:
+                      - generic [ref=e1429]: 5 dari 10 kamar
+                  - generic [ref=e1430]:
+                    - button "Bandingkan kos" [ref=e1431]
+                    - button "Detail" [ref=e1439]
+          - article [ref=e1440] [cursor=pointer]:
+            - generic [ref=e1441]:
+              - generic [ref=e1442]:
+                - img "AP KOST" [ref=e1443]
+                - generic [ref=e1444]: Campur
+              - generic [ref=e1445]:
+                - generic [ref=e1446]:
+                  - generic [ref=e1447]:
+                    - heading "AP KOST" [level=3] [ref=e1448]
+                    - img "Terverifikasi" [ref=e1449]
+                  - paragraph [ref=e1452]:
+                    - generic [ref=e1456]: Sukarami, Kota Palembang
+                  - generic [ref=e1457]: Bebas Banjir
+                - generic [ref=e1462]:
+                  - generic [ref=e1463]:
+                    - paragraph [ref=e1464]: Rp 1.000.000 - Rp 2.000.000 /bln
+                    - paragraph [ref=e1465]:
+                      - generic [ref=e1469]: 10 dari 20 kamar
+                  - generic [ref=e1470]:
+                    - button "Bandingkan kos" [ref=e1471]
+                    - button "Detail" [ref=e1479]
+          - article [ref=e1480] [cursor=pointer]:
+            - generic [ref=e1481]:
+              - generic [ref=e1482]:
+                - img "Nabila kost" [ref=e1483]
+                - generic [ref=e1484]: Putri
+              - generic [ref=e1485]:
+                - generic [ref=e1486]:
+                  - generic [ref=e1487]:
+                    - heading "Nabila kost" [level=3] [ref=e1488]
+                    - img "Terverifikasi" [ref=e1489]
+                  - paragraph [ref=e1492]:
+                    - generic [ref=e1496]: Kota Palembang
+                  - generic [ref=e1497]: Bebas Banjir
+                - generic [ref=e1502]:
+                  - generic [ref=e1503]:
+                    - paragraph [ref=e1504]: Rp 1.000.000 /bln
+                    - paragraph [ref=e1505]:
+                      - generic [ref=e1509]: 5 dari 10 kamar
+                  - generic [ref=e1510]:
+                    - button "Bandingkan kos" [ref=e1511]
+                    - button "Detail" [ref=e1519]
+          - article [ref=e1520] [cursor=pointer]:
+            - generic [ref=e1521]:
+              - generic [ref=e1522]:
+                - img "Gumeg Kost" [ref=e1523]
+                - generic [ref=e1524]: Putri
+              - generic [ref=e1525]:
+                - generic [ref=e1526]:
+                  - generic [ref=e1527]:
+                    - heading "Gumeg Kost" [level=3] [ref=e1528]
+                    - img "Terverifikasi" [ref=e1529]
+                  - paragraph [ref=e1532]:
+                    - generic [ref=e1536]: Kota Palembang
+                  - generic [ref=e1537]: Bebas Banjir
+                - generic [ref=e1542]:
+                  - generic [ref=e1543]:
+                    - paragraph [ref=e1544]: Rp 1.000.000 /bln
+                    - paragraph [ref=e1545]:
+                      - generic [ref=e1549]: 7 dari 15 kamar
+                  - generic [ref=e1550]:
+                    - button "Bandingkan kos" [ref=e1551]
+                    - button "Detail" [ref=e1559]
+          - article [ref=e1560] [cursor=pointer]:
+            - generic [ref=e1561]:
+              - generic [ref=e1562]:
+                - img "Sinar Kost 2" [ref=e1563]
+                - generic [ref=e1564]: Putri
+              - generic [ref=e1565]:
+                - generic [ref=e1566]:
+                  - generic [ref=e1567]:
+                    - heading "Sinar Kost 2" [level=3] [ref=e1568]
+                    - img "Terverifikasi" [ref=e1569]
+                  - paragraph [ref=e1572]:
+                    - generic [ref=e1576]: Kota Palembang
+                  - generic [ref=e1577]: Bebas Banjir
+                - generic [ref=e1582]:
+                  - generic [ref=e1583]:
+                    - paragraph [ref=e1584]: Rp 1.000.000 /bln
+                    - paragraph [ref=e1585]:
+                      - generic [ref=e1589]: 7 dari 15 kamar
+                  - generic [ref=e1590]:
+                    - button "Bandingkan kos" [ref=e1591]
+                    - button "Detail" [ref=e1599]
+          - article [ref=e1600] [cursor=pointer]:
+            - generic [ref=e1601]:
+              - generic [ref=e1602]:
+                - img "Kost Tige Behadeng" [ref=e1603]
+                - generic [ref=e1604]: Campur
+              - generic [ref=e1605]:
+                - generic [ref=e1606]:
+                  - generic [ref=e1607]:
+                    - heading "Kost Tige Behadeng" [level=3] [ref=e1608]
+                    - img "Terverifikasi" [ref=e1609]
+                  - paragraph [ref=e1612]:
+                    - generic [ref=e1616]: Seberang Ulu I, Kota Palembang
+                  - generic [ref=e1617]: Bebas Banjir
+                - generic [ref=e1622]:
+                  - generic [ref=e1623]:
+                    - paragraph [ref=e1624]: Rp 1.000.000 /bln
+                    - paragraph [ref=e1625]:
+                      - generic [ref=e1629]: 5 dari 10 kamar
+                  - generic [ref=e1630]:
+                    - button "Bandingkan kos" [ref=e1631]
+                    - button "Detail" [ref=e1639]
+          - article [ref=e1640] [cursor=pointer]:
+            - generic [ref=e1641]:
+              - generic [ref=e1642]:
+                - img "Sister Kost" [ref=e1643]
+                - generic [ref=e1644]: Putri
+              - generic [ref=e1645]:
+                - generic [ref=e1646]:
+                  - generic [ref=e1647]:
+                    - heading "Sister Kost" [level=3] [ref=e1648]
+                    - img "Terverifikasi" [ref=e1649]
+                  - paragraph [ref=e1652]:
+                    - generic [ref=e1656]: Seberang Ulu I, Kota Palembang
+                  - generic [ref=e1657]: Bebas Banjir
+                - generic [ref=e1662]:
+                  - generic [ref=e1663]:
+                    - paragraph [ref=e1664]: Rp 1.000.000 /bln
+                    - paragraph [ref=e1665]:
+                      - generic [ref=e1669]: 16 dari 32 kamar
+                  - generic [ref=e1670]:
+                    - button "Bandingkan kos" [ref=e1671]
+                    - button "Detail" [ref=e1679]
+          - article [ref=e1680] [cursor=pointer]:
+            - generic [ref=e1681]:
+              - generic [ref=e1682]:
+                - img "Kost Bu Mala" [ref=e1683]
+                - generic [ref=e1684]: Putri
+              - generic [ref=e1685]:
+                - generic [ref=e1686]:
+                  - generic [ref=e1687]:
+                    - heading "Kost Bu Mala" [level=3] [ref=e1688]
+                    - img "Terverifikasi" [ref=e1689]
+                  - paragraph [ref=e1692]:
+                    - generic [ref=e1696]: Seberang Ulu I, Kota Palembang
+                  - generic [ref=e1697]: Bebas Banjir
+                - generic [ref=e1702]:
+                  - generic [ref=e1703]:
+                    - paragraph [ref=e1704]: Rp 1.000.000 /bln
+                    - paragraph [ref=e1705]:
+                      - generic [ref=e1709]: 4 dari 8 kamar
+                  - generic [ref=e1710]:
+                    - button "Bandingkan kos" [ref=e1711]
+                    - button "Detail" [ref=e1719]
+          - article [ref=e1720] [cursor=pointer]:
+            - generic [ref=e1721]:
+              - generic [ref=e1722]:
+                - img "Kost Reni 2" [ref=e1723]
+                - generic [ref=e1724]: Campur
+              - generic [ref=e1725]:
+                - generic [ref=e1726]:
+                  - generic [ref=e1727]:
+                    - heading "Kost Reni 2" [level=3] [ref=e1728]
+                    - img "Terverifikasi" [ref=e1729]
+                  - paragraph [ref=e1732]:
+                    - generic [ref=e1736]: Pemulutan, Kab. Ogan Ilir
+                  - generic [ref=e1737]: Bebas Banjir
+                - generic [ref=e1742]:
+                  - generic [ref=e1743]:
+                    - paragraph [ref=e1744]: Rp 1.000.000 /bln
+                    - paragraph [ref=e1745]:
+                      - generic [ref=e1749]: 3 dari 6 kamar
+                  - generic [ref=e1750]:
+                    - button "Bandingkan kos" [ref=e1751]
+                    - button "Detail" [ref=e1759]
+          - article [ref=e1760] [cursor=pointer]:
+            - generic [ref=e1761]:
+              - generic [ref=e1762]:
+                - img "Kost Reni" [ref=e1763]
+                - generic [ref=e1764]: Campur
+              - generic [ref=e1765]:
+                - generic [ref=e1766]:
+                  - generic [ref=e1767]:
+                    - heading "Kost Reni" [level=3] [ref=e1768]
+                    - img "Terverifikasi" [ref=e1769]
+                  - paragraph [ref=e1772]:
+                    - generic [ref=e1776]: Pemulutan, Kab. Ogan Ilir
+                  - generic [ref=e1777]: Bebas Banjir
+                - generic [ref=e1782]:
+                  - generic [ref=e1783]:
+                    - paragraph [ref=e1784]: Rp 1.000.000 /bln
+                    - paragraph [ref=e1785]:
+                      - generic [ref=e1789]: 4 dari 8 kamar
+                  - generic [ref=e1790]:
+                    - button "Bandingkan kos" [ref=e1791]
+                    - button "Detail" [ref=e1799]
+          - article [ref=e1800] [cursor=pointer]:
+            - generic [ref=e1801]:
+              - generic [ref=e1802]:
+                - img "FredyDewi A" [ref=e1803]
+                - generic [ref=e1804]: Campur
+              - generic [ref=e1805]:
+                - generic [ref=e1806]:
+                  - generic [ref=e1807]:
+                    - heading "FredyDewi A" [level=3] [ref=e1808]
+                    - img "Terverifikasi" [ref=e1809]
+                  - paragraph [ref=e1812]:
+                    - generic [ref=e1816]: Seberang Ulu I, Kota Palembang
+                  - generic [ref=e1817]: Bebas Banjir
+                - generic [ref=e1822]:
+                  - generic [ref=e1823]:
+                    - paragraph [ref=e1824]: Rp 1.000.000 /bln
+                    - paragraph [ref=e1825]:
+                      - generic [ref=e1829]: 7 dari 14 kamar
+                  - generic [ref=e1830]:
+                    - button "Bandingkan kos" [ref=e1831]
+                    - button "Detail" [ref=e1839]
+          - article [ref=e1840] [cursor=pointer]:
+            - generic [ref=e1841]:
+              - generic [ref=e1842]:
+                - img "Kost Ida Ansyori" [ref=e1843]
+                - generic [ref=e1844]: Putri
+              - generic [ref=e1845]:
+                - generic [ref=e1846]:
+                  - generic [ref=e1847]:
+                    - heading "Kost Ida Ansyori" [level=3] [ref=e1848]
+                    - img "Terverifikasi" [ref=e1849]
+                  - paragraph [ref=e1852]:
+                    - generic [ref=e1856]: Seberang Ulu I, Kota Palembang
+                  - generic [ref=e1857]: Bebas Banjir
+                - generic [ref=e1862]:
+                  - generic [ref=e1863]:
+                    - paragraph [ref=e1864]: Rp 1.000.000 /bln
+                    - paragraph [ref=e1865]:
+                      - generic [ref=e1869]: 3 dari 6 kamar
+                  - generic [ref=e1870]:
+                    - button "Bandingkan kos" [ref=e1871]
+                    - button "Detail" [ref=e1879]
+          - article [ref=e1880] [cursor=pointer]:
+            - generic [ref=e1881]:
+              - generic [ref=e1882]:
+                - img "Kost Dipa" [ref=e1883]
+                - generic [ref=e1884]: Putri
+              - generic [ref=e1885]:
+                - generic [ref=e1886]:
+                  - generic [ref=e1887]:
+                    - heading "Kost Dipa" [level=3] [ref=e1888]
+                    - img "Terverifikasi" [ref=e1889]
+                  - paragraph [ref=e1892]:
+                    - generic [ref=e1896]: Kota Palembang
+                  - generic [ref=e1897]: Bebas Banjir
+                - generic [ref=e1902]:
+                  - generic [ref=e1903]:
+                    - paragraph [ref=e1904]: Rp 1.000.000 /bln
+                    - paragraph [ref=e1905]:
+                      - generic [ref=e1909]: 3 dari 7 kamar
+                  - generic [ref=e1910]:
+                    - button "Bandingkan kos" [ref=e1911]
+                    - button "Detail" [ref=e1919]
+          - article [ref=e1920] [cursor=pointer]:
+            - generic [ref=e1921]:
+              - generic [ref=e1922]:
+                - img "Kost FredyDewi A" [ref=e1923]
+                - generic [ref=e1924]: Putri
+              - generic [ref=e1925]:
+                - generic [ref=e1926]:
+                  - generic [ref=e1927]:
+                    - heading "Kost FredyDewi A" [level=3] [ref=e1928]
+                    - img "Terverifikasi" [ref=e1929]
+                  - paragraph [ref=e1932]:
+                    - generic [ref=e1936]: Seberang Ulu I, Kota Palembang
+                  - generic [ref=e1937]: Bebas Banjir
+                - generic [ref=e1942]:
+                  - generic [ref=e1943]:
+                    - paragraph [ref=e1944]: Rp 1.000.000 /bln
+                    - paragraph [ref=e1945]:
+                      - generic [ref=e1949]: 7 dari 14 kamar
+                  - generic [ref=e1950]:
+                    - button "Bandingkan kos" [ref=e1951]
+                    - button "Detail" [ref=e1959]
+          - article [ref=e1960] [cursor=pointer]:
+            - generic [ref=e1961]:
+              - generic [ref=e1962]:
+                - img "Kos Santai" [ref=e1963]
+                - generic [ref=e1964]: Putri
+              - generic [ref=e1965]:
+                - generic [ref=e1966]:
+                  - generic [ref=e1967]:
+                    - heading "Kos Santai" [level=3] [ref=e1968]
+                    - img "Terverifikasi" [ref=e1969]
+                  - paragraph [ref=e1972]:
+                    - generic [ref=e1976]: Seberang Ulu I, Kota Palembang
+                  - generic [ref=e1977]: Bebas Banjir
+                - generic [ref=e1982]:
+                  - generic [ref=e1983]:
+                    - paragraph [ref=e1984]: Rp 1.000.000 /bln
+                    - paragraph [ref=e1985]:
+                      - generic [ref=e1989]: 3 dari 7 kamar
+                  - generic [ref=e1990]:
+                    - button "Bandingkan kos" [ref=e1991]
+                    - button "Detail" [ref=e1999]
+          - article [ref=e2000] [cursor=pointer]:
+            - generic [ref=e2001]:
+              - generic [ref=e2002]:
+                - img "Fatimah Kos" [ref=e2003]
+                - generic [ref=e2004]: Putri
+              - generic [ref=e2005]:
+                - generic [ref=e2006]:
+                  - generic [ref=e2007]:
+                    - heading "Fatimah Kos" [level=3] [ref=e2008]
+                    - img "Terverifikasi" [ref=e2009]
+                  - paragraph [ref=e2012]:
+                    - generic [ref=e2016]: Seberang Ulu I, Kota Palembang
+                  - generic [ref=e2017]: Bebas Banjir
+                - generic [ref=e2022]:
+                  - generic [ref=e2023]:
+                    - paragraph [ref=e2024]: Rp 1.000.000 /bln
+                    - paragraph [ref=e2025]:
+                      - generic [ref=e2029]: 5 dari 10 kamar
+                  - generic [ref=e2030]:
+                    - button "Bandingkan kos" [ref=e2031]
+                    - button "Detail" [ref=e2039]
+          - article [ref=e2040] [cursor=pointer]:
+            - generic [ref=e2041]:
+              - generic [ref=e2042]:
+                - img "Kost Om Bakar" [ref=e2043]
+                - generic [ref=e2044]: Campur
+              - generic [ref=e2045]:
+                - generic [ref=e2046]:
+                  - generic [ref=e2047]:
+                    - heading "Kost Om Bakar" [level=3] [ref=e2048]
+                    - img "Terverifikasi" [ref=e2049]
+                  - paragraph [ref=e2052]:
+                    - generic [ref=e2056]: Seberang Ulu II, Kota Palembang
+                  - generic [ref=e2057]: Bebas Banjir
+                - generic [ref=e2062]:
+                  - generic [ref=e2063]:
+                    - paragraph [ref=e2064]: Rp 1.000.000 /bln
+                    - paragraph [ref=e2065]:
+                      - generic [ref=e2069]: 4 dari 8 kamar
+                  - generic [ref=e2070]:
+                    - button "Bandingkan kos" [ref=e2071]
+                    - button "Detail" [ref=e2079]
+          - article [ref=e2080] [cursor=pointer]:
+            - generic [ref=e2081]:
+              - generic [ref=e2082]:
+                - img "Kost Lexus" [ref=e2083]
+                - generic [ref=e2084]: Campur
+              - generic [ref=e2085]:
+                - generic [ref=e2086]:
+                  - generic [ref=e2087]:
+                    - heading "Kost Lexus" [level=3] [ref=e2088]
+                    - img "Terverifikasi" [ref=e2089]
+                  - paragraph [ref=e2092]:
+                    - generic [ref=e2096]: Seberang Ulu II, Kota Palembang
+                  - generic [ref=e2097]: Bebas Banjir
+                - generic [ref=e2102]:
+                  - generic [ref=e2103]:
+                    - paragraph [ref=e2104]: Rp 1.000.000 /bln
+                    - paragraph [ref=e2105]:
+                      - generic [ref=e2109]: 4 dari 9 kamar
+                  - generic [ref=e2110]:
+                    - button "Bandingkan kos" [ref=e2111]
+                    - button "Detail" [ref=e2119]
+          - article [ref=e2120] [cursor=pointer]:
+            - generic [ref=e2121]:
+              - generic [ref=e2122]:
+                - img "Athiera Kost" [ref=e2123]
+                - generic [ref=e2124]: Campur
+              - generic [ref=e2125]:
+                - generic [ref=e2126]:
+                  - generic [ref=e2127]:
+                    - heading "Athiera Kost" [level=3] [ref=e2128]
+                    - img "Terverifikasi" [ref=e2129]
+                  - paragraph [ref=e2132]:
+                    - generic [ref=e2136]: Rambutan, Kab. Banyuasin
+                  - generic [ref=e2137]: Bebas Banjir
+                - generic [ref=e2142]:
+                  - generic [ref=e2143]:
+                    - paragraph [ref=e2144]: Rp 1.000.000 /bln
+                    - paragraph [ref=e2145]:
+                      - generic [ref=e2149]: 3 dari 7 kamar
+                  - generic [ref=e2150]:
+                    - button "Bandingkan kos" [ref=e2151]
+                    - button "Detail" [ref=e2159]
+          - article [ref=e2160] [cursor=pointer]:
+            - generic [ref=e2161]:
+              - generic [ref=e2162]:
+                - img "Alfiya Kost Exclusive" [ref=e2163]
+                - generic [ref=e2164]: Campur
+              - generic [ref=e2165]:
+                - generic [ref=e2166]:
+                  - generic [ref=e2167]:
+                    - heading "Alfiya Kost Exclusive" [level=3] [ref=e2168]
+                    - img "Terverifikasi" [ref=e2169]
+                  - paragraph [ref=e2172]:
+                    - generic [ref=e2176]: Ilir Barat I, Kota Palembang
+                  - generic [ref=e2177]: Bebas Banjir
+                - generic [ref=e2182]:
+                  - generic [ref=e2183]:
+                    - paragraph [ref=e2184]: Rp 1.100.000 /bln
+                    - paragraph [ref=e2185]:
+                      - generic [ref=e2189]: 12 dari 25 kamar
+                  - generic [ref=e2190]:
+                    - button "Bandingkan kos" [ref=e2191]
+                    - button "Detail" [ref=e2199]
+          - article [ref=e2200] [cursor=pointer]:
+            - generic [ref=e2201]:
+              - generic [ref=e2202]:
+                - img "Kost Anindya" [ref=e2203]
+                - generic [ref=e2204]: Putri
+              - generic [ref=e2205]:
+                - generic [ref=e2206]:
+                  - generic [ref=e2207]:
+                    - heading "Kost Anindya" [level=3] [ref=e2208]
+                    - img "Terverifikasi" [ref=e2209]
+                  - paragraph [ref=e2212]:
+                    - generic [ref=e2216]: Kota Palembang
+                  - generic [ref=e2217]: Bebas Banjir
+                - generic [ref=e2222]:
+                  - generic [ref=e2223]:
+                    - paragraph [ref=e2224]: Rp 1.100.000 /bln
+                    - paragraph [ref=e2225]:
+                      - generic [ref=e2229]: 3 dari 6 kamar
+                  - generic [ref=e2230]:
+                    - button "Bandingkan kos" [ref=e2231]
+                    - button "Detail" [ref=e2239]
+          - article [ref=e2240] [cursor=pointer]:
+            - generic [ref=e2241]:
+              - generic [ref=e2242]:
+                - img "AR Kost" [ref=e2243]
+                - generic [ref=e2244]: Putri
+              - generic [ref=e2245]:
+                - generic [ref=e2246]:
+                  - generic [ref=e2247]:
+                    - heading "AR Kost" [level=3] [ref=e2248]
+                    - img "Terverifikasi" [ref=e2249]
+                  - paragraph [ref=e2252]:
+                    - generic [ref=e2256]: Seberang Ulu I, Kota Palembang
+                  - generic [ref=e2257]: Bebas Banjir
+                - generic [ref=e2262]:
+                  - generic [ref=e2263]:
+                    - paragraph [ref=e2264]: Rp 1.100.000 /bln
+                    - paragraph [ref=e2265]:
+                      - generic [ref=e2269]: 9 dari 18 kamar
+                  - generic [ref=e2270]:
+                    - button "Bandingkan kos" [ref=e2271]
+                    - button "Detail" [ref=e2279]
+          - article [ref=e2280] [cursor=pointer]:
+            - generic [ref=e2281]:
+              - generic [ref=e2282]:
+                - img "Kost Elis" [ref=e2283]
+                - generic [ref=e2284]: Campur
+              - generic [ref=e2285]:
+                - generic [ref=e2286]:
+                  - generic [ref=e2287]:
+                    - heading "Kost Elis" [level=3] [ref=e2288]
+                    - img "Terverifikasi" [ref=e2289]
+                  - paragraph [ref=e2292]:
+                    - generic [ref=e2296]: Ilir Barat I, Kota Palembang
+                  - generic [ref=e2297]: Bebas Banjir
+                - generic [ref=e2302]:
+                  - generic [ref=e2303]:
+                    - paragraph [ref=e2304]: Rp 1.200.000 /bln
+                    - paragraph [ref=e2305]:
+                      - generic [ref=e2309]: 5 dari 10 kamar
+                  - generic [ref=e2310]:
+                    - button "Bandingkan kos" [ref=e2311]
+                    - button "Detail" [ref=e2319]
+          - article [ref=e2320] [cursor=pointer]:
+            - generic [ref=e2321]:
+              - generic [ref=e2322]:
+                - img "Kost nazili" [ref=e2323]
+                - generic [ref=e2324]: Putri
+              - generic [ref=e2325]:
+                - generic [ref=e2326]:
+                  - generic [ref=e2327]:
+                    - heading "Kost nazili" [level=3] [ref=e2328]
+                    - img "Terverifikasi" [ref=e2329]
+                  - paragraph [ref=e2332]:
+                    - generic [ref=e2336]: Ilir Barat I, Kota Palembang
+                  - generic [ref=e2337]: Bebas Banjir
+                - generic [ref=e2342]:
+                  - generic [ref=e2343]:
+                    - paragraph [ref=e2344]: Rp 1.200.000 /bln
+                    - paragraph [ref=e2345]:
+                      - generic [ref=e2349]: 9 dari 18 kamar
+                  - generic [ref=e2350]:
+                    - button "Bandingkan kos" [ref=e2351]
+                    - button "Detail" [ref=e2359]
+          - article [ref=e2360] [cursor=pointer]:
+            - generic [ref=e2361]:
+              - generic [ref=e2362]:
+                - img "Nakawali Kost" [ref=e2363]
+                - generic [ref=e2364]: Putri
+              - generic [ref=e2365]:
+                - generic [ref=e2366]:
+                  - generic [ref=e2367]:
+                    - heading "Nakawali Kost" [level=3] [ref=e2368]
+                    - img "Terverifikasi" [ref=e2369]
+                  - paragraph [ref=e2372]:
+                    - generic [ref=e2376]: Seberang Ulu I, Kota Palembang
+                  - generic [ref=e2377]: Bebas Banjir
+                - generic [ref=e2382]:
+                  - generic [ref=e2383]:
+                    - paragraph [ref=e2384]: Rp 1.200.000 /bln
+                    - paragraph [ref=e2385]:
+                      - generic [ref=e2389]: 12 dari 24 kamar
+                  - generic [ref=e2390]:
+                    - button "Bandingkan kos" [ref=e2391]
+                    - button "Detail" [ref=e2399]
+          - article [ref=e2400] [cursor=pointer]:
+            - generic [ref=e2401]:
+              - generic [ref=e2402]:
+                - img "Kost Fikri" [ref=e2403]
+                - generic [ref=e2404]: Campur
+              - generic [ref=e2405]:
+                - generic [ref=e2406]:
+                  - generic [ref=e2407]:
+                    - heading "Kost Fikri" [level=3] [ref=e2408]
+                    - img "Terverifikasi" [ref=e2409]
+                  - paragraph [ref=e2412]:
+                    - generic [ref=e2416]: Pemulutan, Kab. Ogan Ilir
+                  - generic [ref=e2417]: Bebas Banjir
+                - generic [ref=e2422]:
+                  - generic [ref=e2423]:
+                    - paragraph [ref=e2424]: Rp 1.200.000 /bln
+                    - paragraph [ref=e2425]:
+                      - generic [ref=e2429]: 3 dari 6 kamar
+                  - generic [ref=e2430]:
+                    - button "Bandingkan kos" [ref=e2431]
+                    - button "Detail" [ref=e2439]
+          - article [ref=e2440] [cursor=pointer]:
+            - generic [ref=e2441]:
+              - generic [ref=e2442]:
+                - img "Kost Jeumpa 1&2" [ref=e2443]
+                - generic [ref=e2444]: Putri
+              - generic [ref=e2445]:
+                - generic [ref=e2446]:
+                  - generic [ref=e2447]:
+                    - heading "Kost Jeumpa 1&2" [level=3] [ref=e2448]
+                    - img "Terverifikasi" [ref=e2449]
+                  - paragraph [ref=e2452]:
+                    - generic [ref=e2456]: Kota Palembang
+                  - generic [ref=e2457]: Bebas Banjir
+                - generic [ref=e2462]:
+                  - generic [ref=e2463]:
+                    - paragraph [ref=e2464]: Rp 1.200.000 /bln
+                    - paragraph [ref=e2465]:
+                      - generic [ref=e2469]: 22 dari 45 kamar
+                  - generic [ref=e2470]:
+                    - button "Bandingkan kos" [ref=e2471]
+                    - button "Detail" [ref=e2479]
+          - article [ref=e2480] [cursor=pointer]:
+            - generic [ref=e2481]:
+              - generic [ref=e2482]:
+                - img "Kos biru panca" [ref=e2483]
+                - generic [ref=e2484]: Campur
+              - generic [ref=e2485]:
+                - generic [ref=e2486]:
+                  - generic [ref=e2487]:
+                    - heading "Kos biru panca" [level=3] [ref=e2488]
+                    - img "Terverifikasi" [ref=e2489]
+                  - paragraph [ref=e2492]:
+                    - generic [ref=e2496]: Kota Palembang
+                  - generic [ref=e2497]: Bebas Banjir
+                - generic [ref=e2502]:
+                  - generic [ref=e2503]:
+                    - paragraph [ref=e2504]: Rp 1.200.000 /bln
+                    - paragraph [ref=e2505]:
+                      - generic [ref=e2509]: 1 dari 2 kamar
+                  - generic [ref=e2510]:
+                    - button "Bandingkan kos" [ref=e2511]
+                    - button "Detail" [ref=e2519]
+          - article [ref=e2520] [cursor=pointer]:
+            - generic [ref=e2521]:
+              - generic [ref=e2522]:
+                - img "Kos Pangeran Ratu" [ref=e2523]
+                - generic [ref=e2524]: Campur
+              - generic [ref=e2525]:
+                - generic [ref=e2526]:
+                  - generic [ref=e2527]:
+                    - heading "Kos Pangeran Ratu" [level=3] [ref=e2528]
+                    - img "Terverifikasi" [ref=e2529]
+                  - paragraph [ref=e2532]:
+                    - generic [ref=e2536]: Seberang Ulu I, Kota Palembang
+                  - generic [ref=e2537]: Bebas Banjir
+                - generic [ref=e2542]:
+                  - generic [ref=e2543]:
+                    - paragraph [ref=e2544]: Rp 1.200.000 /bln
+                    - paragraph [ref=e2545]:
+                      - generic [ref=e2549]: 8 dari 16 kamar
+                  - generic [ref=e2550]:
+                    - button "Bandingkan kos" [ref=e2551]
+                    - button "Detail" [ref=e2559]
+          - article [ref=e2560] [cursor=pointer]:
+            - generic [ref=e2561]:
+              - generic [ref=e2562]:
+                - img "Kostanisa 2.0" [ref=e2563]
+                - generic [ref=e2564]: Putri
+              - generic [ref=e2565]:
+                - generic [ref=e2566]:
+                  - generic [ref=e2567]:
+                    - heading "Kostanisa 2.0" [level=3] [ref=e2568]
+                    - img "Terverifikasi" [ref=e2569]
+                  - paragraph [ref=e2572]:
+                    - generic [ref=e2576]: Seberang Ulu I, Kota Palembang
+                  - generic [ref=e2577]: Bebas Banjir
+                - generic [ref=e2582]:
+                  - generic [ref=e2583]:
+                    - paragraph [ref=e2584]: Rp 1.300.000 /bln
+                    - paragraph [ref=e2585]:
+                      - generic [ref=e2589]: 11 dari 23 kamar
+                  - generic [ref=e2590]:
+                    - button "Bandingkan kos" [ref=e2591]
+                    - button "Detail" [ref=e2599]
+          - article [ref=e2600] [cursor=pointer]:
+            - generic [ref=e2601]:
+              - generic [ref=e2602]:
+                - img "Kost Assalam" [ref=e2603]
+                - generic [ref=e2604]: Campur
+              - generic [ref=e2605]:
+                - generic [ref=e2606]:
+                  - generic [ref=e2607]:
+                    - heading "Kost Assalam" [level=3] [ref=e2608]
+                    - img "Terverifikasi" [ref=e2609]
+                  - paragraph [ref=e2612]:
+                    - generic [ref=e2616]: Ilir Barat I, Kota Palembang
+                  - generic [ref=e2617]: Bebas Banjir
+                - generic [ref=e2622]:
+                  - generic [ref=e2623]:
+                    - paragraph [ref=e2624]: Rp 1.300.000 /bln
+                    - paragraph [ref=e2625]:
+                      - generic [ref=e2629]: 3 dari 6 kamar
+                  - generic [ref=e2630]:
+                    - button "Bandingkan kos" [ref=e2631]
+                    - button "Detail" [ref=e2639]
+          - article [ref=e2640] [cursor=pointer]:
+            - generic [ref=e2641]:
+              - generic [ref=e2642]:
+                - img "Kost Damai" [ref=e2643]
+                - generic [ref=e2644]: Campur
+              - generic [ref=e2645]:
+                - generic [ref=e2646]:
+                  - generic [ref=e2647]:
+                    - heading "Kost Damai" [level=3] [ref=e2648]
+                    - img "Terverifikasi" [ref=e2649]
+                  - paragraph [ref=e2652]:
+                    - generic [ref=e2656]: Rambutan, Kab. Banyuasin
+                  - generic [ref=e2657]: Bebas Banjir
+                - generic [ref=e2662]:
+                  - generic [ref=e2663]:
+                    - paragraph [ref=e2664]: Rp 1.300.000 /bln
+                    - paragraph [ref=e2665]:
+                      - generic [ref=e2669]: 3 dari 7 kamar
+                  - generic [ref=e2670]:
+                    - button "Bandingkan kos" [ref=e2671]
+                    - button "Detail" [ref=e2679]
+          - article [ref=e2680] [cursor=pointer]:
+            - generic [ref=e2681]:
+              - generic [ref=e2682]:
+                - img "Pelita Kost" [ref=e2683]
+                - generic [ref=e2684]: Putri
+              - generic [ref=e2685]:
+                - generic [ref=e2686]:
+                  - generic [ref=e2687]:
+                    - heading "Pelita Kost" [level=3] [ref=e2688]
+                    - img "Terverifikasi" [ref=e2689]
+                  - paragraph [ref=e2692]:
+                    - generic [ref=e2696]: Ilir Barat I, Kota Palembang
+                  - generic [ref=e2697]: Bebas Banjir
+                - generic [ref=e2702]:
+                  - generic [ref=e2703]:
+                    - paragraph [ref=e2704]: Rp 1.500.000 /bln
+                    - paragraph [ref=e2705]:
+                      - generic [ref=e2709]: 7 dari 15 kamar
+                  - generic [ref=e2710]:
+                    - button "Bandingkan kos" [ref=e2711]
+                    - button "Detail" [ref=e2719]
+          - article [ref=e2720] [cursor=pointer]:
+            - generic [ref=e2721]:
+              - generic [ref=e2722]:
+                - img "Kontrakan Bu Junai" [ref=e2723]
+                - generic [ref=e2724]: Campur
+              - generic [ref=e2725]:
+                - generic [ref=e2726]:
+                  - generic [ref=e2727]:
+                    - heading "Kontrakan Bu Junai" [level=3] [ref=e2728]
+                    - img "Terverifikasi" [ref=e2729]
+                  - paragraph [ref=e2732]:
+                    - generic [ref=e2736]: Kota Palembang
+                  - generic [ref=e2737]: Bebas Banjir
+                - generic [ref=e2742]:
+                  - generic [ref=e2743]:
+                    - paragraph [ref=e2744]: Rp 1.500.000 /bln
+                    - paragraph [ref=e2745]:
+                      - generic [ref=e2749]: 4 dari 8 kamar
+                  - generic [ref=e2750]:
+                    - button "Bandingkan kos" [ref=e2751]
+                    - button "Detail" [ref=e2759]
+          - article [ref=e2760] [cursor=pointer]:
+            - generic [ref=e2761]:
+              - generic [ref=e2762]:
+                - img "Khiar Kost" [ref=e2763]
+                - generic [ref=e2764]: Putri
+              - generic [ref=e2765]:
+                - generic [ref=e2766]:
+                  - generic [ref=e2767]:
+                    - heading "Khiar Kost" [level=3] [ref=e2768]
+                    - img "Terverifikasi" [ref=e2769]
+                  - paragraph [ref=e2772]:
+                    - generic [ref=e2776]: Seberang Ulu I, Kota Palembang
+                  - generic [ref=e2777]: Bebas Banjir
+                - generic [ref=e2782]:
+                  - generic [ref=e2783]:
+                    - paragraph [ref=e2784]: Rp 1.500.000 /bln
+                    - paragraph [ref=e2785]:
+                      - generic [ref=e2789]: 7 dari 15 kamar
+                  - generic [ref=e2790]:
+                    - button "Bandingkan kos" [ref=e2791]
+                    - button "Detail" [ref=e2799]
+          - article [ref=e2800] [cursor=pointer]:
+            - generic [ref=e2801]:
+              - generic [ref=e2802]:
+                - img "Fatira Kost" [ref=e2803]
+                - generic [ref=e2804]: Campur
+              - generic [ref=e2805]:
+                - generic [ref=e2806]:
+                  - generic [ref=e2807]:
+                    - heading "Fatira Kost" [level=3] [ref=e2808]
+                    - img "Terverifikasi" [ref=e2809]
+                  - paragraph [ref=e2812]:
+                    - generic [ref=e2816]: Kota Palembang
+                  - generic [ref=e2817]: Bebas Banjir
+                - generic [ref=e2822]:
+                  - generic [ref=e2823]:
+                    - paragraph [ref=e2824]: Rp 1.500.000 /bln
+                    - paragraph [ref=e2825]:
+                      - generic [ref=e2829]: 6 dari 13 kamar
+                  - generic [ref=e2830]:
+                    - button "Bandingkan kos" [ref=e2831]
+                    - button "Detail" [ref=e2839]
+          - article [ref=e2840] [cursor=pointer]:
+            - generic [ref=e2841]:
+              - generic [ref=e2842]:
+                - img "Kos Anisa" [ref=e2843]
+                - generic [ref=e2844]: Putri
+              - generic [ref=e2845]:
+                - generic [ref=e2846]:
+                  - generic [ref=e2847]:
+                    - heading "Kos Anisa" [level=3] [ref=e2848]
+                    - img "Terverifikasi" [ref=e2849]
+                  - paragraph [ref=e2852]:
+                    - generic [ref=e2856]: Kota Palembang
+                  - generic [ref=e2857]: Bebas Banjir
+                - generic [ref=e2862]:
+                  - generic [ref=e2863]:
+                    - paragraph [ref=e2864]: Rp 1.500.000 /bln
+                    - paragraph [ref=e2865]:
+                      - generic [ref=e2869]: 1 dari 2 kamar
+                  - generic [ref=e2870]:
+                    - button "Bandingkan kos" [ref=e2871]
+                    - button "Detail" [ref=e2879]
+          - article [ref=e2880] [cursor=pointer]:
+            - generic [ref=e2881]:
+              - generic [ref=e2882]:
+                - img "Kos Jeni" [ref=e2883]
+                - generic [ref=e2884]: Putri
+              - generic [ref=e2885]:
+                - generic [ref=e2886]:
+                  - generic [ref=e2887]:
+                    - heading "Kos Jeni" [level=3] [ref=e2888]
+                    - img "Terverifikasi" [ref=e2889]
+                  - paragraph [ref=e2892]:
+                    - generic [ref=e2896]: Kota Palembang
+                  - generic [ref=e2897]: Bebas Banjir
+                - generic [ref=e2902]:
+                  - generic [ref=e2903]:
+                    - paragraph [ref=e2904]: Rp 1.500.000 /bln
+                    - paragraph [ref=e2905]:
+                      - generic [ref=e2909]: 1 dari 3 kamar
+                  - generic [ref=e2910]:
+                    - button "Bandingkan kos" [ref=e2911]
+                    - button "Detail" [ref=e2919]
+          - article [ref=e2920] [cursor=pointer]:
+            - generic [ref=e2921]:
+              - generic [ref=e2922]:
+                - img "Kost Dwikora" [ref=e2923]
+                - generic [ref=e2924]: Campur
+              - generic [ref=e2925]:
+                - generic [ref=e2926]:
+                  - generic [ref=e2927]:
+                    - heading "Kost Dwikora" [level=3] [ref=e2928]
+                    - img "Terverifikasi" [ref=e2929]
+                  - paragraph [ref=e2932]:
+                    - generic [ref=e2936]: Ilir Barat I, Kota Palembang
+                  - generic [ref=e2937]: Bebas Banjir
+                - generic [ref=e2942]:
+                  - generic [ref=e2943]:
+                    - paragraph [ref=e2944]: Rp 1.600.000 /bln
+                    - paragraph [ref=e2945]:
+                      - generic [ref=e2949]: 10 dari 20 kamar
+                  - generic [ref=e2950]:
+                    - button "Bandingkan kos" [ref=e2951]
+                    - button "Detail" [ref=e2959]
+          - article [ref=e2960] [cursor=pointer]:
+            - generic [ref=e2961]:
+              - generic [ref=e2962]:
+                - img "D'CIA KOST" [ref=e2963]
+                - generic [ref=e2964]: Campur
+              - generic [ref=e2965]:
+                - generic [ref=e2966]:
+                  - generic [ref=e2967]:
+                    - heading "D'CIA KOST" [level=3] [ref=e2968]
+                    - img "Terverifikasi" [ref=e2969]
+                  - paragraph [ref=e2972]:
+                    - generic [ref=e2976]: Sukarami, Kota Palembang
+                  - generic [ref=e2977]: Bebas Banjir
+                - generic [ref=e2982]:
+                  - generic [ref=e2983]:
+                    - paragraph [ref=e2984]: Rp 2.000.000 - Rp 3.000.000 /bln
+                    - paragraph [ref=e2985]:
+                      - generic [ref=e2989]: 2 dari 5 kamar
+                  - generic [ref=e2990]:
+                    - button "Bandingkan kos" [ref=e2991]
+                    - button "Detail" [ref=e2999]
+          - article [ref=e3000] [cursor=pointer]:
+            - generic [ref=e3001]:
+              - generic [ref=e3002]:
+                - img "RR Kost" [ref=e3003]
+                - generic [ref=e3004]: Campur
+              - generic [ref=e3005]:
+                - generic [ref=e3006]:
+                  - generic [ref=e3007]:
+                    - heading "RR Kost" [level=3] [ref=e3008]
+                    - img "Terverifikasi" [ref=e3009]
+                  - paragraph [ref=e3012]:
+                    - generic [ref=e3016]: Seberang Ulu I, Kota Palembang
+                  - generic [ref=e3017]: Bebas Banjir
+                - generic [ref=e3022]:
+                  - generic [ref=e3023]:
+                    - paragraph [ref=e3024]: Rp 2.000.000 /bln
+                    - paragraph [ref=e3025]:
+                      - generic [ref=e3029]: 10 dari 20 kamar
+                  - generic [ref=e3030]:
+                    - button "Bandingkan kos" [ref=e3031]
+                    - button "Detail" [ref=e3039]
+          - article [ref=e3040] [cursor=pointer]:
+            - generic [ref=e3041]:
+              - generic [ref=e3042]:
+                - img "Indah Kost" [ref=e3043]
+                - generic [ref=e3044]: Putri
+              - generic [ref=e3045]:
+                - generic [ref=e3046]:
+                  - generic [ref=e3047]:
+                    - heading "Indah Kost" [level=3] [ref=e3048]
+                    - img "Terverifikasi" [ref=e3049]
+                  - paragraph [ref=e3052]:
+                    - generic [ref=e3056]: Seberang Ulu I, Kota Palembang
+                  - generic [ref=e3057]: Bebas Banjir
+                - generic [ref=e3062]:
+                  - generic [ref=e3063]:
+                    - paragraph [ref=e3064]: Rp 10.000.000 /bln
+                    - paragraph [ref=e3065]:
+                      - generic [ref=e3069]: 2 dari 5 kamar
+                  - generic [ref=e3070]:
+                    - button "Bandingkan kos" [ref=e3071]
+                    - button "Detail" [ref=e3079]
+          - article [ref=e3080] [cursor=pointer]:
+            - generic [ref=e3081]:
+              - generic [ref=e3082]:
+                - img "Kots Panglima Kumbang" [ref=e3083]
+                - generic [ref=e3084]: Putra
+              - generic [ref=e3085]:
+                - generic [ref=e3086]:
+                  - generic [ref=e3087]:
+                    - heading "Kots Panglima Kumbang" [level=3] [ref=e3088]
+                    - img "Terverifikasi" [ref=e3089]
+                  - paragraph [ref=e3092]:
+                    - generic [ref=e3096]: Ilir Barat I, Kota Palembang
+                  - generic [ref=e3097]: Bebas Banjir
+                - generic [ref=e3102]:
+                  - generic [ref=e3103]:
+                    - paragraph [ref=e3104]: Hubungi Pemilik
+                    - paragraph [ref=e3105]:
+                      - generic [ref=e3109]: 3 dari 6 kamar
+                  - generic [ref=e3110]:
+                    - button "Bandingkan kos" [ref=e3111]
+                    - button "Detail" [ref=e3119]
+          - article [ref=e3120] [cursor=pointer]:
+            - generic [ref=e3121]:
+              - generic [ref=e3122]:
+                - img "Kost Pelangi" [ref=e3123]
+                - generic [ref=e3124]: Campur
+              - generic [ref=e3125]:
+                - generic [ref=e3126]:
+                  - generic [ref=e3127]:
+                    - heading "Kost Pelangi" [level=3] [ref=e3128]
+                    - img "Terverifikasi" [ref=e3129]
+                  - paragraph [ref=e3132]:
+                    - generic [ref=e3136]: Ilir Barat I, Kota Palembang
+                  - generic [ref=e3137]: Bebas Banjir
+                - generic [ref=e3142]:
+                  - generic [ref=e3143]:
+                    - paragraph [ref=e3144]: Hubungi Pemilik
+                    - paragraph [ref=e3145]:
+                      - generic [ref=e3149]: 5 dari 10 kamar
+                  - generic [ref=e3150]:
+                    - button "Bandingkan kos" [ref=e3151]
+                    - button "Detail" [ref=e3159]
+        - generic [ref=e3160]:
+          - generic [ref=e3161]: Punya info kos di Palembang?
+          - link "Ajukan Kos" [ref=e3162] [cursor=pointer]:
+            - /url: /ajukan
+      - generic [ref=e3165]:
+        - generic [ref=e3166]:
+          - button "Statistik Harga" [ref=e3167] [cursor=pointer]
+          - link "Ajukan Kos" [ref=e3170] [cursor=pointer]:
+            - /url: /ajukan
+        - generic [ref=e3173]: Memuat peta interaktif Palembang...
+        - generic [ref=e3174]:
+          - generic [ref=e3175]: Putra
+          - generic [ref=e3177]: Putri
+          - generic [ref=e3179]: Campur
+  - generic [ref=e3181]:
+    - button "Nuxt DevTools" [ref=e3182] [cursor=pointer]
+    - dialog:
+      - generic: Nuxt DevTools
+      - paragraph: "Nuxt DevTools enables development features in your project. Install it with:"
+      - generic:
+        - code: npm i -D @nuxt/devtools@^4.3.0
+        - button "Copy command"
+      - generic:
+        - generic:
+          - button "Hide in this session"
+          - button "Disable entirely"
+        - button "Install Nuxt DevTools"

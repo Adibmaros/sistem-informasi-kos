@@ -13,7 +13,7 @@ async function handleLogout() {
 </script>
 
 <template>
-  <div class="h-screen overflow-hidden flex bg-slate-50 text-slate-900">
+  <div class="fixed inset-0 overflow-hidden flex bg-slate-50 text-slate-900">
     <!-- Mobile backdrop -->
     <div
       v-if="sidebarOpen"
@@ -23,7 +23,7 @@ async function handleLogout() {
 
     <!-- Sidebar -->
     <aside
-      class="fixed inset-y-0 left-0 z-50 w-64 shrink-0 bg-white border-r border-slate-200 flex flex-col transition-transform duration-200 lg:static lg:translate-x-0"
+      class="fixed inset-y-0 left-0 z-50 w-64 h-full shrink-0 bg-white border-r border-slate-200 flex flex-col transition-transform duration-200 lg:static lg:translate-x-0"
       :class="sidebarOpen ? 'translate-x-0' : '-translate-x-full'"
     >
       <div class="h-14 px-4 border-b border-slate-200 flex items-center justify-between">
@@ -31,7 +31,7 @@ async function handleLogout() {
           <span class="w-7 h-7 rounded-lg bg-emerald-600 text-white flex items-center justify-center text-xs font-bold">PK</span>
           <span>Palembang<span class="text-emerald-600">Kost</span></span>
         </NuxtLink>
-        <button type="button" class="lg:hidden p-1 text-slate-500" @click="sidebarOpen = false">
+        <button type="button" aria-label="Tutup menu" class="lg:hidden p-1 text-slate-500" @click="sidebarOpen = false">
           <X class="w-5 h-5" />
         </button>
       </div>
@@ -50,7 +50,7 @@ async function handleLogout() {
         </NuxtLink>
 
         <NuxtLink
-          to="/ajukan"
+          to="/dashboard/ajukan"
           class="flex items-center gap-2.5 px-3 py-2 rounded-xl font-medium text-slate-600 hover:bg-slate-100 hover:text-slate-900 transition"
           active-class="bg-emerald-50 text-emerald-700 font-semibold"
           @click="sidebarOpen = false"
@@ -104,7 +104,7 @@ async function handleLogout() {
     <!-- Main content -->
     <div class="flex-1 flex flex-col min-w-0 h-full overflow-y-auto">
       <header class="h-14 shrink-0 bg-white border-b border-slate-200 px-4 flex items-center justify-between lg:hidden sticky top-0 z-30">
-        <button type="button" class="p-2 -ml-2 rounded-lg text-slate-600 hover:bg-slate-100" @click="sidebarOpen = true">
+        <button type="button" aria-label="Buka menu" class="p-2 -ml-2 rounded-lg text-slate-600 hover:bg-slate-100" @click="sidebarOpen = true">
           <Menu class="w-5 h-5" />
         </button>
         <span class="font-bold text-sm text-slate-900">Dashboard Pengguna</span>

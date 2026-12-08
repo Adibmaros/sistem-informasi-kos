@@ -17,6 +17,8 @@ const updateKostSchema = z.object({
   hargaMax: z.number().int().min(0).optional().nullable(),
   periodeHarga: z.enum(['BULANAN', 'TAHUNAN']).optional(),
   kontakWa: z.string().max(30).optional().nullable(),
+  bebasBanjir: z.boolean().optional(),
+  aksesJalan: z.enum(['MOBIL', 'MOTOR']).optional(),
   facilityIds: z.array(z.string()).optional()
 })
 
@@ -66,6 +68,8 @@ export default defineEventHandler(async (event) => {
         ...(d.hargaMax !== undefined ? { hargaMax: d.hargaMax } : {}),
         ...(d.periodeHarga ? { periodeHarga: d.periodeHarga as PricePeriod } : {}),
         ...(d.kontakWa !== undefined ? { kontakWa: d.kontakWa } : {}),
+        ...(d.bebasBanjir !== undefined ? { bebasBanjir: d.bebasBanjir } : {}),
+        ...(d.aksesJalan !== undefined ? { aksesJalan: d.aksesJalan } : {}),
         ...(d.facilityIds
           ? {
               facilities: {

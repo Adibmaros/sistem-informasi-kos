@@ -75,6 +75,8 @@ model Kost {
   periodeHarga    PricePeriod @default(BULANAN)
   hargaCatatan    String?
   kontakWa        String?
+  bebasBanjir     Boolean     @default(true)
+  aksesJalan      String      @default("MOTOR")
   status          KostStatus  @default(PENDING)
   isVerified      Boolean     @default(false)
   submittedByNim  String?

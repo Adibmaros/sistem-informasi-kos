@@ -12,6 +12,9 @@ export default defineNuxtConfig({
   app: {
     head: {
       title: 'PalembangKost — Peta & Direktori Kos-kosan Sumatera Selatan',
+      link: [
+        { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }
+      ],
       meta: [
         {
           name: 'description',

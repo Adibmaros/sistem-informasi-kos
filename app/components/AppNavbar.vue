@@ -96,6 +96,7 @@ async function handleLogout() {
       <!-- Mobile menu button -->
       <button
         type="button"
+        aria-label="Toggle menu navigasi"
         class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100"
         @click="mobileOpen = !mobileOpen"
       >

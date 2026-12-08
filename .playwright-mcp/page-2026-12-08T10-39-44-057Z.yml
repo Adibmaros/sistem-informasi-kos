@@ -1,0 +1,34 @@
+- generic [active]:
+  - main [ref=f1e2]:
+    - generic [ref=f1e3]:
+      - generic [ref=f1e4]:
+        - generic:
+          - generic [ref=f1e5]:
+            - textbox "Cari kos, Unsri, UMP, LRT..." [ref=f1e10]
+            - button [ref=f1e11] [cursor=pointer]
+          - generic [ref=f1e13]:
+            - button "≤ 1 Juta" [ref=f1e14] [cursor=pointer]
+            - button "Bebas Banjir" [ref=f1e15] [cursor=pointer]
+            - button "Dekat Unsri" [ref=f1e16] [cursor=pointer]
+            - button "Dekat UMP" [ref=f1e17] [cursor=pointer]
+        - generic [ref=f1e18]: Memuat peta interaktif Palembang...
+        - generic [ref=f1e19]:
+          - generic [ref=f1e20]: Putra
+          - generic [ref=f1e22]: Putri
+          - generic [ref=f1e24]: Campur
+      - generic [ref=f1e26]:
+        - button "Peta" [ref=f1e27] [cursor=pointer]
+        - button "Daftar (78)" [ref=f1e30] [cursor=pointer]
+  - generic [ref=f1e32]:
+    - button "Nuxt DevTools" [ref=f1e33] [cursor=pointer]
+    - dialog:
+      - generic: Nuxt DevTools
+      - paragraph: "Nuxt DevTools enables development features in your project. Install it with:"
+      - generic:
+        - code: npm i -D @nuxt/devtools@^4.3.0
+        - button "Copy command"
+      - generic:
+        - generic:
+          - button "Hide in this session"
+          - button "Disable entirely"
+        - button "Install Nuxt DevTools"

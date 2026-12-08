@@ -1,0 +1,40 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e3]:
+    - banner [ref=f1e4]:
+      - generic [ref=f1e5]:
+        - link "PalembangKost" [ref=f1e6] [cursor=pointer]:
+          - /url: /
+        - button [ref=f1e12]
+    - main [ref=f1e14]:
+      - generic [ref=f1e15]:
+        - generic [ref=f1e17]:
+          - textbox "Cari nama kos, jalan, area (mis. Bukit, Jakabaring)..." [ref=f1e22]
+          - combobox [ref=f1e23]:
+            - option "Semua Tipe" [selected]
+            - option "Khusus Putra"
+            - option "Khusus Putri"
+            - option "Campur"
+          - combobox [ref=f1e24]:
+            - option "Semua Harga" [selected]
+            - option "Maks Rp 750rb"
+            - option "Maks Rp 1 Juta"
+            - option "Maks Rp 1,5 Juta"
+            - option "Maks Rp 2 Juta"
+          - button [ref=f1e25] [cursor=pointer]
+          - generic [ref=f1e27]:
+            - button "Peta" [ref=f1e28] [cursor=pointer]
+            - button "Daftar (78)" [ref=f1e31] [cursor=pointer]
+        - generic [ref=f1e33]: Memuat peta interaktif Palembang...
+  - generic [ref=f1e36]:
+    - button "Nuxt DevTools" [ref=f1e37] [cursor=pointer]
+    - dialog:
+      - generic: Nuxt DevTools
+      - paragraph: "Nuxt DevTools enables development features in your project. Install it with:"
+      - generic:
+        - code: npm i -D @nuxt/devtools@^4.3.0
+        - button "Copy command"
+      - generic:
+        - generic:
+          - button "Hide in this session"
+          - button "Disable entirely"
+        - button "Install Nuxt DevTools"

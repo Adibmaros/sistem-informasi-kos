@@ -1,0 +1,23 @@
+- generic [ref=f2e3]:
+  - banner [ref=f2e4]:
+    - generic [ref=f2e5]:
+      - link "PalembangKost" [ref=f2e6] [cursor=pointer]:
+        - /url: /
+      - button [ref=f2e12]
+  - main [ref=f2e14]:
+    - generic [ref=f2e16]:
+      - generic [ref=f2e17]:
+        - heading "Masuk ke PalembangKost" [level=1] [ref=f2e18]
+        - paragraph [ref=f2e19]: Kelola data kos, simpan favorit, atau ajukan kos baru.
+      - generic [ref=f2e20]:
+        - generic [ref=f2e21]:
+          - generic [ref=f2e22]: Email
+          - textbox "nama@email.com" [ref=f2e23]
+        - generic [ref=f2e24]:
+          - generic [ref=f2e25]: Password
+          - textbox "••••••••" [ref=f2e26]
+        - button "Masuk" [ref=f2e27] [cursor=pointer]
+      - paragraph [ref=f2e28]:
+        - text: Belum punya akun?
+        - link "Daftar sekarang" [ref=f2e29] [cursor=pointer]:
+          - /url: /register

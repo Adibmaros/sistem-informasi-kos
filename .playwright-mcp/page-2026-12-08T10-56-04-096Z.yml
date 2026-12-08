@@ -1,0 +1,37 @@
+- generic [active]:
+  - generic [ref=f7e1]:
+    - complementary [ref=f7e2]:
+      - link "PK PalembangKost" [ref=f7e4] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f7e5]: PK
+        - generic [ref=f7e6]: PalembangKost
+      - generic [ref=f7e7]:
+        - paragraph [ref=f7e8]: Dashboard Saya
+        - link "Kos Saya" [ref=f7e9] [cursor=pointer]:
+          - /url: /dashboard/kost
+        - link "Ajukan Kos Baru" [ref=f7e14] [cursor=pointer]:
+          - /url: /dashboard/ajukan
+        - link "Kembali ke Peta" [ref=f7e18] [cursor=pointer]:
+          - /url: /
+    - main [ref=f7e22]:
+      - generic [ref=f7e23]:
+        - generic [ref=f7e24]:
+          - heading "Ajukan Data Kos Baru" [level=1] [ref=f7e25]
+          - paragraph [ref=f7e26]: Data yang Anda ajukan akan ditinjau Admin sebelum tayang di peta utama.
+        - generic [ref=f7e27]:
+          - paragraph [ref=f7e28]: Silakan masuk terlebih dahulu untuk mengajukan data kos baru.
+          - link "Masuk Sekarang" [ref=f7e29] [cursor=pointer]:
+            - /url: /login
+  - generic [ref=f7e30]:
+    - button "Nuxt DevTools" [ref=f7e31] [cursor=pointer]
+    - dialog:
+      - generic: Nuxt DevTools
+      - paragraph: "Nuxt DevTools enables development features in your project. Install it with:"
+      - generic:
+        - code: npm i -D @nuxt/devtools@^4.3.0
+        - button "Copy command"
+      - generic:
+        - generic:
+          - button "Hide in this session"
+          - button "Disable entirely"
+        - button "Install Nuxt DevTools"

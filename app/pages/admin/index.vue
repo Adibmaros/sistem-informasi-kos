@@ -1,12 +1,14 @@
 <script setup lang="ts">
 import { Check, X, Download, Trash2, Search } from 'lucide-vue-next'
-import { formatPriceRange, tipeLabel } from '~/utils/format'
+import { formatPriceRange, tipeLabel, tipeBadgeClass } from '~/utils/format'
+import type { KostItem } from '~/components/KostCard.vue'
 
 definePageMeta({
   layout: 'admin'
 })
 
 const { user } = useUserSession()
+const { showToast } = useToast()
 const route = useRoute()
 const router = useRouter()
 
@@ -16,6 +18,19 @@ const activeTab = computed<'kosts' | 'reports'>({
     router.replace({ query: val === 'reports' ? { tab: 'reports' } : {} })
   }
 })
+
+// Preview Modal
+const previewKost = ref<KostItem | null>(null)
+function openPreview(k: any) {
+  previewKost.value = {
+    ...k,
+    primaryImage: `/images/kost-${k.tipe === 'PUTRA' ? 'putra' : k.tipe === 'PUTRI' ? 'putri' : 'campur'}.svg`
+  }
+}
+
+// Confirm Delete Modal
+const deleteTarget = ref<{ id: string; nama: string } | null>(null)
+const deleting = ref(false)
 
 // Kosts search, filters & pagination
 const searchKost = ref('')
@@ -90,44 +105,80 @@ const {
 })
 
 async function moderateKost(id: string, status: 'APPROVED' | 'REJECTED') {
-  await $fetch(`/api/admin/kosts/${id}`, {
-    method: 'PATCH',
-    body: { status }
-  })
-  await refreshKosts()
+  try {
+    await $fetch(`/api/admin/kosts/${id}`, {
+      method: 'PATCH',
+      body: { status }
+    })
+    await refreshKosts()
+    showToast(status === 'APPROVED' ? 'Kos berhasil disetujui' : 'Kos ditolak', status === 'APPROVED' ? 'success' : 'info')
+  } catch (err: any) {
+    showToast(err?.data?.statusMessage || 'Gagal memperbarui status kos', 'error')
+  }
 }
 
-async function deleteKost(id: string) {
-  if (!confirm('Hapus permanen data kos ini?')) return
-  await $fetch(`/api/kosts/item/${id}`, { method: 'DELETE' })
-  await refreshKosts()
+function handleKostAction(k: any, action: string) {
+  if (action === 'preview') openPreview(k)
+  else if (action === 'approve') moderateKost(k.id, 'APPROVED')
+  else if (action === 'reject') moderateKost(k.id, 'REJECTED')
+  else if (action === 'delete') deleteTarget.value = { id: k.id, nama: k.nama }
+}
+
+function handleReportAction(rep: any, action: string) {
+  if (action === 'resolve') updateReport(rep.id, 'RESOLVED')
+  else if (action === 'dismiss') updateReport(rep.id, 'DISMISSED')
+}
+
+async function confirmDeleteKost() {
+  if (!deleteTarget.value) return
+  deleting.value = true
+  try {
+    await $fetch(`/api/kosts/item/${deleteTarget.value.id}`, { method: 'DELETE' })
+    deleteTarget.value = null
+    await refreshKosts()
+    showToast('Data kos berhasil dihapus')
+  } catch (err: any) {
+    showToast(err?.data?.statusMessage || 'Gagal menghapus data kos', 'error')
+  } finally {
+    deleting.value = false
+  }
 }
 
 async function updateReport(id: string, status: 'RESOLVED' | 'DISMISSED') {
-  await $fetch(`/api/admin/reports/${id}`, {
-    method: 'PATCH',
-    body: { status }
-  })
-  await Promise.all([refreshReports(), refreshKosts()])
+  try {
+    await $fetch(`/api/admin/reports/${id}`, {
+      method: 'PATCH',
+      body: { status }
+    })
+    await Promise.all([refreshReports(), refreshKosts()])
+    showToast(status === 'RESOLVED' ? 'Laporan ditandai selesai' : 'Laporan diabaikan', 'info')
+  } catch (err: any) {
+    showToast(err?.data?.statusMessage || 'Gagal memperbarui laporan', 'error')
+  }
 }
 
 async function exportCsv() {
-  const res = await $fetch<any>('/api/admin/kosts', { query: { page: 1, limit: 5000 } })
-  const rows = res?.kosts || []
-  const headers = ['nama', 'tipe', 'alamat', 'kabupatenKota', 'kecamatan', 'latitude', 'longitude', 'totalKamar', 'kamarTersedia', 'hargaMin', 'hargaMax', 'status', 'submittedByNim', 'submittedByName']
-  const csvLines = [
-    headers.join(','),
-    ...rows.map((r: any) =>
-      headers.map((h) => `"${String(r[h] ?? '').replace(/"/g, '""')}"`).join(',')
-    )
-  ]
-  const blob = new Blob([csvLines.join('\n')], { type: 'text/csv;charset=utf-8;' })
-  const url = URL.createObjectURL(blob)
-  const a = document.createElement('a')
-  a.href = url
-  a.download = `data-kost-palembang-${new Date().toISOString().slice(0, 10)}.csv`
-  a.click()
-  URL.revokeObjectURL(url)
+  try {
+    const res = await $fetch<any>('/api/admin/kosts', { query: { page: 1, limit: 5000 } })
+    const rows = res?.kosts || []
+    const headers = ['nama', 'tipe', 'alamat', 'kabupatenKota', 'kecamatan', 'latitude', 'longitude', 'totalKamar', 'kamarTersedia', 'hargaMin', 'hargaMax', 'status', 'submittedByNim', 'submittedByName']
+    const csvLines = [
+      headers.join(','),
+      ...rows.map((r: any) =>
+        headers.map((h) => `"${String(r[h] ?? '').replace(/"/g, '""')}"`).join(',')
+      )
+    ]
+    const blob = new Blob([csvLines.join('\n')], { type: 'text/csv;charset=utf-8;' })
+    const url = URL.createObjectURL(blob)
+    const a = document.createElement('a')
+    a.href = url
+    a.download = `data-kost-palembang-${new Date().toISOString().slice(0, 10)}.csv`
+    a.click()
+    URL.revokeObjectURL(url)
+    showToast(`Exported ${rows.length} data kos ke CSV`)
+  } catch {
+    showToast('Gagal mengexport CSV', 'error')
+  }
 }
 </script>
 
@@ -202,7 +253,67 @@ async function exportCsv() {
           </select>
         </div>
 
-        <div class="bg-white rounded-2xl border border-slate-200 overflow-x-auto">
+        <!-- Mobile Card View -->
+        <div class="md:hidden space-y-2.5">
+          <template v-if="kostsPending">
+            <div v-for="i in 4" :key="i" class="bg-white rounded-xl border border-slate-200 p-4 animate-pulse space-y-2">
+              <div class="h-4 w-40 bg-slate-200 rounded" />
+              <div class="h-3 w-28 bg-slate-200 rounded" />
+              <div class="h-7 w-32 bg-slate-200 rounded ml-auto" />
+            </div>
+          </template>
+          <div v-else-if="(kostsData?.kosts || []).length === 0" class="bg-white rounded-xl border border-slate-200 p-6 text-center text-xs text-slate-500">
+            Tidak ada data kos yang sesuai.
+          </div>
+          <div
+            v-for="k in kostsData?.kosts || []"
+            v-else
+            :key="k.id"
+            class="bg-white rounded-xl border border-slate-200 p-3.5 space-y-2.5"
+          >
+            <div class="flex items-start justify-between gap-2">
+              <div class="min-w-0">
+                <button
+                  type="button"
+                  class="font-bold text-sm text-slate-900 hover:text-emerald-700 text-left truncate block w-full cursor-pointer"
+                  @click="openPreview(k)"
+                >
+                  {{ k.nama }}
+                </button>
+                <p class="text-xs text-slate-500">{{ tipeLabel(k.tipe) }} • {{ k.kecamatan || k.kabupatenKota }}</p>
+              </div>
+              <span
+                class="px-2 py-0.5 rounded font-bold uppercase text-[10px] shrink-0"
+                :class="
+                  k.status === 'APPROVED'
+                    ? 'bg-emerald-50 text-emerald-700'
+                    : k.status === 'REJECTED'
+                      ? 'bg-red-50 text-red-700'
+                      : 'bg-amber-50 text-amber-700'
+                "
+              >
+                {{ k.status }}
+              </span>
+            </div>
+
+            <div class="flex items-center justify-between gap-2 pt-2 border-t border-slate-100">
+              <p class="text-xs font-bold text-emerald-700">{{ formatPriceRange(k.hargaMin, k.hargaMax, k.hargaCatatan) }}</p>
+              <ActionDropdown
+                label="Aksi"
+                :items="[
+                  { label: 'Lihat Detail', action: 'preview' },
+                  { label: 'Setujui', action: 'approve', tone: 'success', hidden: k.status === 'APPROVED' },
+                  { label: 'Tolak', action: 'reject', tone: 'warning', hidden: k.status === 'REJECTED' },
+                  { label: 'Hapus Kos', action: 'delete', tone: 'danger' }
+                ]"
+                @select="(act) => handleKostAction(k, act)"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- Desktop Table View -->
+        <div class="hidden md:block bg-white rounded-2xl border border-slate-200 overflow-x-auto">
           <table class="w-full text-left text-xs">
             <thead class="bg-slate-50 border-b border-slate-200 text-slate-600 uppercase">
               <tr>
@@ -236,9 +347,19 @@ async function exportCsv() {
             <tbody v-else class="divide-y divide-slate-100">
               <tr v-for="k in kostsData?.kosts || []" :key="k.id" class="hover:bg-slate-50/70">
                 <td class="px-4 py-3 font-semibold text-slate-900">
-                  <NuxtLink :to="`/kost/${k.slug}`" class="hover:text-emerald-700 hover:underline">{{ k.nama }}</NuxtLink>
+                  <button
+                    type="button"
+                    class="hover:text-emerald-700 hover:underline text-left cursor-pointer"
+                    @click="openPreview(k)"
+                  >
+                    {{ k.nama }}
+                  </button>
                 </td>
-                <td class="px-4 py-3 text-slate-600">{{ tipeLabel(k.tipe) }}</td>
+                <td class="px-4 py-3 text-slate-600">
+                  <span class="px-2 py-0.5 rounded text-[10px] font-bold uppercase" :class="tipeBadgeClass(k.tipe)">
+                    {{ tipeLabel(k.tipe) }}
+                  </span>
+                </td>
                 <td class="px-4 py-3 text-slate-600">{{ k.kecamatan || '-' }}, {{ k.kabupatenKota }}</td>
                 <td class="px-4 py-3 text-slate-700">{{ formatPriceRange(k.hargaMin, k.hargaMax, k.hargaCatatan) }}</td>
                 <td class="px-4 py-3 text-slate-500">{{ k.submittedByName || k.user?.name || '-' }}</td>
@@ -256,30 +377,17 @@ async function exportCsv() {
                     {{ k.status }}
                   </span>
                 </td>
-                <td class="px-4 py-3 text-right space-x-1 whitespace-nowrap">
-                  <button
-                    v-if="k.status !== 'APPROVED'"
-                    type="button"
-                    class="inline-flex items-center gap-1 px-2 py-1 rounded bg-emerald-600 text-white font-semibold cursor-pointer"
-                    @click="moderateKost(k.id, 'APPROVED')"
-                  >
-                    <Check class="w-3 h-3" /> Setujui
-                  </button>
-                  <button
-                    v-if="k.status !== 'REJECTED'"
-                    type="button"
-                    class="inline-flex items-center gap-1 px-2 py-1 rounded bg-amber-100 text-amber-800 font-semibold cursor-pointer"
-                    @click="moderateKost(k.id, 'REJECTED')"
-                  >
-                    <X class="w-3 h-3" /> Tolak
-                  </button>
-                  <button
-                    type="button"
-                    class="inline-flex items-center p-1 rounded text-slate-400 hover:text-red-600 cursor-pointer"
-                    @click="deleteKost(k.id)"
-                  >
-                    <Trash2 class="w-3.5 h-3.5" />
-                  </button>
+                <td class="px-4 py-3 text-right">
+                  <ActionDropdown
+                    label="Aksi"
+                    :items="[
+                      { label: 'Lihat Detail', action: 'preview' },
+                      { label: 'Setujui', action: 'approve', tone: 'success', hidden: k.status === 'APPROVED' },
+                      { label: 'Tolak', action: 'reject', tone: 'warning', hidden: k.status === 'REJECTED' },
+                      { label: 'Hapus Kos', action: 'delete', tone: 'danger' }
+                    ]"
+                    @select="(act) => handleKostAction(k, act)"
+                  />
                 </td>
               </tr>
             </tbody>
@@ -335,24 +443,17 @@ async function exportCsv() {
               <p class="text-xs font-semibold text-red-600 mt-0.5">{{ rep.alasan }}</p>
               <p v-if="rep.detail" class="text-xs text-slate-600 mt-1">{{ rep.detail }}</p>
             </div>
-            <div class="flex items-center gap-2 text-xs">
-              <span class="px-2 py-0.5 rounded bg-slate-100 font-bold">{{ rep.status }}</span>
-              <button
+            <div class="inline-flex items-center gap-2 shrink-0 text-xs">
+              <span class="inline-flex items-center h-7 px-2.5 rounded-lg bg-slate-100 font-bold text-slate-700">{{ rep.status }}</span>
+              <ActionDropdown
                 v-if="rep.status === 'OPEN'"
-                type="button"
-                class="px-2.5 py-1 rounded bg-emerald-600 text-white font-semibold cursor-pointer"
-                @click="updateReport(rep.id, 'RESOLVED')"
-              >
-                Selesai
-              </button>
-              <button
-                v-if="rep.status === 'OPEN'"
-                type="button"
-                class="px-2.5 py-1 rounded bg-slate-200 text-slate-700 font-semibold cursor-pointer"
-                @click="updateReport(rep.id, 'DISMISSED')"
-              >
-                Abaikan
-              </button>
+                label="Aksi"
+                :items="[
+                  { label: 'Tandai Selesai', action: 'resolve', tone: 'success' },
+                  { label: 'Abaikan', action: 'dismiss', tone: 'default' }
+                ]"
+                @select="(act) => handleReportAction(rep, act)"
+              />
             </div>
           </div>
         </div>
@@ -366,5 +467,17 @@ async function exportCsv() {
         />
       </div>
     </template>
+
+    <KostDetailModal :kost="previewKost" @close="previewKost = null" />
+
+    <ConfirmModal
+      :open="Boolean(deleteTarget)"
+      title="Hapus Data Kos?"
+      :message="`Anda yakin ingin menghapus permanen '${deleteTarget?.nama}'? Tindakan ini tidak bisa dibatalkan.`"
+      confirm-text="Ya, Hapus"
+      :loading="deleting"
+      @cancel="deleteTarget = null"
+      @confirm="confirmDeleteKost"
+    />
   </div>
 </template>

@@ -1,0 +1,51 @@
+- generic [active] [ref=f4e1]:
+  - main [ref=f4e4]:
+    - generic [ref=f4e5]:
+      - link "PalembangKost" [ref=f4e6] [cursor=pointer]:
+        - /url: /
+      - link "Kembali ke Peta" [ref=f4e12] [cursor=pointer]:
+        - /url: /
+    - generic [ref=f4e16]:
+      - generic [ref=f4e17]:
+        - heading "Buat Akun Baru" [level=1] [ref=f4e18]
+        - paragraph [ref=f4e19]: Akun pertama yang terdaftar otomatis menjadi Admin.
+      - generic [ref=f4e20]:
+        - generic [ref=f4e21]:
+          - generic [ref=f4e22]: Nama Lengkap
+          - textbox [ref=f4e23]
+        - generic [ref=f4e24]:
+          - generic [ref=f4e25]: Email
+          - textbox [ref=f4e26]
+        - generic [ref=f4e27]:
+          - generic [ref=f4e28]: Password (min. 6 karakter)
+          - textbox [ref=f4e29]
+        - generic [ref=f4e30]:
+          - generic [ref=f4e31]: Peran
+          - combobox [ref=f4e32]:
+            - option "Pencari Kos / Mahasiswa Kontributor" [selected]
+            - option "Pemilik / Pengelola Kos"
+        - generic [ref=f4e33]:
+          - generic [ref=f4e34]:
+            - generic [ref=f4e35]: NIM (Opsional)
+            - textbox "2304..." [ref=f4e36]
+          - generic [ref=f4e37]:
+            - generic [ref=f4e38]: No. WhatsApp
+            - textbox "0812..." [ref=f4e39]
+        - button "Daftar" [ref=f4e40] [cursor=pointer]
+      - paragraph [ref=f4e41]:
+        - text: Sudah punya akun?
+        - link "Masuk" [ref=f4e42] [cursor=pointer]:
+          - /url: /login
+  - generic [ref=f4e43]:
+    - button "Nuxt DevTools" [ref=f4e44] [cursor=pointer]
+    - dialog:
+      - generic: Nuxt DevTools
+      - paragraph: "Nuxt DevTools enables development features in your project. Install it with:"
+      - generic:
+        - code: npm i -D @nuxt/devtools@^4.3.0
+        - button "Copy command"
+      - generic:
+        - generic:
+          - button "Hide in this session"
+          - button "Disable entirely"
+        - button "Install Nuxt DevTools"

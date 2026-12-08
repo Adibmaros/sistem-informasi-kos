@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" fill="none">
+  <rect width="640" height="460" rx="28" fill="#064E3B" fill-opacity="0.35"/>
+  <circle cx="520" cy="90" r="110" fill="#10B981" fill-opacity="0.16"/>
+  <circle cx="120" cy="360" r="120" fill="#34D399" fill-opacity="0.12"/>
+
+  <!-- Stylized Map Grid -->
+  <path d="M60 150H580M60 230H580M60 310H580M180 70V390M320 70V390M460 70V390" stroke="#A7F3D0" stroke-opacity="0.15" stroke-width="2"/>
+
+  <!-- Stylized Musi River Curve -->
+  <path d="M40 315C150 285 240 345 360 310C460 280 530 300 600 285" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="26" stroke-linecap="round"/>
+
+  <!-- Stylized Ampera Bridge Silhouette -->
+  <path d="M210 305V195M430 305V195" stroke="#F59E0B" stroke-width="10" stroke-linecap="round"/>
+  <path d="M200 215H440M210 250H430" stroke="#FBBF24" stroke-width="6" stroke-linecap="round"/>
+  <path d="M180 305H460" stroke="#FDE68A" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- Price Pins -->
+  <g>
+    <rect x="115" y="120" width="96" height="36" rx="18" fill="#2563EB" stroke="#FFFFFF" stroke-width="3"/>
+    <text x="163" y="143" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Rp 750rb</text>
+  </g>
+  <g>
+    <rect x="275" y="100" width="96" height="36" rx="18" fill="#059669" stroke="#FFFFFF" stroke-width="3"/>
+    <text x="323" y="123" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Rp 1,0jt</text>
+  </g>
+  <g>
+    <rect x="425" y="155" width="96" height="36" rx="18" fill="#DB2777" stroke="#FFFFFF" stroke-width="3"/>
+    <text x="473" y="178" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Rp 900rb</text>
+  </g>
+
+  <!-- Center House Card -->
+  <rect x="235" y="340" width="170" height="72" rx="16" fill="#FFFFFF" fill-opacity="0.95"/>
+  <circle cx="270" cy="376" r="18" fill="#D1FAE5"/>
+  <path d="M261 382V373L270 366L279 373V382H261Z" fill="#059669"/>
+  <rect x="298" y="362" width="84" height="10" rx="5" fill="#0F172A"/>
+  <rect x="298" y="380" width="58" height="8" rx="4" fill="#10B981"/>
+</svg>
